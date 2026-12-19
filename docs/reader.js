@@ -36,6 +36,45 @@ function reading(raw) {
   return output;
 }
 
+// Show each option as the differing words, highlighted, with a little
+// surrounding context, so the choice is obvious without comparing whole lines.
+const STYLE = /^<(i|hw|gr|sic|b|sup)\b/, CLOSE = /^<\/(i|hw|gr|sic|b|sup)>$/, KEEP = 4;
+const tokens = raw => raw.match(/<[^>]*>|\s+|[^\s<]+/g) || [];
+function openTags(toks) {
+  const stack = [];
+  for (const t of toks) {
+    if (STYLE.test(t)) stack.push(t);
+    else if (CLOSE.test(t)) stack.pop();
+  }
+  return stack.join('');
+}
+function diffViews(texts) {
+  const all = texts.map(tokens);
+  const shortest = Math.min(...all.map(t => t.length));
+  let p = 0;
+  while (p < shortest && all.every(t => t[p] === all[0][p])) p++;
+  let s = 0;
+  while (s < shortest - p && all.every(t => t[t.length - 1 - s] === all[0][all[0].length - 1 - s])) s++;
+  if (p === shortest && all.every(t => t.length === shortest)) return null;
+  let compact = false;
+  const views = all.map(toks => {
+    const end = toks.length - s;
+    const from = Math.max(0, p - KEEP), to = Math.min(toks.length, end + KEEP);
+    const view = element('span');
+    if (from > 0) { view.append(element('span', '… ')); view.lastChild.className = 'elide'; compact = true; }
+    view.append(reading(openTags(toks.slice(0, from)) + toks.slice(from, p).join('')));
+    const mark = element('mark');
+    mark.className = 'diff';
+    const middle = toks.slice(p, end).join('');
+    if (middle.trim()) mark.append(reading(openTags(toks.slice(0, p)) + middle));
+    else { mark.textContent = middle ? '␣' : '(omitted)'; mark.style.fontStyle = 'italic'; }
+    view.append(mark, reading(openTags(toks.slice(0, end)) + toks.slice(end, to).join('')));
+    if (to < toks.length) { view.append(element('span', ' …')); view.lastChild.className = 'elide'; compact = true; }
+    return view;
+  });
+  return {views, compact};
+}
+
 async function load(url) {
   const response = await fetch(url, {cache: 'no-store'});
   if (!response.ok) throw Error('Packet unavailable');
@@ -145,6 +184,8 @@ async function start() {
     const controls = [];
     const minor = element('div');
     minor.className = 'minor';
+    const keys = ['A','B','C'].filter(k => part.options?.[k] !== undefined);
+    const diff = keys.length > 1 ? diffViews(keys.map(k => part.options[k])) : null;
     const labels = {neither: 'Neither', cant_tell: 'Can’t tell', line_shift: 'Same text, different breaks', agreed_ok: 'Correct', agreed_error: 'Shared error'};
     for (const value of part.allowed) {
       const option = element('button');
@@ -152,7 +193,7 @@ async function start() {
       option.setAttribute('aria-pressed', entry.choice === value);
       const text = part.options?.[value] || '';
       if (['A','B','C'].includes(value)) {
-        option.append(element('b', value), reading(text));
+        option.append(element('b', value), diff ? diff.views[keys.indexOf(value)] : reading(text));
         const from = element('button', 'Start from ' + value);
         from.className = 'from';
         from.onclick = () => { input.value = text; input.oninput(); input.focus(); };
@@ -178,6 +219,16 @@ async function start() {
     note.setAttribute('aria-label', note.placeholder);
     note.oninput = () => { entry.note = note.value; save(); };
     box.append(correction, note);
+    if (diff?.compact) {
+      const full = element('details');
+      full.append(element('summary', 'Full lines'));
+      for (const k of keys) {
+        const line = element('p');
+        line.append(element('b', k + ' '), reading(part.options[k]));
+        full.append(line);
+      }
+      box.append(full);
+    }
     const raw = Object.entries(part.options || {}).filter(([key, val]) => ['A','B','C'].includes(key) && val.includes('<'));
     if (raw.length) {
       const details = element('details');
