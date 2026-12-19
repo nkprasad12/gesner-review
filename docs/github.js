@@ -76,6 +76,23 @@ function setupTransfers(packet, getAnswers) {
     finally { el('forget').disabled = el('test').disabled = field.disabled = false; }
   };
 
+  // One-time setup link: #token=... (the fragment is never sent to any server).
+  // Ask before saving so the link can be opened on a laptop just to make a QR code.
+  const linked = /^#token=(.+)$/.exec(location.hash);
+  if (linked) {
+    const token = decodeURIComponent(linked[1]).trim();
+    if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(token)) {
+      history.replaceState(null, '', location.pathname + location.search);
+      alert('The setup link does not contain a valid GitHub token.');
+    } else if (confirm('This link contains a GitHub token.\n\nSave it on THIS device?\n\nChoose Cancel on the computer you are using to show the QR code; choose OK on your phone.')) {
+      try {
+        localStorage.setItem(storageKey, token);
+        alert('Token saved on this device. Use Settings → Test token to check it.');
+      } catch { alert('Storage unavailable. Token not saved.'); }
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+  }
+
   let submission;
   try { submission = localStorage.getItem(uidKey); } catch { /* session only */ }
   function newId() {
