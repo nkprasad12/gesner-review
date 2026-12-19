@@ -143,6 +143,8 @@ async function start() {
     correction.append(input);
     correction.hidden = entry.choice !== 'neither';
     const controls = [];
+    const minor = element('div');
+    minor.className = 'minor';
     const labels = {neither: 'Neither', cant_tell: 'Can’t tell', line_shift: 'Same text, different breaks', agreed_ok: 'Correct', agreed_error: 'Shared error'};
     for (const value of part.allowed) {
       const option = element('button');
@@ -166,8 +168,9 @@ async function start() {
         save();
       };
       controls.push(option);
-      box.append(option);
+      (['A','B','C'].includes(value) ? box : minor).append(option);
     }
+    if (minor.childElementCount) box.append(minor);
     const note = element('textarea');
     note.rows = 1;
     note.value = entry.note || '';
