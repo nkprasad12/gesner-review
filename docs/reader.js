@@ -99,6 +99,13 @@ async function start() {
   const packet = await load(folder + 'packet.json');
   const {id, cards, columns, storage_key} = packet;
   if (id !== page) return fail();
+  // Fold position, question and progress into one slim header bar.
+  document.body.classList.add('reviewing');
+  const bar = document.querySelector('body > header');
+  bar.insertBefore($('position'), $('settings'));
+  bar.insertBefore($('question'), $('settings'));
+  bar.append($('progress'));
+  $('settings').textContent = '⚙';
   let state = {};
   try { state = JSON.parse(localStorage.getItem(storage_key)) || {}; }
   catch { $('error').textContent = 'Browser storage unavailable.'; }
@@ -151,7 +158,7 @@ async function start() {
     $('progress').max = cards.length;
     $('progress').value = answered;
     $('position').textContent = index === cards.length ? `${id} · ${answered} cards reviewed` :
-      `Card ${index + 1} of ${cards.length} · ${answered} answered`;
+      `${index + 1}/${cards.length} · ${answered} ✓`;
     $('jump').disabled = answered === cards.length;
     $('finishReview').disabled = answered !== cards.length;
     $('next').textContent = model.complete(cards[index]) ? (index + 1 === cards.length ? 'Finish' : 'Next') : 'Skip';
@@ -250,14 +257,17 @@ async function start() {
     $('receipt').replaceChildren();
     window.scrollTo(0, 0);
     if (!card) {
+      $('question').replaceChildren();
       $('position').textContent = `${id} · ${cards.length} cards reviewed`;
       return;
     }
     $('back').disabled = index === 0;
     $('next').disabled = false;
-    const kind = card.kind === 'agreed' ? 'Agreed sample' : card.kind === 's0_flag' ? 'Structural flag' :
-      card.kind.startsWith('sample_') ? 'Sample' : card.group.includes('unsure') ? 'Unsure' : 'Compare readings';
-    $('question').textContent = `${kind} · ${card.column} : ${card.line}`;
+    const kind = card.kind === 'agreed' ? 'Agreed' : card.kind === 's0_flag' ? 'Flag' :
+      card.kind.startsWith('sample_') ? 'Sample' : card.group.includes('unsure') ? 'Unsure' : '';
+    $('question').replaceChildren();
+    if (kind) { $('question').append(element('span', kind)); $('question').lastChild.className = 'tag'; }
+    $('question').append(`${card.column}:${card.line}`);
     $('caption').replaceChildren();
     if (card.auto) $('caption').append('Automatic default: false alarm. ');
     if (card.caption) $('caption').append(card.caption);

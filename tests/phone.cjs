@@ -70,7 +70,7 @@ async function test(browser) {
   await page.fill('#expiry', '');
   await tap('dismiss');
   await page.tap('#pages a');
-  await expect('position', 'Card 1 of 98');
+  await expect('position', /^1\/98 /);
   assert(await page.isDisabled('#finishReview'));
   await page.tap('button[value=false_alarm]');
   await tap('openColumn');
@@ -83,13 +83,13 @@ async function test(browser) {
   assert(await next.isVisible());
   assert(await next.isEnabled());
   await next.tap();
-  await expect('position', 'Card 2 of 98');
+  await expect('position', /^2\/98 /);
   await page.getByRole('button', {name: 'Skip', exact: true}).tap();
-  await expect('position', 'Card 3 of 98');
+  await expect('position', /^3\/98 /);
   await tap('back');
-  await expect('position', 'Card 2 of 98');
+  await expect('position', /^2\/98 /);
   await page.reload();
-  await expect('position', 'Card 2 of 98');
+  await expect('position', /^2\/98 /);
   await page.waitForFunction(() => document.getElementById('scan').naturalWidth > 0);
   await page.locator('button[value=A]').first().tap();
   await shot('spans');
@@ -98,9 +98,9 @@ async function test(browser) {
   await page.locator('textarea[aria-label="Corrected reading"]').nth(1).fill('μύζης');
   await page.locator('button[value=cant_tell]').last().tap();
   await expect('preview', 'μύζης');
-  await expect('position', '2 answered');
+  await expect('position', '· 2 ✓');
   await tap('jump');
-  await expect('position', 'Card 3 of 98');
+  await expect('position', /^3\/98 /);
   await tap('openColumn');
   await page.waitForFunction(() => document.getElementById('columnScan').src.endsWith('v3c0737.jpg') && document.getElementById('columnScan').naturalWidth > 0);
   await shot('column');
@@ -114,7 +114,7 @@ async function test(browser) {
     localStorage.setItem(storage_key, JSON.stringify(state));
   }, packet);
   await page.reload();
-  await expect('position', '98 answered');
+  await expect('position', '· 98 ✓');
   await tap('finishReview');
   await expect('position', '98 cards reviewed');
   for (const [state, reason] of [['401', '401'], ['offline', 'Network error']]) {

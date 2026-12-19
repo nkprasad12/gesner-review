@@ -68,6 +68,18 @@ progress { width: 100%; accent-color: var(--ink); margin-bottom: .7rem; height: 
 #choices .minor button { flex: 1; margin: 0; text-align: center; padding: .4rem .3rem; font: .95rem/1.3 system-ui, sans-serif; }
 #choices .minor button small { font-size: .78rem; }
 #choices textarea { padding: .35rem .5rem; }
+/* Review pages: one slim bar instead of title, position, progress and question rows. */
+#home { display: none; }
+body.reviewing { padding-top: .3rem; }
+body.reviewing header { flex-wrap: wrap; align-items: center; gap: .1rem .5rem; padding-bottom: 0; border: 0; justify-content: flex-start; }
+body.reviewing h1 { display: none; }
+body.reviewing #home { display: block; font: 1.8rem/1 Georgia, serif; text-decoration: none; padding: 0 .2rem .25rem 0; }
+body.reviewing header #position { margin: 0; font-size: .95rem; white-space: nowrap; }
+body.reviewing header #question { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; margin: 0; font: .92rem/1.3 system-ui, sans-serif; text-align: right; white-space: nowrap; }
+body.reviewing #settings { padding: .1rem .4rem; font-size: 1.15rem; }
+body.reviewing header progress { order: 9; flex-basis: 100%; height: .25rem; margin: .25rem 0 0; }
+.tag { display: inline-block; margin-right: .35rem; padding: 0 .4em; border-radius: .4em; background: #f3e3d0; color: #7a3e10; font: 600 .75rem/1.6 system-ui, sans-serif; vertical-align: .1em; }
+body.reviewing #caption:empty { display: none; }
 #pinned #context { margin-bottom: .5rem; }
 /* Options show only the window around the differing words. */
 mark.diff { background: #ffd76a; color: inherit; border-radius: 3px; padding: 0 .1em; box-shadow: 0 0 0 1px #c9940a55; }
