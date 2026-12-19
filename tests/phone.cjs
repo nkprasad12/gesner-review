@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const path = require('node:path');
 const fs = require('node:fs');
 const origin = 'https://nkprasad12.github.io/gesner-review/';
+const docs = process.env.PAGES_ROOT || path.resolve(__dirname, '../docs');
 const api = 'https://api.github.com/repos/nkprasad12/gesner-review';
 const token = 'dummy-test-input';
 const sha = '0123456789abcdef'.repeat(2) + '01234567';
@@ -22,8 +23,8 @@ async function test(browser) {
     assert(!url.includes(token));
     if (url.startsWith(origin)) {
       assert(!req.headers().authorization);
-      if (url === origin + 'packets/index.json') return route.fulfill({json: [{id: '2026-12-17a', count: 98}]});
-      return route.fulfill({path: path.join(__dirname, '../docs', url.slice(origin.length).split('?')[0] || 'index.html')});
+      if (!process.env.PAGES_ROOT && url === origin + 'packets/index.json') return route.fulfill({json: [{id: '2026-12-17a', count: 98}]});
+      return route.fulfill({path: path.join(docs, url.slice(origin.length).split('?')[0] || 'index.html')});
     }
     assert(url.startsWith(api));
     const reply = (json, status = 200) => route.fulfill({json, status});
@@ -78,6 +79,15 @@ async function test(browser) {
   await tap('draft');
   await expect('receipt', 'Draft saved');
   assert.match([...files.keys()][0], /\/drafts\/2026-12-17a-.*-draft-\d+.json$/);
+  const next = page.getByRole('button', {name: 'Next', exact: true});
+  assert(await next.isVisible());
+  assert(await next.isEnabled());
+  await next.tap();
+  await expect('position', 'Card 2 of 98');
+  await page.getByRole('button', {name: 'Skip', exact: true}).tap();
+  await expect('position', 'Card 3 of 98');
+  await tap('back');
+  await expect('position', 'Card 2 of 98');
   await page.reload();
   await expect('position', 'Card 2 of 98');
   await page.waitForFunction(() => document.getElementById('scan').naturalWidth > 0);
@@ -95,7 +105,7 @@ async function test(browser) {
   await page.waitForFunction(() => document.getElementById('columnScan').src.endsWith('v3c0737.jpg') && document.getElementById('columnScan').naturalWidth > 0);
   await shot('column');
   await tap('closeColumn');
-  const packet = require('../docs/packets/2026-12-17a/packet.json');
+  const packet = require(path.join(docs, 'packets/2026-12-17a/packet.json'));
   await page.evaluate(({storage_key, cards}) => {
     const state = JSON.parse(localStorage.getItem(storage_key));
     for (const card of cards.slice(2)) {
@@ -141,7 +151,7 @@ async function test(browser) {
   await tap('submit');
   await expect('receipt', 'Set up a token');
   assert.deepEqual(errors, []);
-  console.log('Pixel 5: settings, draft, reload, 401, offline, fallback, commit, 409/422 retries, collision and forget passed');
+  console.log('Pixel 5: Next, Skip, Back, settings, draft, reload, 401, offline, fallback, commit, 409/422 retries, collision and forget passed');
 }
 
 (async () => {
