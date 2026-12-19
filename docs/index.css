@@ -1,4 +1,5 @@
 :root { font: 17px/1.5 system-ui, sans-serif; color: #292824; background: #f8f6ef; --ink: #144e47; }
+[hidden] { display: none !important; }
 body { max-width: 35rem; margin: auto; padding: 1.2rem 5vw 3rem; }
 header, nav { display: flex; align-items: center; justify-content: space-between; gap: .7rem; }
 header { border-bottom: 1px solid #c9c5b6; padding-bottom: .8rem; }

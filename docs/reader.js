@@ -274,6 +274,7 @@ async function start() {
     if (card.kind === 'agreed') $('caption').append(reading(card.options.agreed_ok));
     $('detail').hidden = !card.detail;
     if (card.detail) $('detail').src = folder + card.detail;
+    else $('detail').removeAttribute('src');
     $('detail').onerror = $('scan').onerror = fail;
     $('scan').src = $('zoom').href = folder + card.image;
     $('preview').hidden = !card.segments;
