@@ -54,7 +54,8 @@ progress { width: 100%; accent-color: var(--ink); margin-bottom: .7rem; height: 
 #choices textarea, #expiry { box-sizing: border-box; width: 100%; font: inherit; padding: .55rem; border: 1px solid #b7b5aa; border-radius: .4rem; }
 .ocr-i { font-style: italic; }
 .ocr-b, .ocr-hw { font-weight: bold; }
-.ocr-sic { text-decoration: underline dotted; }
+.ocr-sic { text-decoration: underline wavy #b5651d; text-underline-offset: 3px; }
+.sic-note { display: inline-block; margin: 0 .25em; padding: 0 .35em; border-radius: .4em; background: #f3e3d0; color: #7a3e10; font: 600 .62em/1.6 system-ui, sans-serif; font-style: normal; vertical-align: .35em; white-space: nowrap; }
 .ocr-sup { vertical-align: super; font-size: .75em; }
 #reminder, #error { color: #8e371f; }
 #detail { max-height: 10rem; object-fit: contain; }

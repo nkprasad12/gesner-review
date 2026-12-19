@@ -17,10 +17,20 @@ function reading(raw) {
     if (tag) {
       const span = element('span');
       span.className = 'ocr-' + tag[1];
+      if (tag[1] === 'sic') {
+        const corr = token.match(/\bcorr="([^"]*)"/);
+        span.dataset.corr = corr ? corr[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&') : '';
+      }
       stack.at(-1).append(span);
       stack.push(span);
     } else if (/^<\/(i|hw|gr|sic|b|sup)>$/.test(token)) {
-      if (stack.length > 1) stack.pop();
+      const closed = stack.length > 1 ? stack.pop() : null;
+      if (closed && closed.className === 'ocr-sic') {
+        // Show the editorial correction next to the printed form.
+        const note = element('span', closed.dataset.corr ? `sic → ${closed.dataset.corr}` : 'sic');
+        note.className = 'sic-note';
+        closed.after(note);
+      }
     } else stack.at(-1).append(token);
   }
   return output;
