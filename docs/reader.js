@@ -190,6 +190,7 @@ async function start() {
       return;
     }
     $('back').disabled = index === 0;
+    $('next').disabled = false;
     const kind = card.kind === 'agreed' ? 'Agreed sample' : card.kind === 's0_flag' ? 'Structural flag' :
       card.kind.startsWith('sample_') ? 'Sample' : card.group.includes('unsure') ? 'Unsure' : 'Compare readings';
     $('question').textContent = `${kind} · ${card.column} : ${card.line}`;
