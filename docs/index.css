@@ -29,3 +29,6 @@ dialog::backdrop { background: #201e1ada; }
 dialog header { padding: .5rem 1rem; }
 #viewport { overflow: auto; overscroll-behavior: contain; flex: 1; }
 #viewport footer { padding: 1rem; }
+/* Android's tap flash can linger above the newly opened scan. */
+#tools button { -webkit-tap-highlight-color: transparent; }
+#tools button:active { background: #dfede6; }
