@@ -14,6 +14,14 @@
 <section id="review" hidden>
 <h2>Which reading fits the middle line?</h2>
 <a id="zoom" target="_blank" rel="noopener"><img id="scan" alt="Enlarged scan detail. Open for original size."></a>
+<div id="tools">
+<button id="more" aria-expanded="false" aria-controls="context">More context</button>
+<button id="openColumn" aria-haspopup="dialog">Show column</button>
+</div>
+<div id="context" class="evidence" hidden>
+<img id="excerpt" alt="Seven lines of context with the target highlighted">
+<span class="marker"></span>
+</div>
 <div id="choices"></div>
 <nav><button id="back">Back</button><button id="next" disabled>Next</button></nav>
 </section>
@@ -26,5 +34,15 @@
 </section>
 <p role="alert" id="error"></p>
 </main>
+<dialog id="columnView" aria-labelledby="columnTitle">
+<header><strong id="columnTitle"></strong><button id="closeColumn">Close</button></header>
+<div id="viewport">
+<div id="full" class="evidence">
+<img id="columnScan" alt="Full column with the target highlighted">
+<span class="marker"></span>
+</div>
+<div id="columnError" role="alert"></div>
+</div>
+</dialog>
 <footer>Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — <a href="https://mateo.uni-mannheim.de/camenaref/gesner.html">https://mateo.uni-mannheim.de/camenaref/gesner.html</a></footer>
 </html>

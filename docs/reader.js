@@ -6,13 +6,54 @@ const fail = () => { $('error').textContent = 'Sample unavailable. Reload or che
 async function start() {
   const response = await fetch(folder + 'packet.json', {cache: 'no-store'});
   if (!response.ok) throw Error('Packet unavailable');
-  const {id, cards} = await response.json();
+  const {id, cards, column} = await response.json();
   const key = `gesner-review:${id}`;
   let choices = {};
   try { choices = JSON.parse(localStorage.getItem(key)) || {}; } catch { /* memory only */ }
   let index = Math.max(0, cards.findIndex(card => !choices[card.id]));
 
+  // Packet coordinates are vertical pixel ranges in the original column.
+  function mark(frame, [top, bottom], [start, end]) {
+    const marker = frame.querySelector('.marker');
+    marker.style.top = `${100 * (top - start) / (end - start)}%`;
+    marker.style.height = `${100 * (bottom - top) / (end - start)}%`;
+  }
+
+  function toggleContext(expanded) {
+    $('context').hidden = !expanded;
+    $('more').setAttribute('aria-expanded', expanded);
+    $('more').textContent = expanded ? 'Less context' : 'More context';
+    if (!expanded) return;
+    const {context, targetY} = cards[index];
+    mark($('context'), targetY, context.boundsY);
+    $('excerpt').onerror = fail;
+    $('excerpt').src = folder + context.image;
+  }
+  $('more').onclick = () => toggleContext($('context').hidden);
+  $('viewport').append(document.querySelector('body > footer').cloneNode(true));
+  $('openColumn').onclick = () => {
+    const {line, targetY} = cards[index];
+    $('columnTitle').textContent = `${column.id} · Line ${line}`;
+    $('columnError').textContent = '';
+    mark($('full'), targetY, [0, column.height]);
+    $('columnView').showModal();
+    const image = $('columnScan');
+    const viewport = $('viewport');
+    function center() {
+      viewport.scrollTop = image.height * (targetY[0] + targetY[1]) / (2 * column.height)
+        - viewport.clientHeight / 2;
+    }
+    if (image.naturalWidth) center();
+    else {
+      image.onload = center;
+      image.onerror = () => { $('columnError').textContent = 'Column unavailable. Close and try again.'; };
+      image.src = folder + column.image;
+    }
+  };
+  $('closeColumn').onclick = () => $('columnView').close();
+
   function show() {
+    toggleContext(false);
     const card = cards[index];
     $('review').hidden = !card;
     $('finish').hidden = !!card;

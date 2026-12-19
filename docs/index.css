@@ -17,3 +17,15 @@ nav { margin: 1rem 0; }
 a { color: var(--ink); }
 footer { font-size: .8rem; color: #625d54; border-top: 1px solid #c9c5b6; padding-top: 1rem; overflow-wrap: anywhere; }
 #filename { overflow-wrap: anywhere; }
+#tools { display: flex; gap: .5rem; margin-bottom: 1rem; }
+#tools button { flex: 1; padding: .7rem .2rem; font-size: .94rem; }
+.evidence { position: relative; margin-bottom: 1rem; }
+.evidence img { margin: 0; }
+.marker { position: absolute; inset-inline: 0; pointer-events: none; background: #ffbd003b; box-shadow: inset 5px 0 #a3430e, inset -5px 0 #a3430e; }
+body:has(dialog[open]) { overflow: hidden; }
+dialog { margin: auto; border: 0; padding: 0; color: inherit; background: #f8f6ef; width: min(100%, 52rem); max-width: none; height: 100dvh; max-height: none; }
+dialog[open] { display: flex; flex-direction: column; }
+dialog::backdrop { background: #201e1ada; }
+dialog header { padding: .5rem 1rem; }
+#viewport { overflow: auto; overscroll-behavior: contain; flex: 1; }
+#viewport footer { padding: 1rem; }

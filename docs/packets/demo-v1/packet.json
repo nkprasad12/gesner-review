@@ -1,8 +1,18 @@
 {
   "id": "demo-v1",
-  "column": "v3c0731",
+  "column": {"id": "v3c0731", "image": "v3c0731.jpg", "height": 2767},
   "cards": [
-    {"id":"demo-latin", "image":"36.jpg", "options":{"A":"quod feram querelam", "B":"quod seram querelam"}},
-    {"id":"demo-greek", "image":"77.jpg", "options":{"A":"πησόμενος", "B":"πεισόμενος"}}
+    {
+      "id": "demo-latin", "image": "36.jpg", "line": 36,
+      "targetY": [968, 1002],
+      "context": {"image": "36-context.jpg", "boundsY": [890, 1076]},
+      "options": {"A": "quod feram querelam", "B": "quod seram querelam"}
+    },
+    {
+      "id": "demo-greek", "image": "77.jpg", "line": 77,
+      "targetY": [1993, 2032],
+      "context": {"image": "77-context.jpg", "boundsY": [1914, 2127]},
+      "options": {"A": "πησόμενος", "B": "πεισόμενος"}
+    }
   ]
 }
