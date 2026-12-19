@@ -6,7 +6,7 @@ Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibl
 
 ## One-time setup on Android
 
-The [published reader](https://nkprasad12.github.io/gesner-review/) uses GitHub Pages (`main`, `/docs`). Public scans, answers and drafts may remain in Git history even after deletion. No corporate network or GitHub Mobile app is required.
+The [published reader](https://nkprasad12.github.io/gesner-review/) uses GitHub Pages (`gh-pages`, `/` root). Public scans, answers and drafts may remain in Git history even after deletion. No corporate network or GitHub Mobile app is required.
 
 - [ ] In Chrome, sign in to GitHub as the repository owner. Go to your avatar → **Settings → Developer settings → Personal access tokens → [Fine-grained tokens](https://github.com/settings/personal-access-tokens) → Generate new token**. Do not use a classic token.
 - [ ] Name it `Gesner phone review`. Select resource owner **nkprasad12** and a short expiration, e.g. **30 days**.
@@ -25,11 +25,14 @@ The [published reader](https://nkprasad12.github.io/gesner-review/) uses GitHub 
 
 ## Publish and ingest from the workstation
 
-1. From the sibling OCR checkout, run `.venv/bin/python -m src.production.phone_packet results/production/review_2026-12-17a.html` for a new frozen page, substituting its actual filename. This requires the original column images and refuses to overwrite an existing packet. Do not regenerate a page already under review.
-2. Add its ID and card count to [the active list](docs/packets/index.json). Review the generated assets and metadata before publishing both together. Keep the original desktop HTML locally: private pipeline annotations are intentionally not published.
-3. In the OCR checkout, `python3 -m src.production.phone_ingest --fetch --page 2026-12-17a` reads the sibling review repo’s remote inbox and validates against local issued data. Without `--fetch`, it inspects local HEAD. Drafts are ignored. On a conflict, compare candidates before selecting `--submission UUID`.
-4. The command stages a desktop-compatible answer file in the OCR checkout under `results/production/answers/`, records a local receipt and **never applies it**. Hand it off for separate application. After application, reconcile remote changes, remove the packet directory and active list entry together and republish. This removes the live review, not public history.
+`main` stores reader source and phone submissions, not packet assets. The publisher takes committed `main` reader files from this local checkout and writes a **new single-root `gh-pages` branch** at the same project URL. No branch switch is needed in this checkout. Use one authoritative publishing workstation. A force push removes earlier snapshots from branch history but cannot purge existing clones, caches, or older `main` history.
+
+1. From the sibling OCR checkout, issue each new phone page once: `.venv/bin/python -m src.production.phone_packet results/production/review_2026-12-17a.html` (substitute the new filename). Do not issue pages in progress on desktop. Keep the original desktop HTML, column images, and ignored `docs/packets/` directories. These directories define the issued set used by publication and ingestion. **Do not clean them between runs.** On a new workstation restore every issued, unapplied page from its original before publishing.
+2. Run `.venv/bin/python -m src.production.phone_publish` for an offline dry run. Check the active list and hygiene report. The publisher rebuilds all issued dated packets except those in `data/production/applied_answers.json`, verifies them against the issued local copies, and regenerates `packets/index.json` at the site root. If a packet changed, investigate rather than replacing it under an active storage key.
+3. To publish non-interactively after the nightly batch, run `.venv/bin/python -m src.production.phone_publish --push` once. This repeats checks and replaces **only** `gh-pages` on the dedicated review repo. Requires the normal authorized SSH setup. For the initial migration, publish this branch before removing the live packets from remote `main`. Switch **Settings → Pages → Deploy from a branch → gh-pages → / (root) → Save** and verify the bookmarked page before updating remote `main`.
+4. Run `python3 -m src.production.phone_ingest --fetch --page 2026-12-17a` from the OCR checkout to read the remote `main` inbox and validate against local issued data. Without `--fetch`, it inspects local HEAD. Drafts are ignored. Compare competing submissions before selecting `--submission UUID`.
+5. Ingestion stages desktop-compatible JSON under `results/production/answers/` and records a local receipt. It **does not apply** answers. After separate application updates the ledger, rerun publication to remove the applied page. Preserve the local packet for reproducibility.
 
 ## Local verification
 
-With Node, Playwright and its Chromium browser installed, run `node tests/phone.cjs`. The Pixel 5 test intercepts all requests and uses only a dummy token. No real credential or GitHub writes are needed.
+With the local 17a packet, Node, Playwright and its Chromium browser installed, run `node tests/phone.cjs`. The Pixel 5 test intercepts all requests and uses only a dummy token. No real credential or GitHub writes are needed.

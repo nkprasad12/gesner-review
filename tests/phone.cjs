@@ -22,6 +22,7 @@ async function test(browser) {
     assert(!url.includes(token));
     if (url.startsWith(origin)) {
       assert(!req.headers().authorization);
+      if (url === origin + 'packets/index.json') return route.fulfill({json: [{id: '2026-12-17a', count: 98}]});
       return route.fulfill({path: path.join(__dirname, '../docs', url.slice(origin.length).split('?')[0] || 'index.html')});
     }
     assert(url.startsWith(api));
