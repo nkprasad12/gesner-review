@@ -1,9 +1,22 @@
 'use strict';
 
-function setupTransfers(packet, getAnswers) {
+function setupSettings() {
   const repo = 'nkprasad12/gesner-review';
   const storageKey = 'gesner-review:github-token';
-  const uidKey = `gesner-review:submission:${packet}`;
+  const expiryKey = storageKey + ':expiry';
+  const expiry = document.getElementById('expiry');
+  const reminder = document.getElementById('reminder');
+  function remind() {
+    const days = Math.ceil((Date.parse(expiry.value + 'T00:00:00') - Date.now()) / 86400000);
+    reminder.hidden = !expiry.value || days > 7;
+    reminder.textContent = days > 0 ? `Token expires in ${days} days. Renew in Settings.` : 'Check token expiry in Settings.';
+  }
+  try { expiry.value = localStorage.getItem(expiryKey) || ''; } catch { /* optional */ }
+  remind();
+  expiry.onchange = () => {
+    try { localStorage.setItem(expiryKey, expiry.value); remind(); }
+    catch { status.textContent = 'Unable to save reminder.'; }
+  };
   const readerOrigin = 'https://nkprasad12.github.io';
   const el = id => document.getElementById(id);
   const receipt = el('receipt');
@@ -55,6 +68,9 @@ function setupTransfers(packet, getAnswers) {
   el('forget').onclick = () => {
     try {
       localStorage.removeItem(storageKey);
+      localStorage.removeItem(expiryKey);
+      expiry.value = '';
+      remind();
       resetField();
       status.textContent = 'Token removed from this browser.';
     } catch { status.textContent = 'Storage unavailable. Clear site data in your browser.'; }
@@ -93,6 +109,12 @@ function setupTransfers(packet, getAnswers) {
     }
   }
 
+  return {el, receipt, savedToken, api, message, ReviewError, requireOK, repo};
+}
+
+function setupTransfers(packet, getAnswers, settings) {
+  const {el, receipt, savedToken, api, message, ReviewError, requireOK, repo} = settings;
+  const uidKey = `gesner-review:submission:${packet}`;
   let submission;
   try { submission = localStorage.getItem(uidKey); } catch { /* session only */ }
   function newId() {
@@ -100,10 +122,19 @@ function setupTransfers(packet, getAnswers) {
     try { localStorage.setItem(uidKey, submission); } catch { /* session only */ }
   }
   if (!/^[0-9a-f-]{36}$/.test(submission)) newId();
+  // Keep byte-identical retries, including exported_at, across reloads.
+  let exportedAt;
+  function invalidate() {
+    exportedAt = undefined;
+    try { localStorage.removeItem(uidKey + ':at'); } catch { /* session only */ }
+  }
   function snapshot(draftTime) {
+    try { exportedAt ||= localStorage.getItem(uidKey + ':at'); } catch { /* session only */ }
+    exportedAt ||= new Date().toISOString();
+    try { localStorage.setItem(uidKey + ':at', exportedAt); } catch { /* session only */ }
     const suffix = draftTime ? `-draft-${draftTime}` : '';
     const filename = `${packet}-${submission}${suffix}.json`;
-    const json = JSON.stringify({packet, submission, answers: getAnswers()}, null, 2);
+    const json = JSON.stringify({packet, submission, exported_at: exportedAt, ...getAnswers()}, null, 2);
     return {json, filename};
   }
   function report(draft, sha, path) {
@@ -119,7 +150,7 @@ function setupTransfers(packet, getAnswers) {
     const token = savedToken();
     const timestamp = draft ? Date.now() : null;
     // Freeze the snapshot during any asynchronous conflict resolution.
-    const controls = document.querySelectorAll('main button, #settings');
+    const controls = document.querySelectorAll('main button, main textarea, #settings');
     const previous = Array.from(controls, button => button.disabled);
     controls.forEach(button => button.disabled = true);
     receipt.textContent = 'Saving to GitHub…';
@@ -165,5 +196,5 @@ function setupTransfers(packet, getAnswers) {
   }
   el('submit').onclick = () => send(false);
   el('draft').onclick = () => send(true);
-  return {snapshot};
+  return {snapshot, invalidate};
 }

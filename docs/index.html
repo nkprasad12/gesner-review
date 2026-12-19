@@ -3,13 +3,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Two sample readings from Gesner’s 1749 dictionary for testing phone review transfers.">
+<meta name="description" content="Review readings from Gesner’s 1749 Latin and Greek dictionary.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Gesner 1749 · Phone review</title>
 <link rel="stylesheet" href="index.css">
 <script defer src="github.js"></script>
+<script defer src="answers.js"></script>
 <script defer src="reader.js"></script>
-<header><h1>Gesner 1749</h1><button id="settings">Settings</button></header>
+<header><h1><a href="./">Gesner 1749</a></h1><button id="settings">Settings</button></header>
 <dialog id="preferences" aria-labelledby="settingsTitle">
 <header><h2 id="settingsTitle">GitHub settings</h2><button id="dismiss">Close</button></header>
 <section>
@@ -17,14 +18,21 @@
 <label for="token">Personal access token</label>
 <input id="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="none">
 <p>Testing saves a valid token on this device. All sites on nkprasad12.github.io share this browser storage. Use only on a trusted device.</p>
+<label for="expiry">Remind me before token expiry</label>
+<input type="date" id="expiry">
 <nav><button id="test">Test token</button><button id="forget">Forget token</button></nav>
 <p id="tokenStatus" role="status"></p>
 </section>
 </dialog>
 <main>
-<p id="position" aria-live="polite">Loading sample…</p>
+<p id="reminder" role="status" hidden></p>
+<section id="landing" hidden><h2>Active reviews</h2><div id="pages"></div></section>
+<p id="position" aria-live="polite">Loading review…</p>
 <section id="review" hidden>
-<h2>Which reading fits the middle line?</h2>
+<progress id="progress" aria-label="Answered cards"></progress>
+<h2 id="question"></h2>
+<p id="caption"></p>
+<img id="detail" hidden alt="Detail of the disputed reading">
 <a id="zoom" target="_blank" rel="noopener"><img id="scan" alt="Enlarged scan detail. Open for original size."></a>
 <div id="tools">
 <button id="more" aria-expanded="false" aria-controls="context">More context</button>
@@ -34,12 +42,14 @@
 <img id="excerpt" alt="Seven lines of context with the target highlighted">
 <span class="marker"></span>
 </div>
+<p id="preview" hidden></p>
 <div id="choices"></div>
 <nav><button id="back">Back</button><button id="next" disabled>Next</button></nav>
+<nav><button id="jump">Next unanswered</button><button id="finishReview">Finish</button></nav>
 <button id="draft">Save draft to public GitHub</button>
 </section>
 <section id="finish" hidden>
-<h2>Return your two decisions</h2>
+<h2>Submit completed review</h2>
 <p>Submit to the public GitHub inbox. If needed, add a token in Settings.</p>
 <button id="submit">Submit answers</button>
 <nav><button id="edit">Review again</button><button id="download">Download JSON</button></nav>

@@ -39,3 +39,22 @@ button:active { filter: brightness(.92); }
 #submit, #test { background: var(--ink); color: white; }
 #submit, #draft { width: 100%; }
 #receipt, #tokenStatus { font-weight: 600; color: var(--ink); }
+h1 a { color: inherit; text-decoration: none; }
+#landing { margin: 2rem auto; }
+#pages a { display: block; padding: 1rem; background: white; border-radius: .4rem; margin-bottom: .6rem; }
+progress { width: 100%; accent-color: var(--ink); margin-bottom: .7rem; height: .5rem; }
+#position { margin-bottom: 0; }
+#question { font-size: 1.25rem; }
+#preview, #caption { font: 1.13rem/1.4 Georgia, serif; overflow-wrap: anywhere; }
+#choices button, #choices details { overflow-wrap: anywhere; }
+#choices small { display: block; font: .92rem/1.4 system-ui; margin-top: .25rem; }
+#choices .from { width: auto; margin-right: .3rem; font: .9rem system-ui; padding: .6rem; }
+#choices section + section { border-top: 1px solid #c9c5b6; margin-top: 1rem; }
+#choices h3 { font-size: 1rem; margin-block: .7rem; }
+#choices textarea, #expiry { box-sizing: border-box; width: 100%; font: inherit; padding: .55rem; border: 1px solid #b7b5aa; border-radius: .4rem; }
+.ocr-i { font-style: italic; }
+.ocr-b, .ocr-hw { font-weight: bold; }
+.ocr-sic { text-decoration: underline dotted; }
+.ocr-sup { vertical-align: super; font-size: .75em; }
+#reminder, #error { color: #8e371f; }
+#detail { max-height: 10rem; object-fit: contain; }

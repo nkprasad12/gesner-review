@@ -1,6 +1,6 @@
-# Gesner 1749 · phone transfer test
+# Gesner 1749 · phone review
 
-Two synthetic decisions using scan details from column v3c0731, lines 36 and 77. No answer key. The demo JSON is **not** a production answer file. Nothing is applied automatically.
+Review an active production page against its original scans. Submitting records your decisions; it does **not** apply them to the dictionary.
 
 Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — https://mateo.uni-mannheim.de/camenaref/gesner.html
 
@@ -15,13 +15,20 @@ The [published reader](https://nkprasad12.github.io/gesner-review/) uses GitHub 
 
 **Storage trade-off:** the token can modify this entire repo, including the reader, not just the inbox. The reader stores it in localStorage, shared by **all** pages on the nkprasad12.github.io origin, and sends it only to the GitHub API in an authorization header. Use only on a trusted device if you trust every site on that origin. Never include the token in a URL, note, export, screenshot, chat, commit or issue. **Forget token** removes the saved copy in this browser only; revoke it in GitHub’s fine-grained token settings if lost, exposed or no longer needed. To rotate, forget the old token, generate a replacement and repeat setup.
 
-## Phone round trip
+## Review on the phone
 
-- [ ] Open the reader on home Wi-Fi, without corporate VPN. Check the attribution and tap the first scan to enlarge it. Try **More context** (three lines above and below), then **Show column**. Check line 36 is highlighted. Pinch-zoom, pan, zoom out and tap **Close**. Check the same card and context remain.
-- [ ] Select **A**. Optionally tap **Save draft to public GitHub** to test write access. Confirm the commit link. Drafts are public snapshots under `drafts/`, not submissions or automatic backups. Reload resumes from browser storage, not from GitHub.
-- [ ] Go to the Greek card, check line 77, select **B**, then **Finish → Submit answers**. These are transport test inputs, not asserted readings. Expect **Answers submitted** and a commit link; verify its `inbox/demo-v1-…json` file. No browser file picker needed.
-- [ ] If interrupted, retry unchanged. A matching file counts as success; a different file is never overwritten and gets a new submission ID. On 401 replace the token; on 403 check Contents permission, branch rules and rate limits. **Download JSON** is a local fallback; manual web upload may fail on Android. Never upload a second copy after a successful submission.
-- [ ] On the workstation in this repository, run `python3 check_inbox.py --fetch`. Expect the inspected commit, `VALID`, the filename and `['A', 'B']`. It reads only inbox JSON and expects exactly one demo submission. Check competing submissions manually. Without `--fetch`, the validator inspects local HEAD. Review incoming commits before integrating them into local `main`.
+- [ ] In **Settings**, optionally enter the token expiry date from GitHub. The reader displays a reminder when opened within seven days of expiry. This setting does not renew the token.
+- [ ] Choose an active page. Reopening it resumes at the first unanswered card. Use **More context** to see three lines above and below, or **Show column** to read the full scan centered on the marked line. Pinch to zoom; **Close** returns to the same card.
+- [ ] Choose a reading per disputed span. **Original markup** shows editorial detail. **Neither** permits typing a correction or starting from a candidate; leave the correction blank for an unknown reading. **Can’t tell** is a decision. Tap an already selected choice to clear it. Notes are public on upload.
+- [ ] **Skip** and **Next unanswered** let you return later. Progress is local to this browser. **Save draft to public GitHub** creates an optional dated snapshot under `drafts/`, not an inbox submission. No automatic recovery from remote drafts.
+- [ ] After all cards are answered, choose **Finish → Submit answers**. Look for the GitHub commit link and keep local progress until processing is confirmed. On failure retry unchanged. Identical files count as success; conflicting submissions are never overwritten. **Download JSON** provides the same file as a local backup.
+
+## Publish and ingest from the workstation
+
+1. From the sibling OCR checkout, run `.venv/bin/python -m src.production.phone_packet results/production/review_2026-12-17a.html` for a new frozen page, substituting its actual filename. This requires the original column images and refuses to overwrite an existing packet. Do not regenerate a page already under review.
+2. Add its ID and card count to [the active list](docs/packets/index.json). Review the generated assets and metadata before publishing both together. Keep the original desktop HTML locally: private pipeline annotations are intentionally not published.
+3. In the OCR checkout, `python3 -m src.production.phone_ingest --fetch --page 2026-12-17a` reads the sibling review repo’s remote inbox and validates against local issued data. Without `--fetch`, it inspects local HEAD. Drafts are ignored. On a conflict, compare candidates before selecting `--submission UUID`.
+4. The command stages a desktop-compatible answer file in the OCR checkout under `results/production/answers/`, records a local receipt and **never applies it**. Hand it off for separate application. After application, reconcile remote changes, remove the packet directory and active list entry together and republish. This removes the live review, not public history.
 
 ## Local verification
 

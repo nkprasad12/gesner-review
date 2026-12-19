@@ -22,7 +22,7 @@ async function test(browser) {
     assert(!url.includes(token));
     if (url.startsWith(origin)) {
       assert(!req.headers().authorization);
-      return route.fulfill({path: path.join(__dirname, '../docs', url.slice(origin.length) || 'index.html')});
+      return route.fulfill({path: path.join(__dirname, '../docs', url.slice(origin.length).split('?')[0] || 'index.html')});
     }
     assert(url.startsWith(api));
     const reply = (json, status = 200) => route.fulfill({json, status});
@@ -61,16 +61,51 @@ async function test(browser) {
   await tap('test');
   await expect('tokenStatus', 'Token saved');
   assert.equal(await page.inputValue('#token'), '');
-  await shot('settings');
+  await page.fill('#expiry', '2020-01-01');
   await tap('dismiss');
-  await page.tap('button[value=A]');
+  await expect('reminder', 'Check token expiry');
+  await tap('settings');
+  await page.fill('#expiry', '');
+  await tap('dismiss');
+  await page.tap('#pages a');
+  await expect('position', 'Card 1 of 98');
+  assert(await page.isDisabled('#finishReview'));
+  await page.tap('button[value=false_alarm]');
+  await tap('openColumn');
+  await page.waitForFunction(() => document.getElementById('columnScan').naturalWidth > 0);
+  await tap('closeColumn');
   await tap('draft');
   await expect('receipt', 'Draft saved');
-  assert.match([...files.keys()][0], /\/drafts\/demo-v1-.*-draft-\d+.json$/);
+  assert.match([...files.keys()][0], /\/drafts\/2026-12-17a-.*-draft-\d+.json$/);
   await page.reload();
-  await page.tap('button[value=B]');
-  await tap('next');
-  await expect('position', 'All cards reviewed');
+  await expect('position', 'Card 2 of 98');
+  await page.waitForFunction(() => document.getElementById('scan').naturalWidth > 0);
+  await page.locator('button[value=A]').first().tap();
+  await shot('spans');
+  await page.locator('button[value=neither]').nth(1).tap();
+  await page.getByText('Start from B').filter({visible:true}).tap();
+  await page.locator('textarea[aria-label="Corrected reading"]').nth(1).fill('μύζης');
+  await page.locator('button[value=cant_tell]').last().tap();
+  await expect('preview', 'μύζης');
+  await expect('position', '2 answered');
+  await tap('jump');
+  await expect('position', 'Card 3 of 98');
+  await tap('openColumn');
+  await page.waitForFunction(() => document.getElementById('columnScan').src.endsWith('v3c0737.jpg') && document.getElementById('columnScan').naturalWidth > 0);
+  await shot('column');
+  await tap('closeColumn');
+  const packet = require('../docs/packets/2026-12-17a/packet.json');
+  await page.evaluate(({storage_key, cards}) => {
+    const state = JSON.parse(localStorage.getItem(storage_key));
+    for (const card of cards.slice(2)) {
+      for (const part of card.segments || [card]) state[part.id] = {choice:part.allowed[0]};
+    }
+    localStorage.setItem(storage_key, JSON.stringify(state));
+  }, packet);
+  await page.reload();
+  await expect('position', '98 answered');
+  await tap('finishReview');
+  await expect('position', '98 cards reviewed');
   for (const [state, reason] of [['401', '401'], ['offline', 'Network error']]) {
     mode = state;
     await tap('submit');
@@ -80,7 +115,8 @@ async function test(browser) {
   await shot('failure');
   const [download] = await Promise.all([page.waitForEvent('download'), tap('download')]);
   const file = fs.readFileSync(await download.path());
-  assert.deepEqual(JSON.parse(file).answers.map(a => a.choice), ['A', 'B']);
+  assert.equal(JSON.parse(file).answers.length, 110);
+  assert.equal(JSON.parse(file).answers[2].corrected_text, 'μύζης');
   mode = 'ok';
   await tap('submit');
   await expect('receipt', 'Answers submitted');

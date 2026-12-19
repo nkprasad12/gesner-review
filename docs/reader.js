@@ -1,17 +1,61 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const folder = 'packets/demo-v1/';
-const fail = () => { $('error').textContent = 'Sample unavailable. Reload or check that the packet is still active.'; };
+const fail = () => { $('error').textContent = 'Evidence unavailable. Reload or check that this page is still active.'; };
+function element(tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  return node;
+}
 
-async function start() {
-  const response = await fetch(folder + 'packet.json', {cache: 'no-store'});
+// Preserve styles without inserting OCR as HTML. The source remains visible
+// when two options differ only by markup, including editorial corrections.
+function reading(raw) {
+  const output = element('span');
+  const stack = [output];
+  for (const token of raw.split(/(<\/?(?:i|hw|gr|sic|b|sup)\b[^>]*>)/g)) {
+    const tag = token.match(/^<(i|hw|gr|sic|b|sup)\b/);
+    if (tag) {
+      const span = element('span');
+      span.className = 'ocr-' + tag[1];
+      stack.at(-1).append(span);
+      stack.push(span);
+    } else if (/^<\/(i|hw|gr|sic|b|sup)>$/.test(token)) {
+      if (stack.length > 1) stack.pop();
+    } else stack.at(-1).append(token);
+  }
+  return output;
+}
+
+async function load(url) {
+  const response = await fetch(url, {cache: 'no-store'});
   if (!response.ok) throw Error('Packet unavailable');
-  const {id, cards, column} = await response.json();
-  const key = `gesner-review:${id}`;
-  let choices = {};
-  try { choices = JSON.parse(localStorage.getItem(key)) || {}; } catch { /* memory only */ }
-  let index = Math.max(0, cards.findIndex(card => !choices[card.id]));
-
+  return response.json();
+}
+async function start() {
+  const settings = setupSettings();
+  const pages = await load('packets/index.json');
+  const page = new URLSearchParams(location.search).get('page');
+  if (!page) {
+    $('landing').hidden = false;
+    $('position').textContent = pages.length ? 'Progress saves automatically on this device.' : 'No active pages.';
+    for (const {id, count} of pages) {
+      const link = element('a', `${id} · ${count} cards →`);
+      link.href = '?page=' + encodeURIComponent(id);
+      $('pages').append(link);
+    }
+    return;
+  }
+  if (!pages.some(p => p.id === page)) return fail();
+  const folder = `packets/${page}/`;
+  const packet = await load(folder + 'packet.json');
+  const {id, cards, columns, storage_key} = packet;
+  if (id !== page) return fail();
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(storage_key)) || {}; }
+  catch { $('error').textContent = 'Browser storage unavailable.'; }
+  const model = reviewModel(packet, state);
+  const transfers = setupTransfers(id, model.exportAnswers, settings);
+  let index = Math.max(0, cards.findIndex(card => !model.complete(card)));
   // Packet coordinates are vertical pixel ranges in the original column.
   function mark(frame, [top, bottom], [start, end]) {
     const marker = frame.querySelector('.marker');
@@ -33,7 +77,8 @@ async function start() {
   $('viewport').append(document.querySelector('body > footer').cloneNode(true));
   $('openColumn').onclick = () => {
     const {line, targetY} = cards[index];
-    $('columnTitle').textContent = `${column.id} · Line ${line}`;
+    const column = columns[cards[index].column];
+    $('columnTitle').textContent = `${cards[index].column} · Line ${line}`;
     $('columnError').textContent = '';
     mark($('full'), targetY, [0, column.height]);
     $('columnView').showModal();
@@ -43,7 +88,7 @@ async function start() {
       viewport.scrollTop = image.height * (targetY[0] + targetY[1]) / (2 * column.height)
         - viewport.clientHeight / 2;
     }
-    if (image.naturalWidth) center();
+    if (image.naturalWidth && image.getAttribute('src') === folder + column.image) center();
     else {
       image.onload = center;
       image.onerror = () => { $('columnError').textContent = 'Column unavailable. Close and try again.'; };
@@ -52,65 +97,136 @@ async function start() {
   };
   $('closeColumn').onclick = () => $('columnView').close();
 
-  function show() {
+  function progress() {
+    const answered = cards.filter(model.complete).length;
+    $('progress').max = cards.length;
+    $('progress').value = answered;
+    $('position').textContent = index === cards.length ? `${id} · ${answered} cards reviewed` :
+      `Card ${index + 1} of ${cards.length} · ${answered} answered`;
+    $('jump').disabled = answered === cards.length;
+    $('finishReview').disabled = answered !== cards.length;
+    $('next').textContent = model.complete(cards[index]) ? (index + 1 === cards.length ? 'Finish' : 'Next') : 'Skip';
+    if (cards[index].segments) $('preview').textContent = 'Assembled: ' + model.preview(cards[index]);
+  }
+
+  function decision(card, part, n) {
+    const box = element('section');
+    if (card.segments) box.append(element('h3', `Span ${n + 1} of ${card.segments.length}`));
+    if (part.ligature_hint) box.append(element('small', 'Check ligature: ' + part.ligature_hint));
+    const entry = {...model.answer(card, part)};
+    function save() {
+      transfers.invalidate();
+      $('receipt').replaceChildren();
+      try { model.save(part, entry); }
+      catch { $('error').textContent = 'Not saved on device. Keep this tab open and save a draft.'; }
+      progress();
+    }
+    const correction = element('div');
+    const input = element('textarea');
+    input.setAttribute('aria-label', 'Corrected reading');
+    input.placeholder = 'Leave blank if the reading is unknown';
+    input.spellcheck = false;
+    input.setAttribute('autocorrect', 'off');
+    input.setAttribute('autocapitalize', 'off');
+    input.value = entry.corrected_text || '';
+    input.oninput = () => { entry.corrected_text = input.value; save(); };
+    correction.append(input);
+    correction.hidden = entry.choice !== 'neither';
+    const controls = [];
+    const labels = {neither: 'Neither', cant_tell: 'Can’t tell', line_shift: 'Same text, different breaks', agreed_ok: 'Correct', agreed_error: 'Shared error'};
+    for (const value of part.allowed) {
+      const option = element('button');
+      option.value = value;
+      option.setAttribute('aria-pressed', entry.choice === value);
+      const text = part.options?.[value] || '';
+      if (['A','B','C'].includes(value)) {
+        option.append(element('b', value), reading(text));
+        const from = element('button', 'Start from ' + value);
+        from.className = 'from';
+        from.onclick = () => { input.value = text; input.oninput(); input.focus(); };
+        correction.append(from);
+      } else {
+        option.textContent = labels[value] || text || value;
+        if (part.descriptions?.[value]) option.append(element('small', part.descriptions[value]));
+      }
+      option.onclick = () => {
+        entry.choice = entry.choice === value ? null : value;
+        for (const b of controls) b.setAttribute('aria-pressed', entry.choice === b.value);
+        correction.hidden = entry.choice !== 'neither';
+        save();
+      };
+      controls.push(option);
+      box.append(option);
+    }
+    const note = element('textarea');
+    note.rows = 1;
+    note.value = entry.note || '';
+    note.placeholder = 'Optional public note';
+    note.setAttribute('aria-label', note.placeholder);
+    note.oninput = () => { entry.note = note.value; save(); };
+    box.append(correction, note);
+    const raw = Object.entries(part.options || {}).filter(([key, val]) => ['A','B','C'].includes(key) && val.includes('<'));
+    if (raw.length) {
+      const details = element('details');
+      details.append(element('summary', 'Original markup'));
+      for (const [label, value] of raw) details.append(element('p', `${label}: ${value}`));
+      box.append(details);
+    }
+    return box;
+  }
+
+  function show(i) {
+    index = i;
     toggleContext(false);
     const card = cards[index];
     $('review').hidden = !card;
     $('finish').hidden = !!card;
     $('filename').textContent = '';
-    $('receipt').replaceChildren();
     $('error').textContent = '';
-    $('position').textContent = card ? `Card ${index + 1} of ${cards.length} · Tap image to enlarge` : 'All cards reviewed';
-    if (!card) return;
-    $('next').disabled = true;
+    $('receipt').replaceChildren();
+    window.scrollTo(0, 0);
+    if (!card) {
+      $('position').textContent = `${id} · ${cards.length} cards reviewed`;
+      return;
+    }
     $('back').disabled = index === 0;
-    $('next').textContent = index + 1 === cards.length ? 'Finish' : 'Next';
-    const scan = $('scan');
-    function refresh() {
-      $('next').disabled = !scan.naturalWidth || !Object.hasOwn(card.options, choices[card.id]);
-      for (const button of $('choices').children) {
-        button.setAttribute('aria-pressed', button.value === choices[card.id]);
-      }
-    }
-    scan.onerror = fail;
-    scan.onload = refresh;
-    scan.src = $('zoom').href = folder + card.image;
-    $('choices').replaceChildren();
-    for (const [label, text] of Object.entries(card.options)) {
-      const button = document.createElement('button');
-      const letter = document.createElement('b');
-      letter.textContent = button.value = label;
-      button.append(letter, text);
-      button.onclick = () => {
-        choices[card.id] = label;
-        try { localStorage.setItem(key, JSON.stringify(choices)); }
-        catch { $('error').textContent = 'Not saved. Finish before closing this tab.'; }
-        refresh();
-      };
-      $('choices').append(button);
-    }
-    refresh();
+    const kind = card.kind === 'agreed' ? 'Agreed sample' : card.kind === 's0_flag' ? 'Structural flag' :
+      card.kind.startsWith('sample_') ? 'Sample' : card.group.includes('unsure') ? 'Unsure' : 'Compare readings';
+    $('question').textContent = `${kind} · ${card.column} : ${card.line}`;
+    $('caption').replaceChildren();
+    if (card.auto) $('caption').append('Automatic default: false alarm. ');
+    if (card.caption) $('caption').append(card.caption);
+    if (card.kind === 'agreed') $('caption').append(reading(card.options.agreed_ok));
+    $('detail').hidden = !card.detail;
+    if (card.detail) $('detail').src = folder + card.detail;
+    $('detail').onerror = $('scan').onerror = fail;
+    $('scan').src = $('zoom').href = folder + card.image;
+    $('preview').hidden = !card.segments;
+    $('choices').replaceChildren(...(card.segments || [card]).map((part, n) => decision(card, part, n)));
+    progress();
   }
-  $('back').onclick = () => { index--; show(); };
-  $('next').onclick = () => { index++; show(); };
-  $('edit').onclick = () => { index = 0; show(); };
-  const transfers = setupTransfers(id, () => cards.map(card => ({
-    id: card.id, choice: choices[card.id] ?? null,
-  })));
+  function jump() {
+    for (let offset = 1; offset <= cards.length; offset++) {
+      const i = (index + offset) % cards.length;
+      if (!model.complete(cards[i])) return show(i);
+    }
+    show(cards.length);
+  }
+  $('jump').onclick = jump;
+  $('back').onclick = () => show(index - 1);
+  $('next').onclick = () => index + 1 === cards.length ? jump() : show(index + 1);
+  $('edit').onclick = () => show(0);
+  $('finishReview').onclick = jump;
   $('download').onclick = () => {
     const {json, filename} = transfers.snapshot();
-    const link = document.createElement('a');
+    const link = element('a');
     link.href = URL.createObjectURL(new Blob([json], {type: 'application/json'}));
     link.download = filename;
     link.click();
-    $('filename').textContent = `Select ${link.download} in Downloads.`;
+    $('filename').textContent = `Select ${filename} in Downloads.`;
     setTimeout(() => URL.revokeObjectURL(link.href), 30000);
   };
-  if (location.hostname.endsWith('.github.io')) {
-    $('upload').href = `https://github.com/${location.hostname.split('.')[0]}/gesner-review/upload/main/inbox`;
-  } else {
-    $('upload').textContent = 'Upload link available on GitHub Pages only.';
-  }
-  show();
+  $('upload').href = 'https://github.com/nkprasad12/gesner-review/upload/main/inbox';
+  show(index);
 }
 start().catch(fail);
