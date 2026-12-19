@@ -275,6 +275,8 @@ async function start() {
     $('detail').hidden = !card.detail;
     if (card.detail) $('detail').src = folder + card.detail;
     else $('detail').removeAttribute('src');
+    // Don't rely on CSS alone: an empty image would show its alt text.
+    $('detail').style.display = card.detail ? '' : 'none';
     $('detail').onerror = $('scan').onerror = fail;
     $('scan').src = $('zoom').href = folder + card.image;
     $('preview').hidden = !card.segments;
