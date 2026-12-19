@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Two sample readings from Gesner’s 1749 dictionary for testing phone review transfers.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Gesner 1749 · Phone review</title>
+<link rel="stylesheet" href="index.css">
+<script defer src="reader.js"></script>
+<header><h1>Gesner 1749</h1><small>Transfer demo</small></header>
+<main>
+<p id="position" aria-live="polite">Loading sample…</p>
+<section id="review" hidden>
+<h2>Which reading fits the middle line?</h2>
+<a id="zoom" target="_blank" rel="noopener"><img id="scan" alt="Enlarged scan detail. Open for original size."></a>
+<div id="choices"></div>
+<nav><button id="back">Back</button><button id="next" disabled>Next</button></nav>
+</section>
+<section id="finish" hidden>
+<h2>Return your two decisions</h2>
+<p>Download the JSON, then upload it to the public GitHub inbox and commit it to main. Nothing is sent automatically.</p>
+<nav><button id="edit">Review again</button><button id="download">Download JSON</button></nav>
+<p id="filename" role="status"></p>
+<p><a id="upload" target="_blank" rel="noopener">Open GitHub upload page ↗</a></p>
+</section>
+<p role="alert" id="error"></p>
+</main>
+<footer>Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — <a href="https://mateo.uni-mannheim.de/camenaref/gesner.html">https://mateo.uni-mannheim.de/camenaref/gesner.html</a></footer>
+</html>
