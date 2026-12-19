@@ -4,11 +4,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Two sample readings from Gesner’s 1749 dictionary for testing phone review transfers.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Gesner 1749 · Phone review</title>
 <link rel="stylesheet" href="index.css">
+<script defer src="github.js"></script>
 <script defer src="reader.js"></script>
-<header><h1>Gesner 1749</h1><small>Transfer demo</small></header>
+<header><h1>Gesner 1749</h1><button id="settings">Settings</button></header>
+<dialog id="preferences" aria-labelledby="settingsTitle">
+<header><h2 id="settingsTitle">GitHub settings</h2><button id="dismiss">Close</button></header>
+<section>
+<p>Use a short-lived fine-grained token for <strong>nkprasad12/gesner-review</strong> only, with Contents read and write.</p>
+<label for="token">Personal access token</label>
+<input id="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="none">
+<p>Testing saves a valid token on this device. All sites on nkprasad12.github.io share this browser storage. Use only on a trusted device.</p>
+<nav><button id="test">Test token</button><button id="forget">Forget token</button></nav>
+<p id="tokenStatus" role="status"></p>
+</section>
+</dialog>
 <main>
 <p id="position" aria-live="polite">Loading sample…</p>
 <section id="review" hidden>
@@ -24,14 +36,17 @@
 </div>
 <div id="choices"></div>
 <nav><button id="back">Back</button><button id="next" disabled>Next</button></nav>
+<button id="draft">Save draft to public GitHub</button>
 </section>
 <section id="finish" hidden>
 <h2>Return your two decisions</h2>
-<p>Download the JSON, then upload it to the public GitHub inbox and commit it to main. Nothing is sent automatically.</p>
+<p>Submit to the public GitHub inbox. If needed, add a token in Settings.</p>
+<button id="submit">Submit answers</button>
 <nav><button id="edit">Review again</button><button id="download">Download JSON</button></nav>
 <p id="filename" role="status"></p>
-<p><a id="upload" target="_blank" rel="noopener">Open GitHub upload page ↗</a></p>
+<details><summary>Manual upload fallback</summary><p><a id="upload" target="_blank" rel="noopener">Open GitHub upload page ↗</a></p></details>
 </section>
+<p id="receipt" role="status"></p>
 <p role="alert" id="error"></p>
 </main>
 <dialog id="columnView" aria-labelledby="columnTitle">

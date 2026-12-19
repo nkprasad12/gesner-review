@@ -58,6 +58,7 @@ async function start() {
     $('review').hidden = !card;
     $('finish').hidden = !!card;
     $('filename').textContent = '';
+    $('receipt').replaceChildren();
     $('error').textContent = '';
     $('position').textContent = card ? `Card ${index + 1} of ${cards.length} · Tap image to enlarge` : 'All cards reviewed';
     if (!card) return;
@@ -93,13 +94,14 @@ async function start() {
   $('back').onclick = () => { index--; show(); };
   $('next').onclick = () => { index++; show(); };
   $('edit').onclick = () => { index = 0; show(); };
+  const transfers = setupTransfers(id, () => cards.map(card => ({
+    id: card.id, choice: choices[card.id] ?? null,
+  })));
   $('download').onclick = () => {
-    const submission = crypto.randomUUID();
-    const answers = cards.map(card => ({id: card.id, choice: choices[card.id]}));
-    const json = JSON.stringify({packet: id, submission, answers}, null, 2);
+    const {json, filename} = transfers.snapshot();
     const link = document.createElement('a');
     link.href = URL.createObjectURL(new Blob([json], {type: 'application/json'}));
-    link.download = `${id}-${submission}.json`;
+    link.download = filename;
     link.click();
     $('filename').textContent = `Select ${link.download} in Downloads.`;
     setTimeout(() => URL.revokeObjectURL(link.href), 30000);

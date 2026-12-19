@@ -4,28 +4,25 @@ Two synthetic decisions using scan details from column v3c0731, lines 36 and 77.
 
 Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — https://mateo.uni-mannheim.de/camenaref/gesner.html
 
-## Owner checklist — once
+## One-time setup on Android
 
-- [ ] Confirm permission to publish the two CAMENA crops. Everything committed, including answers, will be public even after removal from Pages.
-- [ ] Sign into your personal account at [GitHub](https://github.com/new). Create **gesner-review** under that account, **Public**, no template, no README, license or gitignore. Do not use an existing snapshot repo.
-- [ ] In the local **gesner-review** directory (not the OCR checkout), inspect `git status --short` (expect clean) and `git ls-files` (only this README, validator, demo site and inbox marker). Using your normal authorized GitHub access, run the following yourself, replacing YOUR-LOGIN with the account name:
+The [published reader](https://nkprasad12.github.io/gesner-review/) uses GitHub Pages (`main`, `/docs`). Public scans, answers and drafts may remain in Git history even after deletion. No corporate network or GitHub Mobile app is required.
 
-  ```sh
-  git remote add origin https://github.com/YOUR-LOGIN/gesner-review.git
-  git push -u origin main
-  ```
+- [ ] In Chrome, sign in to GitHub as the repository owner. Go to your avatar → **Settings → Developer settings → Personal access tokens → [Fine-grained tokens](https://github.com/settings/personal-access-tokens) → Generate new token**. Do not use a classic token.
+- [ ] Name it `Gesner phone review`. Select resource owner **nkprasad12** and a short expiration, e.g. **30 days**.
+- [ ] **Repository access → Only select repositories → nkprasad12/gesner-review**. Under **Permissions → Add permissions → Repository permissions**, choose **Contents: Read and write**. Leave Metadata at the required read-only default. Add nothing else. Check the summary, then **Generate token**.
+- [ ] Copy the token directly to **Settings** in the published reader on the same phone. Confirm the browser address is the HTTPS reader linked above. Paste into the masked field and tap **Test token**. Expect “Token saved.” Close Settings. The repository check verifies account push access; only a successful write confirms the token’s Contents permission.
 
-- [ ] In the new repo: **Settings → Pages → Build and deployment → Source → Deploy from a branch**. Select **main**, **/docs**, **Save**. Keep the default github.io domain. After the Pages deployment succeeds, use **Visit site**. Bookmark the address ending in `/gesner-review/`. No token, Actions secrets or GitHub app setup needed.
+**Storage trade-off:** the token can modify this entire repo, including the reader, not just the inbox. The reader stores it in localStorage, shared by **all** pages on the nkprasad12.github.io origin, and sends it only to the GitHub API in an authorization header. Use only on a trusted device if you trust every site on that origin. Never include the token in a URL, note, export, screenshot, chat, commit or issue. **Forget token** removes the saved copy in this browser only; revoke it in GitHub’s fine-grained token settings if lost, exposed or no longer needed. To rotate, forget the old token, generate a replacement and repeat setup.
 
-## Owner checklist — Android test
+## Phone round trip
 
-- [ ] Use normal home Wi-Fi, no corporate VPN. In Chrome sign in to the same GitHub account, then open the Pages bookmark. Confirm the Latin crop, attribution and both choices appear without downloading a packet. Tap the crop to check enlargement and close the image tab. Tap **More context** for three lines above and below, then **Show column**. Check the highlighted line 36, pinch-zoom and pan, zoom out, and tap **Close**. The same card and context should remain. Repeat for line 77 on the Greek card.
-- [ ] Choose **A**, **Next**; reload. Expect the Greek card. Tap **Back** to confirm A is still selected. Tap **Next**, choose **B**, **Finish**, then **Download JSON** once. These are transport test inputs, not asserted readings.
-- [ ] Tap **Open GitHub upload page**. If Android sends it to GitHub Mobile, copy the link into Chrome instead. If necessary select **⋮ → Desktop site**. Alternatively navigate to the repository’s `inbox/` directory in Chrome and select **Add file → Upload files**.
-- [ ] **Choose your files → Downloads**, select the exact `demo-v1-…json` name displayed by the reader. Check the destination is `inbox/` on `main`. **Commit changes** directly to `main`, then confirm the file on GitHub. Do not post an issue or commit a second copy. If file selection fails, record the browser version and failure point; this is the main unverified part of the test.
-- [ ] Back in the local **gesner-review** directory, run `python3 check_inbox.py --fetch`. Expect the commit ID, `VALID`, the uploaded filename and `['A', 'B']`. Compare the commit with GitHub. The command only fetches and validates. Without `--fetch` it inspects local HEAD, not uncommitted files.
-- [ ] After verifying the remote changes are just the test JSON, `git merge --ff-only origin/main` before the next local publication. To retire this standalone test, disable Pages in **Settings → Pages** (branch **None**), then remove the demo site and test JSON in a normal cleanup commit if desired. This does not erase public history.
+- [ ] Open the reader on home Wi-Fi, without corporate VPN. Check the attribution and tap the first scan to enlarge it. Try **More context** (three lines above and below), then **Show column**. Check line 36 is highlighted. Pinch-zoom, pan, zoom out and tap **Close**. Check the same card and context remain.
+- [ ] Select **A**. Optionally tap **Save draft to public GitHub** to test write access. Confirm the commit link. Drafts are public snapshots under `drafts/`, not submissions or automatic backups. Reload resumes from browser storage, not from GitHub.
+- [ ] Go to the Greek card, check line 77, select **B**, then **Finish → Submit answers**. These are transport test inputs, not asserted readings. Expect **Answers submitted** and a commit link; verify its `inbox/demo-v1-…json` file. No browser file picker needed.
+- [ ] If interrupted, retry unchanged. A matching file counts as success; a different file is never overwritten and gets a new submission ID. On 401 replace the token; on 403 check Contents permission, branch rules and rate limits. **Download JSON** is a local fallback; manual web upload may fail on Android. Never upload a second copy after a successful submission.
+- [ ] On the workstation in this repository, run `python3 check_inbox.py --fetch`. Expect the inspected commit, `VALID`, the filename and `['A', 'B']`. It reads only inbox JSON and expects exactly one demo submission. Check competing submissions manually. Without `--fetch`, the validator inspects local HEAD. Review incoming commits before integrating them into local `main`.
 
-## Optional later experiment — not in this reader
+## Local verification
 
-Only if implementing direct submission: personal GitHub **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**. Select personal resource owner, short expiration, **Only select repositories → gesner-review**, **Repository permissions → Contents: Read and write**, default Metadata read only, nothing else. No path-only scope exists. Never commit a token or put one in a URL. The demo has no token input; do not generate one for this test.
+With Node, Playwright and its Chromium browser installed, run `node tests/phone.cjs`. The Pixel 5 test intercepts all requests and uses only a dummy token. No real credential or GitHub writes are needed.
