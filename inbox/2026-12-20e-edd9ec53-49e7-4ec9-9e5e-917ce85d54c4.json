@@ -1,0 +1,794 @@
+{
+  "packet": "2026-12-20e",
+  "submission": "edd9ec53-49e7-4ec9-9e5e-917ce85d54c4",
+  "exported_at": "2026-12-20T19:00:43.072Z",
+  "answered_count": 48,
+  "answered_cards": 47,
+  "total_cards": 47,
+  "total_items": 48,
+  "answers": [
+    {
+      "id": "hq-v3c1000-L001",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c1000",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>que, sed tamen etiam vitiis quibusdam</i> Praeditos <i>inueniri.</i> Cic. Verr.",
+      "note": null,
+      "options": {
+        "A": "<i>quὲ, sed tamen etiam vitiis quibusdam</i> Praeditos <i>inueniri.</i> Cic. Verr.",
+        "B": "<i>que, sed tamen etiam vitiis quibusdam</i> Praeditos <i>inueniri.</i> Cic. Verr."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1002-L007",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c1002",
+      "seg_line": 7,
+      "tier": "S2",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>PRAEEO</hw>, īui, ītum, īre. [<gr>προάγω, προέρχομαι, προηγοῦμαι</gr>] <i>Ante</i>",
+        "B": "<hw>PRAEEO</hw>, ĭui, ĭtum, īre. [<gr>προάγω, προέρχομαι, προηγοῦμαι</gr>] <i>Ante</i>"
+      },
+      "corrected_text": "<hw>PRAEEO</hw>, īui, ĭtum, īre. [<gr>προάγω, προέρχομαι, προηγοῦμαι</gr>] <i>Ante</i>"
+    },
+    {
+      "id": "hq-v3c1023-L032#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c1023",
+      "seg_line": 32,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "L.",
+      "note": null,
+      "options": {
+        "A": "L,",
+        "B": "L."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c1023-L032",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "legis Cic. de L, Agrar. 2, 22 c. 9 <i>est ille index, ex quo intelligitur, quis</i>",
+        "B": "legis Cic. de L. Agrar. 2, 22 c. 9 <i>est ille</i> index, <i>ex quo intelligitur, quis</i>"
+      },
+      "assembled_line": "legis Cic. de L. Agrar. 2, 22 c. 9 est ille index, ex quo intelligitur, quis"
+    },
+    {
+      "id": "hq-v3c1023-L032#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c1023",
+      "seg_line": 32,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "index,",
+      "note": null,
+      "options": {
+        "A": "<i>index,</i>",
+        "B": "index,"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c1023-L032",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "legis Cic. de L, Agrar. 2, 22 c. 9 <i>est ille index, ex quo intelligitur, quis</i>",
+        "B": "legis Cic. de L. Agrar. 2, 22 c. 9 <i>est ille</i> index, <i>ex quo intelligitur, quis</i>"
+      },
+      "assembled_line": "legis Cic. de L. Agrar. 2, 22 c. 9 est ille index, ex quo intelligitur, quis"
+    },
+    {
+      "id": "hq-v3c1028-L019",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c1028",
+      "seg_line": 19,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>PRAESTĬGIAE</hw>, ārum. [<gr>ψηφοπαιξίαι</gr> Cyrilli Lex. <i>it.</i> Praestigiis,",
+        "B": "<hw>PRAESTĬGIAE</hw>, ārum. [<gr>ψηφοπαιξίας</gr> Cyrilli Lex. <i>it.</i> Praestigiis,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1045-L072",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c1045",
+      "seg_line": 72,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>rum.</i> De Praefecto Praet. <i>supra s. l. dictum est.</i> ¶ 5",
+      "note": null,
+      "options": {
+        "A": "<i>rum. De Præfecto Præt. supra s. l. dictum est.</i> ¶ 5",
+        "B": "<i>rum.</i> De Praefecto Praet. <i>supra s. l. dictum est.</i> ¶ 5"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1022-L064",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1022",
+      "seg_line": 64,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "53. Lingua Ouid. Fast. 1, 538. Mens Sil. 16, 89. Vox",
+      "note": null,
+      "options": {
+        "A": "53. Lingua Ouid. Fast. 1, 538. Mens Sil. 16, 89. Vox",
+        "B": "153. Lingua Ouid. Fast. 1, 538. Mens Sil. 16, 89. Vox"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1042-L041",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1042",
+      "seg_line": 41,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Pison. 56 c. 24 Neque enim quisquam potest exercitum cupere, aper-",
+      "note": null,
+      "options": {
+        "A": "Pison. 56 c. 4 Neque enim quisquam potest exercitum cupere, aper-",
+        "B": "Pison. 56 c. 24 Neque enim quisquam potest exercitum cupere, aper-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0993-L060",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0993",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "irreligiosum videbatur. Praeciae metatores <i>coniicit Scaliger, vt poste-</i>",
+      "note": null,
+      "options": {
+        "A": "irreligiosum videbatur. Praeciae metatores <i>coniicit Scaliger, vt poste-</i>",
+        "B": "irreligiosum videbatur. Praeciae metatores <i>conticit Scaliger, vt poste-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0995-L046",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0995",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAECOMMŌVEO</hw>, ēre. Seneca, <i>nescio quo loco.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAECOMMŎVEO</hw>, ēre. Seneca, <i>nescio quo loco.</i>",
+        "B": "<hw>PRAECOMMŌVEO</hw>, ēre. Seneca, <i>nescio quo loco.</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0995-L066",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0995",
+      "seg_line": 66,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAECŎQVO</hw>, coxi, coctum, ĕre. [<gr>προεψάω</gr>] <i>Ante coquere, seu</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAECŎQVO</hw>, coxi, coctum, ĕre. [<gr>προεψέω</gr>] <i>Ante coquere, seu</i>",
+        "B": "<hw>PRAECŎQVO</hw>, coxi, coctum, ĕre. [<gr>προεψάω</gr>] <i>Ante coquere, seu</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1000-L074",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1000",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "cautum est, Praedia, <i>inquit</i> sunt res ipsae, praedes homines fideiiussores,",
+      "note": null,
+      "options": {
+        "A": "cautum est, Praedia, <i>inquit</i> sunt res ipsae, praedes homines fideiiussores,",
+        "B": "cautum est, Praedia, <i>inquit</i> sunt res ipsae, praedes homines fideiussores,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1001-L058",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1001",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw type=\"alt\">PRAEDĂTVS</hw>, a, um. <i>i. Ante datus.</i> Praedato oleo C. Aurel.",
+      "note": null,
+      "options": {
+        "A": "<hw type=\"alt\">PRAEDĂTVS</hw>, a, um. <i>i. Ante datus.</i> Praedato oleo C. Aurel.",
+        "B": "<hw>PRAEDĀTVS</hw>, a, um. <i>i. Ante datus.</i> Praedato oleo C. Aurel."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1001-L105",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1001",
+      "seg_line": 105,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "eminebat peritia legum <i>al.</i> Praeminentes. Albutium, qui Graecis",
+      "note": null,
+      "options": {
+        "A": "eminebat peritia legum <i>al.</i> Praeeminentes. Albutium, qui Graecis",
+        "B": "eminebat peritia legum <i>al.</i> Praeminentes. Albutium, qui Graecis"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1003-L059",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1003",
+      "seg_line": 59,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAEFERRĀTVS</hw>, a, um. Adi. [<gr>προσεσιδηρημένος</gr>] <i>Quod fer-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAEFERRĀTVS</hw>, a, um. Adi. [<gr>προσεσιδηρωμένος</gr>] <i>Quod fer-</i>",
+        "B": "<hw>PRAEFERRĀTVS</hw>, a, um. Adi. [<gr>προσεσιδηρημένος</gr>] <i>Quod fer-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1008-L052",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1008",
+      "seg_line": 52,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>PRAEIVDĪCATIO</hw>, ōnis. f. [<gr>προδιάγνωσις</gr>] <i>Laudatur</i> Quinct.",
+        "B": "<hw>PRAEIVDĬCATIO</hw>, ōnis. f. [<gr>προδιάγνωσις</gr>] <i>Laudatur</i> Quinct."
+      },
+      "corrected_text": "<hw>PRAEIVDICATIO</hw>, ōnis. f. [<gr>προδιάγνωσις</gr>] <i>Laudatur</i> Quinct."
+    },
+    {
+      "id": "hq-v3c1009-L094",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1009",
+      "seg_line": 94,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ctore prouocatur. Ab Aiace Telamonio praelium singulare conse-",
+      "note": null,
+      "options": {
+        "A": "ctore prouocatur. Ab Aiace Telamonio praelium singulare conse-",
+        "B": "ctore prouocatur. Ab Aiace Telamonio praelium singulare confe-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1017-L031",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1017",
+      "seg_line": 31,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>Nomen habere videntur</i> Praepetes <i>a</i> <gr>προπένεσθαι</gr>, <i>quod est praeuolare.</i>",
+      "note": "low conf",
+      "options": {
+        "A": "<i>Nomen habere videntur</i> Praepetes <i>a</i> <gr>προπένεσθαι</gr>, <i>quod est praeuolare.</i>",
+        "B": "<i>Nomen habere videntur</i> Praepetes <i>a</i> <gr>προπέτεσθαι</gr>, <i>quod est praeuolare.</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1022-L018",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1022",
+      "seg_line": 18,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "spirant praesagia rupes Claud. sext. Cons. Hon. 34.",
+      "note": null,
+      "options": {
+        "A": "spirant praesagia rupes Claud. sext. Cons. Hon. 34.",
+        "B": "spirant praesagia rupes Claud. sext. Conf. Hon. 34."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1025-L037",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1025",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAESERTIM</hw>. Adu. [<gr>καὶ ταῦτα, ἐξαιρέτως, προηγουμένως</gr>] <i>Si-</i>",
+      "note": "B seems closer but im not very sure",
+      "options": {
+        "A": "<hw>PRAESERTIM</hw>. Adu. [<gr>ἤγουν ταῦτα, ἐξαιρέτως, προηγουμένως</gr>] <i>Si-</i>",
+        "B": "<hw>PRAESERTIM</hw>. Adu. [<gr>καὶ ταῦτα, ἐξαιρέτως, προηγουμένως</gr>] <i>Si-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1025-L042",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1025",
+      "seg_line": 42,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "praestare nihil possum Cic. Fam. 1, 4. Ter. Eun. 5, 2, 24 Debeam",
+      "note": null,
+      "options": {
+        "A": "praestare nihil possum Cic. Fam. 1, 4. Ter. Eun. 5, 2, 24 Debeam",
+        "B": "praestare nihil possim Cic. Fam. 1, 4. Ter. Eun. 5, 2, 24 Debeam"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1025-L068",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1025",
+      "seg_line": 68,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PRAESĬDEO</hw>, sēdi, sessum, ēre. [<gr>προΐστημι, προστατεύω</gr>] <i>Pro-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAESĬDEO</hw>, sēdi, sessum, ēre. [<gr>προΐστημι, προστατεύω</gr>] <i>Pro-</i>",
+        "B": "<hw>PRAESĬDEO</hw>, sēdi, sessum, ēre. [<gr>προΐζημι, προστατεύω</gr>] <i>Pro-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1027-L091",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1027",
+      "seg_line": 91,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>otii causa sumus sub tecto tantum, patula reliqua parte tanquam sub por-</i>",
+      "note": null,
+      "options": {
+        "A": "<i><sic corr=\"otii\">otit</sic> causa sumus sub tecto tantum, patula reliqua parte tanquam sub por-</i>",
+        "B": "<i>otii causa sumus sub tecto tantum, patula reliqua parte tanquam sub por-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1028-L020",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1028",
+      "seg_line": 20,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<gr>παραλογισμοῖς, πανουργίαις</gr> Gloss. Vet. <i>it.</i> <gr>γοητεία, γοήτευμα, θαυματοποιΐα</gr>]",
+      "note": null,
+      "options": {
+        "A": "<gr>παραλογισμοῖς, πανουργίαις</gr> Gloss. Vet. <i>it.</i> <gr>γοητεία, <sic corr=\"γοήτευμα\">γυήτευμα</sic>, θαυματοποιΐα</gr>]",
+        "B": "<gr>παραλογισμοῖς, πανουργίαις</gr> Gloss. Vet. <i>it.</i> <gr>γοητεία, γοήτευμα, θαυματοποιΐα</gr>]"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1028-L061",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1028",
+      "seg_line": 61,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PRAESTĬNO</hw>, āre. [<gr>πρίαμαι</gr>] Emere est, <i>inquit</i> Fest. id est,",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAESTĬNO</hw>, āre. [<gr>πρίαμαι</gr>] Emere est, <i>inquit</i> Fest. id est,",
+        "B": "<hw>PRAESTĪNO</hw>, āre. [<gr>πρίαμαι</gr>] Emere est, <i>inquit</i> Fest. id est,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1032-L019",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1032",
+      "seg_line": 19,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAESTRINGO</hw>, strinxi, strictum, ĕre. [<gr>ἀποξύω, περιστέλλω</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAESTRINGO</hw>, strinxi, strictum, ĕre. [<gr>ἀποξύνω, περιστέλλω</gr>]",
+        "B": "<hw>PRAESTRINGO</hw>, strinxi, strictum, ĕre. [<gr>ἀποξύω, περιστέλλω</gr>]"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1036-L076",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1036",
+      "seg_line": 76,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAETENDO</hw>, di, tum <i>et</i> sum, ĕre. [<gr>προΐσταμαι, προβάλλω</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAETENDO</hw>, di, tum <i>et</i> sum, ĕre. [<gr>προΐσχομαι, προβάλλω</gr>]",
+        "B": "<hw>PRAETENDO</hw>, di, tum <i>et</i> sum, ĕre. [<gr>προΐσταμαι, προβάλλω</gr>]"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1036-L093",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1036",
+      "seg_line": 93,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "dera veni. <i>Negat Aeneas, se iustas et sollemnes cum Didone nuptias ce-</i>",
+      "note": null,
+      "options": {
+        "A": "dera veni. <i>Negat Aeneas, se iustas et sollennes cum Didone nuptias ce-</i>",
+        "B": "dera veni. <i>Negat Aeneas, se iustas et sollemnes cum Didone nuptias ce-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1037-L090",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1037",
+      "seg_line": 90,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAETĔPEO</hw>, ui, ēre. [<gr><sic corr=\"προχλιαίνομαι\">προχλιαίνομα</sic></gr>] <i>Idem quod Ante tepere.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAETĔPEO</hw>, ui, ēre. [<gr>προχλιαίνομαι</gr>] <i>Idem quod Ante tepere.</i>",
+        "B": "<hw>PRAETĔPEO</hw>, ui, ēre. [<gr><sic corr=\"προχλιαίνομαι\">προχλιαίνομα</sic></gr>] <i>Idem quod Ante tepere.</i>"
+      },
+      "ligature_hint": "αι",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1039-L064",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1039",
+      "seg_line": 64,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Prouinc. Cons. 6 Omitto iurisdictionem in libera ciuitate contra le-",
+      "note": null,
+      "options": {
+        "A": "Prouinc. Conf. 6 Omitto iurisdictionem in libera ciuitate contra le-",
+        "B": "Prouinc. Cons. 6 Omitto iurisdictionem in libera ciuitate contra le-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1042-L058",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1042",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>PRAETEXTVS</hw>, ûs. m. [<gr>πρόφασμα</gr>] <i>Pro Obtentu ponitur,</i>",
+        "B": "<hw>PRAETEXTVS</hw>, ûs. m. [<gr>περέφασμα</gr>] <i>Pro Obtentu ponitur,</i>"
+      },
+      "corrected_text": "<hw>PRAETEXTVS</hw>, ûs. m. [<gr>περούφασμα</gr>] <i>Pro Obtentu ponitur,</i>"
+    },
+    {
+      "id": "hq-v3c1046-L063",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1046",
+      "seg_line": 63,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>incedunt, ponunt vestigia ita a se inuicem remota, vt duo ea iuisse vide-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>incedunt, ponunt vestigia ita a se inuicem remota, vt duo ea iuisse vide-</i>",
+        "B": "<i>incedunt, ponunt vestigia ita a se inuicem remota, vt duo ea iusse vide-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1046-L081",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1046",
+      "seg_line": 81,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PRAEVARICĀTOR</hw>, ōris. m. [<gr>καθυφετὴρ, ἐθελοκακὸς</gr>] <i>Qui</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAEVARICĀTOR</hw>, ōris. m. [<gr>καθυφετὴρ, ἐθελοκακὸς</gr>] <i>Qui</i>",
+        "B": "<hw>PRAEVARICĀTOR</hw>, ōris. m. [<gr>καθυφετὴς, ἐθελοκακός</gr>] <i>Qui</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c1048-L073",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c1048",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAEV̄RO</hw>, ussi, ustum, ĕre. [<gr>προκατακαίω</gr>] <i>Ante vel primori-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAEV̆RO</hw>, ussi, ustum, ĕre. [<gr>προκατακαίω</gr>] <i>Ante vel primori-</i>",
+        "B": "<hw>PRAEV̄RO</hw>, ussi, ustum, ĕre. [<gr>προκατακαίω</gr>] <i>Ante vel primori-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v3c1044-L082",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1044",
+      "seg_line": 82,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "iure dicundo conuentus circumiret. Varro de L. L. 5, 4 p. 50, 6",
+      "note": null,
+      "options": {
+        "agreed_ok": "iure dicundo conuentus circumiret. Varro de L. L. 5, 4 p. 50, 6",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c1034-L096",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1034",
+      "seg_line": 96,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "sentes <i>iam erupturae</i> Cic. Fam. 15, 4. Praesens Medicina: <i>h. e. Quae</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "sentes <i>iam erupturae</i> Cic. Fam. 15, 4. Praesens Medicina: <i>h. e. Quae</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c1009-L053",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1009",
+      "seg_line": 53,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "verba finxit praelicenter. Ammian. 16, 5 <i>et</i> 17, 8.",
+      "note": null,
+      "options": {
+        "agreed_ok": "verba finxit praelicenter. Ammian. 16, 5 <i>et</i> 17, 8.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c1000-L052",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1000",
+      "seg_line": 52,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>praedicere.</i> Plin. 11, 10 Praediuinant enim apes ventos, imbresque.",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>praedicere.</i> Plin. 11, 10 Praediuinant enim apes ventos, imbresque.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c1013-L087",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1013",
+      "seg_line": 87,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "bonitatem Dei ex legibus et praemonitionibus bonis et benignis.",
+      "note": null,
+      "options": {
+        "agreed_ok": "bonitatem Dei ex legibus et praemonitionibus bonis et benignis.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c1042-L008",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1042",
+      "seg_line": 8,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>et quasi vltra volando effugere.</i> Cic. de Orat. 3, 221 c. 59 Senten-",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>et quasi vltra volando effugere.</i> Cic. de Orat. 3, 221 c. 59 Senten-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c1009-L007",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1009",
+      "seg_line": 7,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "labitur ante. Tibris praelapsus moenia Romae Lucan. 6, 76. Eu-",
+      "note": null,
+      "options": {
+        "agreed_ok": "labitur ante. Tibris praelapsus moenia Romae Lucan. 6, 76. Eu-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c1040-L021",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c1040",
+      "seg_line": 21,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<gr>νευτοι</gr>] <i>Qui in petitione magistratuum repulsam habuerunt, vt saepe</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<gr>νευτοι</gr>] <i>Qui in petitione magistratuum repulsam habuerunt, vt saepe</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v3c1040-L087",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v3c1040",
+      "seg_line": 87,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "1, 319 Saepe salutantum tactu, praeterque meantum. <i>Pro Praeter-</i>",
+      "note": null,
+      "options": {
+        "A": "1, 319 Saepe salutantum tactu, praeterque meantum. <i>Pro Praeter-</i>",
+        "B": "1, 319 Saepe salutantium tactu, praeterque meantum. <i>Pro Praeter-</i>"
+      },
+      "line_num": 87,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v3c1033-L063",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v3c1033",
+      "seg_line": 63,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAESENS</hw>, entis. Partic. <i>a</i> Praesesse, <i>vt modo vidimus,</i> [<gr>πα-</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAESENS</hw>, entis. Partic. <i>a Praeesse, vt modo vidimus,</i> [<gr>πα-</gr>",
+        "B": "<hw>PRAESENS</hw>, entis. Partic. <i>a</i> Praesesse, <i>vt modo vidimus,</i> [<gr>πα-</gr>"
+      },
+      "line_num": 63,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v3c1031-L067",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v3c1031",
+      "seg_line": 67,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "dum possumus dicere? Nihil melius mundo, nihil praestabilius, ni-",
+      "note": null,
+      "options": {
+        "A": "dum possimus dicere ? Nihil melius mundo, nihil praestabilius, ni-",
+        "B": "dum possumus dicere? Nihil melius mundo, nihil praestabilius, ni-"
+      },
+      "line_num": 67,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v3c1042-L072",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v3c1042",
+      "seg_line": 72,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "71 <i>vbi</i> pulcherrimum Reipubl. praetextum (<i>i. ornamentum ac decus</i>)",
+      "note": "parens are italic",
+      "options": {
+        "A": "71 <i>vbi pulcherrimum Reipubl. praetextum (i. ornamentum ac decus)</i>",
+        "B": "71 <i>vbi</i> pulcherrimum Reipubl. praetextum (<i>i. ornamentum ac decus</i>)"
+      },
+      "line_num": 72,
+      "corrected_text": null
+    },
+    {
+      "id": "smps3-v3c1039-L105",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v3c1039",
+      "seg_line": 105,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "<hw>PRAETERĬTVS</hw>, a, um. <i>Aliud</i> Partic. [<gr>παρεληλυθὼς</gr>] <i>Tum</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAETERĬTVS</hw>, a, um. <i>Aliud Partic.</i> [<gr>παρεληλυθὼς</gr>] <i>Tum</i>",
+        "B": "<hw>PRAETERĬTVS</hw>, a, um. <i>Aliud</i> Partic. [<gr>παρεληλυθὼς</gr>] <i>Tum</i>"
+      },
+      "line_num": 105,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v3c1042-L094",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v3c1042",
+      "seg_line": 94,
+      "tier": "S4",
+      "choice": "A",
+      "chosen_text": "Paedianus <i>haec subiungit</i>, Solebant magistri collegiorum ludos facere,",
+      "note": null,
+      "options": {
+        "A": "Paedianus <i>haec subiungit</i>, Solebant magistri collegiorum ludos facere,",
+        "B": "Paedianus <i>haec subiungit,</i> Solebant magistri collegiorum ludos facere,"
+      },
+      "line_num": 94,
+      "corrected_text": null
+    }
+  ]
+}
