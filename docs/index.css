@@ -229,7 +229,7 @@ h2 { font-size: 1.4rem; margin-bottom: .8rem; }
 small, #position { color: var(--accent-warm); font-weight: 650; }
 img { width: 100%; display: block; margin-bottom: 1rem; box-shadow: var(--img-shadow); }
 #detail, #scan, #excerpt, #columnScan, #sheetScan { filter: var(--scan-filter); }
-.scan-frame { display: block; margin-bottom: .5rem; border: var(--scan-frame-border); border-radius: 4px; overflow: hidden; box-shadow: var(--img-shadow); background: var(--scan-bg); text-decoration: none; }
+.scan-frame { display: block; margin-bottom: .5rem; border: var(--scan-frame-border); border-radius: 4px; overflow: hidden; box-shadow: var(--img-shadow); background: var(--scan-bg); }
 #pinned .scan-frame img, .scan-frame img { margin: 0; box-shadow: none; }
 button, .action { cursor: pointer; touch-action: manipulation; font: inherit; border: 1px solid var(--border-control); border-radius: .45rem; padding: .8rem; background: var(--surface); color: var(--ink); }
 button:active { transform: translateY(1px); }
@@ -403,6 +403,7 @@ mark.diff.style-gr { background: var(--style-gr-bg); box-shadow: inset 0 0 0 1px
   color: var(--active-tool-fg);
 }
 #sheetScanFrame { margin: 0; width: 100%; flex-shrink: 0; }
+body.reviewing.has-detail #sheetScanFrame { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 #sheetScan { width: 100%; height: auto; max-height: 68px; object-fit: contain; display: block; }
 #sheetScan.sheet-zoomed { height: 68px; object-fit: cover; object-position: center; }
 #editorSheet .sheet-input-row {
@@ -522,7 +523,7 @@ mark.diff.style-gr { background: var(--style-gr-bg); box-shadow: inset 0 0 0 1px
   body.reviewing.on-finish #error { max-width: 36rem; margin: .4rem auto; padding: 0 1rem; }
   body.reviewing.on-finish > footer { max-width: 36rem; margin: .8rem auto 0; padding: .6rem 1rem 0; }
 
-  /* Slim 32px top bar */
+  /* Slim 32px left-handed top bar: [Zoom] [Context] [Column] [⚙] … 32/63 · 32 ✓ [Tag] v3c0852:38 [‹] */
   body.reviewing > header {
     height: 32px;
     min-height: 32px;
@@ -534,18 +535,28 @@ mark.diff.style-gr { background: var(--style-gr-bg); box-shadow: inset 0 0 0 1px
     background: var(--bg);
     flex-shrink: 0;
   }
-  body.reviewing #home { font-size: 1.4rem; padding: 0 2px 2px 0; flex-shrink: 0; }
-  body.reviewing > header #position { font-size: 13px; flex-shrink: 0; }
+  body.reviewing:not(.on-finish) #landTools {
+    order: 1;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+  body.reviewing > header #position { order: 3; margin: 0 0 0 auto; font-size: 13px; flex-shrink: 0; }
   body.reviewing > header #question {
-    text-align: left;
+    order: 4;
+    text-align: right;
     font-size: 12.5px;
     color: var(--text-muted);
     display: flex;
     align-items: center;
     gap: 6px;
-    flex: 1 1 0;
+    flex: 0 1 auto;
     min-width: 0;
+    margin-left: 3px;
   }
+  body.reviewing > header #question:empty { display: none; }
+  body.reviewing #home { order: 5; font-size: 1.4rem; padding: 0 2px 2px 4px; flex-shrink: 0; }
   body.reviewing > header .tag {
     margin-right: 0;
     padding: 1px 6px;
@@ -553,12 +564,6 @@ mark.diff.style-gr { background: var(--style-gr-bg); box-shadow: inset 0 0 0 1px
     font-size: 11px;
     line-height: 1.35;
     vertical-align: 0;
-    flex-shrink: 0;
-  }
-  body.reviewing:not(.on-finish) #landTools {
-    display: flex;
-    align-items: center;
-    gap: 5px;
     flex-shrink: 0;
   }
   #landTools button,
@@ -571,7 +576,7 @@ mark.diff.style-gr { background: var(--style-gr-bg); box-shadow: inset 0 0 0 1px
     color: var(--ink);
     white-space: nowrap;
   }
-  body.reviewing #settings { padding: 1px 7px; font-size: 13.5px; line-height: 1.35; }
+  body.reviewing #settings { order: 2; padding: 1px 7px; font-size: 13.5px; line-height: 1.35; flex-shrink: 0; }
   #landTools button[aria-pressed="true"],
   #landTools button[aria-expanded="true"] {
     background: var(--active-tool-bg);
@@ -609,6 +614,8 @@ mark.diff.style-gr { background: var(--style-gr-bg); box-shadow: inset 0 0 0 1px
   body.reviewing:not(.land-zoom) #detailFrame { display: none; }
   body.reviewing.land-zoom #zoom { display: none; }
   body.reviewing #zoom { margin: 0; width: 100%; }
+  body.reviewing.has-detail #zoom,
+  body.reviewing.has-detail #detailFrame { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
   body.reviewing #scan {
     width: 100%;
     height: auto;

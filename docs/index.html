@@ -9,7 +9,9 @@
 <link rel="stylesheet" href="index.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
-<meta name="theme-color" content="#f8f6ef">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6ef" media="(prefers-color-scheme: light)">
 <script defer src="github.js"></script>
 <script defer src="answers.js"></script>
 <script defer src="reader.js"></script>
@@ -55,7 +57,7 @@
 <p id="caption"></p>
 <div id="pinned">
 <div id="detailFrame" class="scan-frame" hidden><img id="detail" hidden alt="Detail of the disputed reading"></div>
-<a id="zoom" class="scan-frame" target="_blank" rel="noopener"><img id="scan" alt="Enlarged scan detail. Open for original size."></a>
+<div id="zoom" class="scan-frame"><img id="scan" alt="Enlarged scan detail"></div>
 <div id="contextWrap" hidden>
 <div id="contextHeader" class="land-only"><span id="contextLabel"></span><span id="contextLine"></span></div>
 <div id="context" class="evidence" hidden>

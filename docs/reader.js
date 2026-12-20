@@ -23,14 +23,24 @@ function initDisplayPreferences() {
   let themePref = readPref(THEME_KEY, THEME_CHOICES, 'auto');
   let scanPref = readPref(DARK_SCAN_KEY, DARK_SCAN_CHOICES, 'invert');
   const root = document.documentElement;
-  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  const colorSchemeMeta = document.querySelector('meta[name="color-scheme"]');
+  const themeMetas = [...document.querySelectorAll('meta[name="theme-color"]')].map(el => ({
+    el,
+    media: el.getAttribute('media'),
+  }));
 
   function apply() {
     const effective = themePref === 'dark' || (themePref === 'auto' && !!DARK_MEDIA?.matches)
       ? 'dark' : 'light';
+    const themeColor = effective === 'dark' ? '#121210' : '#f8f6ef';
     root.dataset.theme = effective;
     root.dataset.darkScan = scanPref;
-    if (themeMeta) themeMeta.content = effective === 'dark' ? '#121210' : '#f8f6ef';
+    if (colorSchemeMeta) colorSchemeMeta.content = themePref === 'auto' ? 'dark light' : effective;
+    for (const {el, media} of themeMetas) {
+      el.content = themeColor;
+      if (themePref === 'auto' && media) el.setAttribute('media', media);
+      else el.removeAttribute('media');
+    }
     for (const btn of document.querySelectorAll('#themeControl button[data-theme-choice]')) {
       btn.setAttribute('aria-pressed', btn.dataset.themeChoice === themePref);
     }
@@ -61,6 +71,18 @@ function initDisplayPreferences() {
   apply();
 }
 initDisplayPreferences();
+function enableBackdropDismiss(dialog, onDismiss) {
+  if (!dialog) return;
+  dialog.addEventListener('click', e => {
+    if (e.target !== dialog || e.detail === 0) return;
+    const r = dialog.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) {
+      dialog.close();
+      onDismiss?.();
+    }
+  });
+}
+for (const id of ['preferences', 'infoSheet']) enableBackdropDismiss($(id));
 function element(tag, text) {
   const node = document.createElement(tag);
   if (text) node.textContent = text;
@@ -815,6 +837,11 @@ async function start() {
   $('more').onclick = () => toggleContext($('context').hidden);
   $('landContext').onclick = () => toggleContext($('context').hidden);
   $('landZoom').onclick = () => setLandZoom(!landZoom);
+  const toggleScanZoom = () => {
+    if (isLandscape() && cards[index]?.detail) setLandZoom(!landZoom);
+  };
+  $('zoom').onclick = toggleScanZoom;
+  $('detailFrame').onclick = toggleScanZoom;
   $('viewport').append(document.querySelector('body > footer').cloneNode(true));
   $('openColumn').onclick = () => {
     const {line, targetY} = cards[index];
@@ -908,10 +935,23 @@ async function start() {
       : 'Optional public note included in exported answers';
   }
 
-  function openEditorSheet(mode, partIndex) {
+  function openEditorSheet(mode, partIndex, opts = {}) {
     const card = cards[index];
-    if (!card || !partControllers[partIndex]) return;
-    sheetState = {mode, partIndex, zoomed: landZoom && !!card.detail};
+    const ctrl = partControllers[partIndex];
+    if (!card || !ctrl) return;
+    const openedInNeither = mode === 'neither';
+    const prevChoice = 'prevChoice' in opts ? opts.prevChoice : ctrl.entry.choice;
+    const prevWasNeither = 'prevWasNeither' in opts ? opts.prevWasNeither : prevChoice === 'neither';
+    sheetState = {
+      mode,
+      partIndex,
+      ctrl,
+      zoomed: landZoom && !!card.detail,
+      openedInNeither,
+      prevChoice,
+      prevWasNeither,
+      committedByDone: false,
+    };
     renderEditorSheet();
     if (!$('editorSheet').open) $('editorSheet').showModal();
     $('sheetInput').focus();
@@ -924,24 +964,44 @@ async function start() {
     if (sheetState.mode === 'neither') ctrl.setCorrectedText($('sheetInput').value);
     else ctrl.setNote($('sheetInput').value);
   };
-  $('sheetZoom').onclick = () => {
-    if (!sheetState) return;
+  function toggleSheetZoom() {
+    if (!sheetState || !cards[index]?.detail) return;
     sheetState.zoomed = !sheetState.zoomed;
     renderEditorSheet();
     $('sheetInput').focus();
-  };
+  }
+  $('sheetZoom').onclick = toggleSheetZoom;
+  $('sheetScanFrame').onclick = toggleSheetZoom;
   $('sheetMode').onclick = () => {
     if (!sheetState) return;
     sheetState.mode = sheetState.mode === 'neither' ? 'note' : 'neither';
     renderEditorSheet();
     $('sheetInput').focus();
   };
-  $('sheetDone').onclick = () => $('editorSheet').close();
-  $('editorSheet').onclose = () => {
+  function finalizeEditorSheet() {
+    const st = sheetState;
+    if (!st) return;
     sheetState = null;
     $('sheetFrom').replaceChildren();
     $('sheetInput').removeAttribute('aria-label');
+    if (st.openedInNeither && !st.committedByDone && !st.prevWasNeither) {
+      if (st.ctrl && !(st.ctrl.entry.corrected_text || '').trim()) {
+        st.ctrl.revertChoice(st.prevChoice);
+        return;
+      }
+    }
     updateLandscapeChrome();
+  }
+  function closeEditorSheet() {
+    if ($('editorSheet').open) $('editorSheet').close();
+    finalizeEditorSheet();
+  }
+  enableBackdropDismiss($('editorSheet'), finalizeEditorSheet);
+  $('editorSheet').addEventListener('cancel', finalizeEditorSheet);
+  $('editorSheet').onclose = finalizeEditorSheet;
+  $('sheetDone').onclick = () => {
+    if (sheetState) sheetState.committedByDone = true;
+    closeEditorSheet();
   };
 
   function renderSpanBar() {
@@ -1092,8 +1152,10 @@ async function start() {
         nBtn.dataset.landChoice = 'neither';
         nBtn.setAttribute('aria-pressed', ctrl.entry.choice === 'neither');
         nBtn.onclick = () => {
-          if (ctrl.entry.choice !== 'neither') ctrl.choose('neither');
-          openEditorSheet('neither', activeSpan);
+          const prevChoice = ctrl.entry.choice;
+          const prevWasNeither = prevChoice === 'neither';
+          if (!prevWasNeither) ctrl.choose('neither');
+          openEditorSheet('neither', activeSpan, {prevChoice, prevWasNeither});
         };
         actions.append(nBtn);
       }
@@ -1125,7 +1187,7 @@ async function start() {
 
   LANDSCAPE_MEDIA?.addEventListener?.('change', () => {
     if (!isLandscape()) {
-      if ($('editorSheet').open) $('editorSheet').close();
+      closeEditorSheet();
       if ($('infoSheet').open) $('infoSheet').close();
     }
     updateLandscapeChrome();
@@ -1188,7 +1250,7 @@ async function start() {
     function choose(value) {
       if (entry.choice === value) {
         if (value === 'neither') {
-          if (isLandscape()) { openEditorSheet('neither', n); return; }
+          if (isLandscape()) { openEditorSheet('neither', n, {prevChoice: 'neither', prevWasNeither: true}); return; }
           correction.hidden = false;
           input.focus();
           return;
@@ -1209,6 +1271,18 @@ async function start() {
         return;
       }
       entry.choice = value;
+      for (const b of controls) b.setAttribute('aria-pressed', entry.choice === b.value);
+      correction.hidden = entry.choice !== 'neither';
+      save();
+    }
+
+    function revertChoice(prev) {
+      if (prev === undefined) delete entry.choice;
+      else entry.choice = prev;
+      if (!(entry.corrected_text || '').trim()) {
+        delete entry.corrected_text;
+        input.value = '';
+      }
       for (const b of controls) b.setAttribute('aria-pressed', entry.choice === b.value);
       correction.hidden = entry.choice !== 'neither';
       save();
@@ -1272,6 +1346,7 @@ async function start() {
       diff,
       raw,
       choose,
+      revertChoice,
       hasNote: () => !!(entry.note && entry.note.trim()),
       setCorrectedText: val => { input.value = val; entry.corrected_text = val; save(); },
       setNote: val => { note.value = val; entry.note = val; save(); },
@@ -1280,13 +1355,14 @@ async function start() {
   }
 
   function show(i) {
-    index = i;
-    if ($('editorSheet').open) $('editorSheet').close();
+    closeEditorSheet();
     if ($('infoSheet').open) $('infoSheet').close();
+    index = i;
     setLandZoom(false);
     toggleContext(false);
     const card = cards[index];
     document.body.classList.toggle('on-finish', !card);
+    document.body.classList.toggle('has-detail', !!card?.detail);
     document.body.dataset.cardKind = card ? card.kind : '';
     $('review').hidden = !card;
     $('finish').hidden = !!card;
@@ -1318,7 +1394,7 @@ async function start() {
     // Don't rely on CSS alone: an empty image would show its alt text.
     $('detail').style.display = card.detail ? '' : 'none';
     $('detail').onerror = $('scan').onerror = fail;
-    $('scan').src = $('zoom').href = folder + card.image;
+    $('scan').src = folder + card.image;
     $('preview').hidden = !card.segments;
     partControllers = [];
     $('choices').replaceChildren(...(card.segments || [card]).map((part, n) => decision(card, part, n)));

@@ -318,19 +318,27 @@ async function testTapTwiceAndDarkMode(browser) {
   });
   const expectPos = re => page.locator('#position').filter({hasText: re}).waitFor();
 
-  // --- Dark mode & scan filter tests ---
+  // --- Dark mode, PWA manifest & scan filter tests ---
+  const manifest = JSON.parse(fs.readFileSync(path.join(docs, 'manifest.webmanifest'), 'utf8'));
+  assert.equal(manifest.background_color, '#121210', 'manifest background_color must be dark');
+  assert.equal(manifest.theme_color, '#121210', 'manifest theme_color must be dark');
+
   await page.goto(`${origin}?page=2026-12-17a`);
   await expectPos(/^1\/98 /);
   await page.waitForFunction(() => document.getElementById('scan').naturalWidth > 0);
+  assert.equal(await page.evaluate(() => document.getElementById('zoom').tagName), 'DIV', 'portrait: #zoom must not be an <a> link');
+  assert.equal(await page.getAttribute('meta[name="color-scheme"]', 'content'), 'dark light');
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'light');
-  assert.equal(await page.getAttribute('meta[name="theme-color"]', 'content'), '#f8f6ef');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme), 'light');
+  assert.deepEqual(await page.locator('meta[name="theme-color"]').evaluateAll(els => els.map(e => e.content)), ['#f8f6ef', '#f8f6ef']);
   assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('scan')).filter), 'none');
   assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('#choices button')).touchAction), 'manipulation');
 
   // Auto mode reacts live to system prefers-color-scheme changes.
   await page.emulateMedia({colorScheme: 'dark'});
   await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
-  assert.equal(await page.getAttribute('meta[name="theme-color"]', 'content'), '#121210');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme), 'dark');
+  assert.deepEqual(await page.locator('meta[name="theme-color"]').evaluateAll(els => els.map(e => e.content)), ['#121210', '#121210']);
   assert.match(await page.evaluate(() => getComputedStyle(document.getElementById('scan')).filter), /invert\(1(\.0)?\)\s+hue-rotate\(180deg\)/);
 
   // Explicit Light overrides system dark and removes scan filter.
@@ -339,8 +347,9 @@ async function testTapTwiceAndDarkMode(browser) {
   assert.equal(await page.getAttribute('#scanFilterControl button[data-scan-choice="invert"]', 'aria-pressed'), 'true');
   await page.tap('#themeControl button[data-theme-choice="light"]');
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'light');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme), 'light');
   assert.equal(await page.evaluate(() => localStorage.getItem('gesner_theme')), 'light');
-  assert.equal(await page.getAttribute('meta[name="theme-color"]', 'content'), '#f8f6ef');
+  assert.deepEqual(await page.locator('meta[name="theme-color"]').evaluateAll(els => els.map(e => e.content)), ['#f8f6ef', '#f8f6ef']);
   assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('scan')).filter), 'none');
 
   // Explicit Dark persists across reload even when system is light.
@@ -350,7 +359,8 @@ async function testTapTwiceAndDarkMode(browser) {
   await page.reload();
   await expectPos(/^1\/98 /);
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'dark');
-  assert.equal(await page.getAttribute('meta[name="theme-color"]', 'content'), '#121210');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme), 'dark');
+  assert.deepEqual(await page.locator('meta[name="theme-color"]').evaluateAll(els => els.map(e => e.content)), ['#121210', '#121210']);
   assert.match(await page.evaluate(() => getComputedStyle(document.getElementById('scan')).filter), /invert\(1(\.0)?\)\s+hue-rotate\(180deg\)/);
 
   // Check #excerpt and #columnScan also receive dark scan filter.
@@ -643,10 +653,127 @@ async function testLandscape(browser) {
 
   // 3. 2026-12-20b cards (Card 32, Card 63, Card 39 Zoom, Context split-pane, Neither/Note sheet).
   if (pkt20b) {
-    // Card 32: zero overflow + [Context] split-pane + reset on Next.
+    // Card 32: zero overflow, left-handed top bar, scan-tap Zoom, backdrop dismiss + smart revert, [Context] split-pane.
     await openCard(pkt20b, 32);
     await assertZeroOverflowAndNoHalo('20b Card 32 default');
+
+    // Verify left-handed top bar order on Card 32 (has detail): [Zoom] [Context] [Column] [⚙] … [position] [question] [‹]
+    const assertTopBarOrder = async (ids, label) => {
+      const check = await page.evaluate(list => {
+        const hdr = document.querySelector('body > header').getBoundingClientRect();
+        const rects = list.map(id => {
+          const r = document.getElementById(id).getBoundingClientRect();
+          return {id, left: r.left, right: r.right, top: r.top, bottom: r.bottom, width: r.width};
+        });
+        return {hdr: {top: hdr.top, bottom: hdr.bottom, right: hdr.right}, rects};
+      }, ids);
+      for (let i = 0; i < check.rects.length; i++) {
+        const cur = check.rects[i];
+        assert(cur.width > 0, `${label}: #${cur.id} must be visible`);
+        assert(cur.top >= check.hdr.top - 1 && cur.bottom <= check.hdr.bottom + 1,
+          `${label}: #${cur.id} must stay on a single line inside header`);
+        if (i > 0) {
+          assert(check.rects[i - 1].right <= cur.left + 1,
+            `${label}: #${check.rects[i - 1].id} (${check.rects[i - 1].right}) must be strictly left of #${cur.id} (${cur.left})`);
+        }
+      }
+      assert(check.rects.at(-1).right <= check.hdr.right + 1, `${label}: rightmost header item must stay in viewport`);
+    };
+    await assertTopBarOrder(['landZoom', 'landContext', 'landColumn', 'settings', 'position', 'question', 'home'], 'Card 32 top bar');
+
+    // Track popups to guarantee tapping scan crops NEVER opens a raw-JPEG tab/window.
+    let popups = 0;
+    page.context().on('page', () => { popups++; });
+
+    // Tapping #scan toggles Zoom on Card 32 (has detail); tapping #detail toggles back.
+    assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('scan')).cursor), 'pointer');
+    await page.tap('#scan');
+    await page.waitForFunction(() => document.getElementById('detail').naturalWidth > 0);
+    assert.equal(await page.evaluate(() => document.body.classList.contains('land-zoom')), true);
+    assert.equal(await page.getAttribute('#landZoom', 'aria-pressed'), 'true');
+    assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('detail')).cursor), 'pointer');
+    await page.tap('#detail');
+    assert.equal(await page.evaluate(() => document.body.classList.contains('land-zoom')), false);
+    assert.equal(await page.getAttribute('#landZoom', 'aria-pressed'), 'false');
+    assert.equal(await page.locator('#scan').isVisible(), true);
+    assert.equal(popups, 0, 'tapping zoomable scan must not open a new tab');
+
+    // Backdrop click on #preferences: clicking inside keeps open, clicking backdrop dismisses.
+    await page.tap('#settings');
+    assert.equal(await page.evaluate(() => document.getElementById('preferences').open), true);
+    await page.tap('#settingsTitle');
+    assert.equal(await page.evaluate(() => document.getElementById('preferences').open), true);
+    const prefRect = await page.locator('#preferences').boundingBox();
+    await page.touchscreen.tap(Math.max(4, prefRect.x / 2), prefRect.y + 20);
+    assert.equal(await page.evaluate(() => document.getElementById('preferences').open), false);
+
+    // Smart revert: accidental Neither from unanswered + Escape -> reverts to unanswered.
+    const posBeforeUnanswered = await page.locator('#position').textContent();
+    await page.locator('#landActions button[data-land-choice="neither"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open);
+    await page.keyboard.press('Escape');
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), false);
+    assert.equal(await page.locator('#landActions button[data-land-choice="neither"]').getAttribute('aria-pressed'), 'false');
+    assert.equal(await page.locator('#landNext').textContent(), 'Skip');
+    assert.equal(await page.locator('#position').textContent(), posBeforeUnanswered);
+
+    // Smart revert: accidental Neither from A + backdrop tap with blank text -> reverts to A.
+    await page.locator('#choices button[value=A]').tap();
+    assert.equal(await page.getAttribute('#choices button[value=A]', 'aria-pressed'), 'true');
+    await page.locator('#landActions button[data-land-choice="neither"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open && document.getElementById('sheetScan').naturalWidth > 0);
+    // Tapping #sheetScan toggles sheet zoom on Card 32 (has detail) without closing the dialog.
+    assert.equal(await page.getAttribute('#sheetZoom', 'aria-pressed'), 'false');
+    await page.tap('#sheetScan');
+    assert.equal(await page.getAttribute('#sheetZoom', 'aria-pressed'), 'true');
+    assert.equal(await page.locator('#sheetScan').evaluate(el => el.classList.contains('sheet-zoomed')), true);
+    await page.tap('#sheetScan');
+    assert.equal(await page.getAttribute('#sheetZoom', 'aria-pressed'), 'false');
+    // Tapping inside dialog header does not dismiss.
+    await page.tap('#sheetLoc');
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), true);
+    // Tapping backdrop below #editorSheet dismisses and reverts to A!
+    const sheetRect = await page.locator('#editorSheet').boundingBox();
+    await page.touchscreen.tap(425, Math.min(385, sheetRect.y + sheetRect.height + 60));
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), false);
+    assert.equal(await page.getAttribute('#choices button[value=A]', 'aria-pressed'), 'true');
+    assert.equal(await page.locator('#landActions button[data-land-choice="neither"]').getAttribute('aria-pressed'), 'false');
+    assert.equal(await page.evaluate(({key, id}) => JSON.parse(localStorage.getItem(key))[id].choice,
+      {key: pkt20b.storage_key, id: pkt20b.cards[31].id}), 'A');
+
+    // Blank Neither + Done -> keeps 'neither' ("reading unknown"); reopening & backdrop dismiss keeps 'neither'.
+    await page.locator('#landActions button[data-land-choice="neither"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open);
+    await page.tap('#sheetDone');
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), false);
+    assert.equal(await page.locator('#landActions button[data-land-choice="neither"]').getAttribute('aria-pressed'), 'true');
+    assert.equal(await page.getAttribute('#choices button[value=A]', 'aria-pressed'), 'false');
+    await page.locator('#landActions button[data-land-choice="neither"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open);
+    await page.mouse.click(425, Math.min(385, sheetRect.y + sheetRect.height + 60));
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), false);
+    assert.equal(await page.locator('#landActions button[data-land-choice="neither"]').getAttribute('aria-pressed'), 'true');
+
+    // Neither + typed text + backdrop tap -> keeps 'neither' AND typed text!
+    await page.locator('#choices button[value=A]').tap();
+    await page.locator('#landActions button[data-land-choice="neither"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open);
+    await page.locator('#sheetInput').fill('typed before backdrop');
+    await page.touchscreen.tap(425, Math.min(385, sheetRect.y + sheetRect.height + 60));
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), false);
+    assert.equal(await page.locator('#landActions button[data-land-choice="neither"]').getAttribute('aria-pressed'), 'true');
+    assert.equal(await page.evaluate(({key, id}) => JSON.parse(localStorage.getItem(key))[id].corrected_text,
+      {key: pkt20b.storage_key, id: pkt20b.cards[31].id}), 'typed before backdrop');
+
+    // Note mode + backdrop tap -> keeps note and does not change choice.
     await page.locator('#choices button[value=B]').tap();
+    await page.locator('#landActions button[data-action="note"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open);
+    await page.locator('#sheetInput').fill('note before backdrop');
+    await page.touchscreen.tap(425, Math.min(385, sheetRect.y + sheetRect.height + 60));
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), false);
+    assert.equal(await page.getAttribute('#choices button[value=B]', 'aria-pressed'), 'true');
+    assert(await page.locator('#landActions button[data-action="note"]').evaluate(el => el.classList.contains('has-note')));
     assert.equal(await page.locator('#landNext').textContent(), 'Next');
 
     // Open [Context] split-pane.
@@ -716,16 +843,30 @@ async function testLandscape(browser) {
     assert.equal(await page.locator('#sheetInput').inputValue(), 'clear n in print');
     await page.tap('#sheetDone');
 
-    // Open Full lines info dialog and close cleanly.
+    // Open Full lines info dialog: tap inside stays open, backdrop tap dismisses cleanly.
     await page.locator('#landMeta button', {hasText: 'Full lines'}).tap();
     assert.equal(await page.evaluate(() => document.getElementById('infoSheet').open), true);
-    await page.tap('#infoClose');
+    await page.tap('#infoTitle');
+    assert.equal(await page.evaluate(() => document.getElementById('infoSheet').open), true);
+    const infoRect = await page.locator('#infoSheet').boundingBox();
+    await page.touchscreen.tap(Math.max(4, infoRect.x / 2), infoRect.y + 20);
     assert.equal(await page.evaluate(() => document.getElementById('infoSheet').open), false);
 
-    // Card 63 (long wrapped with style badges): zero overflow, no Zoom button.
+    // Card 63 (long wrapped with style badges + Sample tag): zero overflow, left-handed top bar, no Zoom, scan tap is no-op.
     await openCard(pkt20b, 63);
     await assertZeroOverflowAndNoHalo('20b Card 63 long wrapped');
     assert.equal(await page.locator('#landZoom').isVisible(), false);
+    await assertTopBarOrder(['landContext', 'landColumn', 'settings', 'position', 'question', 'home'], 'Card 63 top bar with Sample tag');
+    assert.notEqual(await page.evaluate(() => getComputedStyle(document.getElementById('scan')).cursor), 'pointer');
+    await page.tap('#scan');
+    assert.equal(await page.evaluate(() => document.body.classList.contains('land-zoom')), false);
+    assert.equal(await page.locator('#scan').isVisible(), true);
+    assert.equal(popups, 0, 'tapping non-zoomable scan must not open a new tab');
+    await page.locator('#landActions button[data-action="note"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open);
+    await page.tap('#sheetScan');
+    assert.equal(await page.locator('#sheetScan').evaluate(el => el.classList.contains('sheet-zoomed')), false);
+    await page.tap('#sheetDone');
 
     // Card 39: [Zoom] swaps #detail in-place, zero overflow, resets on Next.
     await openCard(pkt20b, 39);
