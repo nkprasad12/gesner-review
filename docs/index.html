@@ -15,8 +15,26 @@
 <script defer src="reader.js"></script>
 <header><h1><a href="./">Gesner 1749</a></h1><a id="home" href="./" aria-label="All review pages">‹</a><button id="settings" aria-label="Settings">Settings</button></header>
 <dialog id="preferences" aria-labelledby="settingsTitle">
-<header><h2 id="settingsTitle">GitHub settings</h2><button id="dismiss">Close</button></header>
+<header><h2 id="settingsTitle">Settings</h2><button id="dismiss">Close</button></header>
 <section>
+<h3>Display</h3>
+<div class="setting">
+<span class="setting-label" id="themeLabel">Theme</span>
+<div id="themeControl" class="segmented" role="group" aria-labelledby="themeLabel">
+<button type="button" data-theme-choice="auto" aria-pressed="false">Auto</button>
+<button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+<button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+</div>
+</div>
+<div class="setting">
+<span class="setting-label" id="scanFilterLabel">Scans in dark mode</span>
+<div id="scanFilterControl" class="segmented" role="group" aria-labelledby="scanFilterLabel">
+<button type="button" data-scan-choice="invert" aria-pressed="false">Inverted</button>
+<button type="button" data-scan-choice="dim" aria-pressed="false">Dimmed</button>
+<button type="button" data-scan-choice="original" aria-pressed="false">Original</button>
+</div>
+</div>
+<h3>GitHub</h3>
 <p>Use a short-lived fine-grained token for <strong>nkprasad12/gesner-review</strong> only, with Contents read and write.</p>
 <label for="token">Personal access token</label>
 <input id="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="none">
