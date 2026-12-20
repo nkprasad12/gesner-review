@@ -465,11 +465,302 @@ async function testTapTwiceAndDarkMode(browser) {
   console.log('Pixel 5: dark mode (auto/light/dark + invert/dim/original) and tap-twice-to-advance passed');
 }
 
+async function testLandscape(browser) {
+  const has20b = fs.existsSync(path.join(docs, 'packets/2026-12-20b/packet.json'));
+  const pkt17 = JSON.parse(fs.readFileSync(path.join(docs, 'packets/2026-12-17a/packet.json'), 'utf8'));
+  const pkt20b = has20b ? JSON.parse(fs.readFileSync(path.join(docs, 'packets/2026-12-20b/packet.json'), 'utf8')) : null;
+
+  const routePacket = async page => {
+    await page.route('**/*', async route => {
+      const url = route.request().url();
+      if (!url.startsWith(origin)) return route.abort();
+      const rel = url.slice(origin.length).split('?')[0] || 'index.html';
+      if (rel === 'packets/index.json') {
+        const list = [{id: '2026-12-17a', count: pkt17.cards.length}];
+        if (pkt20b) list.push({id: '2026-12-20b', count: pkt20b.cards.length});
+        return route.fulfill({json: list});
+      }
+      return route.fulfill({path: path.join(docs, rel)});
+    });
+  };
+
+  // --- Portrait checks: left-handed nav order & dark-mode no-halo ---
+  const portPage = await browser.newPage({...devices['Pixel 5'], colorScheme: 'dark'});
+  portPage.setDefaultTimeout(5000);
+  const portErrors = [];
+  portPage.on('pageerror', err => portErrors.push(err));
+  portPage.on('console', msg => { if (msg.type() === 'error') portErrors.push(msg.text()); });
+  await routePacket(portPage);
+  await portPage.goto(`${origin}?page=${pkt20b ? '2026-12-20b' : '2026-12-17a'}`);
+  await portPage.waitForFunction(() => document.getElementById('scan').naturalWidth > 0);
+  const portCheck = await portPage.evaluate(() => {
+    const rect = id => document.getElementById(id).getBoundingClientRect();
+    const imgShadow = id => getComputedStyle(document.getElementById(id)).boxShadow;
+    return {
+      nextLeftOfBack: rect('next').left < rect('back').left,
+      finishLeftOfJump: rect('finishReview').left < rect('jump').left,
+      landHidden: getComputedStyle(document.getElementById('landFooter')).display === 'none',
+      scanShadow: imgShadow('scan'),
+      detailShadow: imgShadow('detail'),
+    };
+  });
+  assert.equal(portCheck.nextLeftOfBack, true, 'portrait: Next must be left of Back');
+  assert.equal(portCheck.finishLeftOfJump, true, 'portrait: Finish must be left of Next unanswered');
+  assert.equal(portCheck.landHidden, true, 'portrait: landscape footer must be hidden');
+  assert.equal(portCheck.scanShadow, 'none', 'portrait dark: #scan has no box-shadow halo');
+  assert.equal(portCheck.detailShadow, 'none', 'portrait dark: #detail has no box-shadow halo');
+  assert.deepEqual(portErrors, []);
+  await portPage.close();
+
+  // --- Desktop tall viewport check: Option C must NOT activate above 560px height ---
+  const deskPage = await browser.newPage({viewport: {width: 1280, height: 800}, colorScheme: 'dark'});
+  await routePacket(deskPage);
+  await deskPage.goto(`${origin}?page=2026-12-17a`);
+  await deskPage.waitForFunction(() => document.getElementById('scan').naturalWidth > 0);
+  assert.equal(
+    await deskPage.evaluate(() => getComputedStyle(document.getElementById('landFooter')).display),
+    'none',
+    'desktop 1280x800 must keep normal layout (no landscape phone chrome)',
+  );
+  await deskPage.close();
+
+  // --- Pixel 5 Landscape (851x393) Option C suite ---
+  const page = await browser.newPage({
+    ...devices['Pixel 5'],
+    viewport: {width: 851, height: 393},
+    colorScheme: 'dark',
+  });
+  page.setDefaultTimeout(5000);
+  const errors = [];
+  page.on('pageerror', err => errors.push(err));
+  page.on('console', msg => { if (msg.type() === 'error') errors.push(msg.text()); });
+  await routePacket(page);
+
+  const waitVisibleImages = () => page.waitForFunction(() => {
+    const imgs = [...document.querySelectorAll('img')].filter(img => {
+      const r = img.getBoundingClientRect();
+      return r.width > 0 && r.height > 0;
+    });
+    return imgs.length > 0 && imgs.every(img => img.complete && img.naturalWidth > 0);
+  });
+
+  const assertZeroOverflowAndNoHalo = async label => {
+    await waitVisibleImages();
+    const res = await page.evaluate(() => {
+      const doc = document.documentElement;
+      const imgs = [...document.querySelectorAll('img')].filter(img => {
+        const r = img.getBoundingClientRect();
+        return r.width > 0 && r.height > 0;
+      }).map(img => ({id: img.id, shadow: getComputedStyle(img).boxShadow}));
+      return {
+        sw: doc.scrollWidth, cw: doc.clientWidth,
+        sh: doc.scrollHeight, ch: doc.clientHeight,
+        imgs,
+      };
+    });
+    assert(res.sw <= res.cw && res.sh <= res.ch,
+      `${label}: overflow detected (${res.sw}x${res.sh} > ${res.cw}x${res.ch})`);
+    for (const img of res.imgs) {
+      assert.equal(img.shadow, 'none', `${label}: dark-mode #${img.id} must have boxShadow none`);
+    }
+  };
+
+  const openCard = async (pkt, cardNum) => {
+    await page.goto(origin);
+    await page.evaluate(({storage_key, cards, targetIdx}) => {
+      localStorage.setItem('gesner_theme', 'dark');
+      localStorage.setItem('gesner_dark_scan', 'invert');
+      const state = {};
+      for (const card of cards.slice(0, targetIdx)) {
+        for (const part of card.segments || [card]) state[part.id] = {choice: part.allowed[0]};
+      }
+      localStorage.setItem(storage_key, JSON.stringify(state));
+    }, {storage_key: pkt.storage_key, cards: pkt.cards, targetIdx: cardNum - 1});
+    await page.goto(`${origin}?page=${pkt.id}`);
+    await page.locator('#position').filter({hasText: new RegExp(`^${cardNum}/${pkt.cards.length}\\b`)}).waitFor();
+    await waitVisibleImages();
+  };
+
+  // 1. Multi-span Card 2 (17a): zero overflow, span tab switching, Next span ->, tap-twice 1->2->3->Card 3.
+  await openCard(pkt17, 2);
+  await assertZeroOverflowAndNoHalo('17a Card 2 multi-span');
+
+  // Verify left-handed bottom bar order: Next < Back < Note < Can't tell < Neither
+  const barOrder = await page.evaluate(() => {
+    const x = sel => document.querySelector(sel).getBoundingClientRect().left;
+    return [
+      x('#landNext'),
+      x('#landBack'),
+      x('#landActions button[data-action="note"]'),
+      x('#landActions button[data-land-choice="cant_tell"]'),
+      x('#landActions button[data-land-choice="neither"]'),
+    ];
+  });
+  for (let i = 1; i < barOrder.length; i++) {
+    assert(barOrder[i - 1] < barOrder[i], `landscape bottom bar left-handed order violated: ${JSON.stringify(barOrder)}`);
+  }
+
+  // Only 1 span section is visible at a time in landscape.
+  assert.equal(await page.locator('#choices > section').evaluateAll(els =>
+    els.filter(el => getComputedStyle(el).display !== 'none').length), 1);
+
+  // Switch span via tab tap.
+  await page.locator('#spanTabs button').nth(2).tap();
+  assert.equal(await page.locator('#spanTabs button').nth(2).getAttribute('aria-selected'), 'true');
+  await page.locator('#spanTabs button').nth(0).tap();
+  assert.equal(await page.locator('#spanTabs button').nth(0).getAttribute('aria-selected'), 'true');
+
+  // Select Span 1 option A -> #landNext becomes "Next span →"; tap-twice steps Span 1 -> Span 2 -> Span 3 -> Card 3.
+  await page.locator('#choices section.span-active button[value=A]').tap();
+  assert.equal(await page.locator('#landNext').textContent(), 'Next span →');
+  await page.locator('#choices section.span-active button[value=A]').tap();
+  assert.equal(await page.locator('#spanTabs button').nth(1).getAttribute('aria-selected'), 'true');
+  assert.match(await page.locator('#spanTabs button').nth(0).textContent(), /1 ✓/);
+
+  // Answer Span 2 via A, tap Next span -> button to step to Span 3.
+  await page.locator('#choices section.span-active button[value=A]').tap();
+  assert.equal(await page.locator('#landNext').textContent(), 'Next span →');
+  await page.tap('#landNext');
+  assert.equal(await page.locator('#spanTabs button').nth(2).getAttribute('aria-selected'), 'true');
+
+  // Answer Span 3 via B, tap again -> all spans answered -> advances to Card 3!
+  await page.locator('#choices section.span-active button[value=B]').tap();
+  assert.equal(await page.locator('#landNext').textContent(), 'Next');
+  await page.locator('#choices section.span-active button[value=B]').tap();
+  await page.locator('#position').filter({hasText: /^3\/98\b/}).waitFor();
+
+  // 2. Agreed Card 72 (17a) & Flag Card 1 (17a): zero overflow, left-handed [Next][Back] | [Note][Can't tell].
+  await openCard(pkt17, 72);
+  await assertZeroOverflowAndNoHalo('17a Card 72 agreed');
+  assert.equal(await page.locator('#landActions button[data-land-choice="neither"]').count(), 0);
+  assert(await page.locator('#choices button[value=agreed_ok]').isVisible());
+  assert(await page.locator('#choices button[value=agreed_error]').isVisible());
+
+  await openCard(pkt17, 1);
+  await assertZeroOverflowAndNoHalo('17a Card 1 s0_flag');
+  assert(await page.locator('#choices button[value=real_error]').isVisible());
+  assert(await page.locator('#choices button[value=false_alarm]').isVisible());
+
+  // 3. 2026-12-20b cards (Card 32, Card 63, Card 39 Zoom, Context split-pane, Neither/Note sheet).
+  if (pkt20b) {
+    // Card 32: zero overflow + [Context] split-pane + reset on Next.
+    await openCard(pkt20b, 32);
+    await assertZeroOverflowAndNoHalo('20b Card 32 default');
+    await page.locator('#choices button[value=B]').tap();
+    assert.equal(await page.locator('#landNext').textContent(), 'Next');
+
+    // Open [Context] split-pane.
+    await page.tap('#landContext');
+    await page.waitForFunction(() => document.getElementById('excerpt').naturalWidth > 0);
+    await assertZeroOverflowAndNoHalo('20b Card 32 context split-pane');
+    const split = await page.evaluate(() => {
+      const ctx = document.getElementById('context').getBoundingClientRect();
+      const ch = document.getElementById('choices').getBoundingClientRect();
+      const nxt = document.getElementById('landNext').getBoundingClientRect();
+      const bck = document.getElementById('landBack').getBoundingClientRect();
+      return {
+        hasClass: document.body.classList.contains('land-context'),
+        nonOverlapping: ctx.right <= ch.left + 1,
+        nextLeftOfBack: nxt.left < bck.left,
+      };
+    });
+    assert.equal(split.hasClass, true, 'land-context class active');
+    assert.equal(split.nonOverlapping, true, '#context left of #choices without overlapping');
+    assert.equal(split.nextLeftOfBack, true, 'split-pane: Next left of Back');
+
+    // Next resets Context cleanly.
+    await page.tap('#landNext');
+    await page.locator('#position').filter({hasText: /^33\/63\b/}).waitFor();
+    assert.equal(await page.evaluate(() => document.body.classList.contains('land-context')), false);
+    assert.equal(await page.getAttribute('#landContext', 'aria-expanded'), 'false');
+
+    // Back to Card 32: test [Neither] sheet (Start from B, edit, Done, reload persistence) + [Note] sheet.
+    await page.tap('#landBack');
+    await page.locator('#position').filter({hasText: /^32\/63\b/}).waitFor();
+    await page.locator('#landActions button[data-land-choice="neither"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open && document.getElementById('sheetScan').naturalWidth > 0);
+    await assertZeroOverflowAndNoHalo('20b Card 32 Neither sheet');
+    const sheetOrder = await page.evaluate(() => {
+      const done = document.getElementById('sheetDone').getBoundingClientRect();
+      const title = document.getElementById('sheetTitle').getBoundingClientRect();
+      const mode = document.getElementById('sheetMode').getBoundingClientRect();
+      const sheet = document.getElementById('editorSheet').getBoundingClientRect();
+      return {doneLeft: done.left < title.left && title.left < mode.left, topAnchored: sheet.top <= 2 && sheet.bottom <= 220};
+    });
+    assert.equal(sheetOrder.doneLeft, true, 'sheet: Done on left, mode switch on right');
+    assert.equal(sheetOrder.topAnchored, true, 'sheet: anchored cleanly at top above keyboard');
+
+    await page.locator('#sheetFrom button', {hasText: 'Start from B'}).tap();
+    assert.equal(await page.locator('#sheetInput').inputValue(), pkt20b.cards[31].options.B);
+    await page.locator('#sheetInput').fill('et quodcunque custom');
+    await page.tap('#sheetDone');
+    assert.equal(await page.evaluate(() => document.getElementById('editorSheet').open), false);
+
+    // Open [Note] sheet, type a note, confirm persistence across reload and Note indicator.
+    await page.locator('#landActions button[data-action="note"]').tap();
+    await page.waitForFunction(() => document.getElementById('editorSheet').open);
+    await page.locator('#sheetInput').fill('clear n in print');
+    await page.tap('#sheetDone');
+    assert(await page.locator('#landActions button[data-action="note"]').evaluate(el => el.classList.contains('has-note')));
+
+    // Reload jumps to next unanswered card (33/63); Back returns to Card 32 with Neither + Note persisted!
+    await page.reload();
+    await page.locator('#position').filter({hasText: /^33\/63\b/}).waitFor();
+    await page.tap('#landBack');
+    await page.locator('#position').filter({hasText: /^32\/63\b/}).waitFor();
+    assert.equal(await page.locator('#landActions button[data-land-choice="neither"]').getAttribute('aria-pressed'), 'true');
+    assert(await page.locator('#landActions button[data-action="note"]').evaluate(el => el.classList.contains('has-note')));
+    await page.locator('#landActions button[data-land-choice="neither"]').tap();
+    assert.equal(await page.locator('#sheetInput').inputValue(), 'et quodcunque custom');
+    await page.tap('#sheetMode');
+    assert.equal(await page.locator('#sheetInput').inputValue(), 'clear n in print');
+    await page.tap('#sheetDone');
+
+    // Open Full lines info dialog and close cleanly.
+    await page.locator('#landMeta button', {hasText: 'Full lines'}).tap();
+    assert.equal(await page.evaluate(() => document.getElementById('infoSheet').open), true);
+    await page.tap('#infoClose');
+    assert.equal(await page.evaluate(() => document.getElementById('infoSheet').open), false);
+
+    // Card 63 (long wrapped with style badges): zero overflow, no Zoom button.
+    await openCard(pkt20b, 63);
+    await assertZeroOverflowAndNoHalo('20b Card 63 long wrapped');
+    assert.equal(await page.locator('#landZoom').isVisible(), false);
+
+    // Card 39: [Zoom] swaps #detail in-place, zero overflow, resets on Next.
+    await openCard(pkt20b, 39);
+    assert.equal(await page.locator('#landZoom').isVisible(), true);
+    assert.equal(await page.locator('#detail').isVisible(), false);
+    await page.tap('#landZoom');
+    await page.waitForFunction(() => document.getElementById('detail').naturalWidth > 0);
+    await assertZeroOverflowAndNoHalo('20b Card 39 zoomed');
+    assert.equal(await page.locator('#detail').isVisible(), true);
+    assert.equal(await page.locator('#scan').isVisible(), false);
+    assert.equal(await page.getAttribute('#landZoom', 'aria-pressed'), 'true');
+
+    await page.tap('#landNext');
+    await page.locator('#position').filter({hasText: /^40\/63\b/}).waitFor();
+    assert.equal(await page.evaluate(() => document.body.classList.contains('land-zoom')), false);
+    assert.equal(await page.locator('#scan').isVisible(), true);
+  }
+
+  // Column modal in landscape dark mode also has no image halo.
+  await page.tap('#landColumn');
+  await page.waitForFunction(() => document.getElementById('columnScan').naturalWidth > 0);
+  assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('columnScan')).boxShadow), 'none');
+  await page.tap('#closeColumn');
+
+  assert.deepEqual(errors, []);
+  await page.close();
+  console.log('Pixel 5 Landscape (851x393): Option C zero-overflow, left-handed nav, Zoom, Context split-pane, multi-span stepper, Neither/Note sheet, and dark-mode no-halo passed');
+}
+
 (async () => {
   const browser = await chromium.launch({executablePath: chromium.executablePath()});
   try {
     await test(browser);
     await testDiffs(browser);
     await testTapTwiceAndDarkMode(browser);
+    await testLandscape(browser);
   } finally { await browser.close(); }
 })();

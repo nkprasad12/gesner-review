@@ -13,7 +13,7 @@
 <script defer src="github.js"></script>
 <script defer src="answers.js"></script>
 <script defer src="reader.js"></script>
-<header><h1><a href="./">Gesner 1749</a></h1><a id="home" href="./" aria-label="All review pages">‹</a><button id="settings" aria-label="Settings">Settings</button></header>
+<header><h1><a href="./">Gesner 1749</a></h1><a id="home" href="./" aria-label="All review pages">‹</a><div id="landTools" aria-label="Scan tools"><button type="button" id="landZoom" aria-pressed="false" hidden>Zoom</button><button type="button" id="landContext" aria-expanded="false" aria-controls="context">Context</button><button type="button" id="landColumn" aria-haspopup="dialog">Column</button></div><button id="settings" aria-label="Settings">Settings</button></header>
 <dialog id="preferences" aria-labelledby="settingsTitle">
 <header><h2 id="settingsTitle">Settings</h2><button id="dismiss">Close</button></header>
 <section>
@@ -54,21 +54,38 @@
 <h2 id="question"></h2>
 <p id="caption"></p>
 <div id="pinned">
-<img id="detail" hidden alt="Detail of the disputed reading">
-<a id="zoom" target="_blank" rel="noopener"><img id="scan" alt="Enlarged scan detail. Open for original size."></a>
+<div id="detailFrame" class="scan-frame" hidden><img id="detail" hidden alt="Detail of the disputed reading"></div>
+<a id="zoom" class="scan-frame" target="_blank" rel="noopener"><img id="scan" alt="Enlarged scan detail. Open for original size."></a>
+<div id="contextWrap" hidden>
+<div id="contextHeader" class="land-only"><span id="contextLabel"></span><span id="contextLine"></span></div>
 <div id="context" class="evidence" hidden>
 <img id="excerpt" alt="Seven lines of context with the target highlighted">
 <span class="marker"></span>
+</div>
 </div>
 <div id="tools">
 <button id="more" aria-expanded="false" aria-controls="context">More context</button>
 <button id="openColumn" aria-haspopup="dialog">Show column</button>
 </div>
 </div>
+<div id="spanBar" class="land-only" hidden>
+<div id="spanTabs" role="tablist" aria-label="Disputed spans"></div>
+<span class="span-sep" aria-hidden="true"></span>
+<div id="spanPreview"></div>
+</div>
 <p id="preview" hidden></p>
 <div id="choices"></div>
-<nav><button id="back">Back</button><button id="next" disabled>Next</button></nav>
-<nav><button id="jump">Next unanswered</button><button id="finishReview">Finish</button></nav>
+<div id="landMeta" class="land-only"></div>
+<div id="landFooter" class="land-only">
+<div class="land-nav-group">
+<button type="button" id="landNext" disabled>Next</button>
+<button type="button" id="landBack">Back</button>
+</div>
+<span class="land-divider" aria-hidden="true"></span>
+<div id="landActions" class="land-action-group"></div>
+</div>
+<nav id="primaryNav"><button id="next" disabled>Next</button><button id="back">Back</button></nav>
+<nav id="secondaryNav"><button id="finishReview">Finish</button><button id="jump">Next unanswered</button></nav>
 <button id="draft">Save draft to public GitHub</button>
 </section>
 <section id="finish" hidden>
@@ -91,6 +108,28 @@
 </div>
 <div id="columnError" role="alert"></div>
 </div>
+</dialog>
+<dialog id="editorSheet" aria-labelledby="sheetTitle">
+<div class="sheet-bar">
+<button type="button" id="sheetDone">Done</button>
+<strong id="sheetTitle"></strong>
+<span id="sheetLoc"></span>
+<span class="sheet-spacer"></span>
+<button type="button" id="sheetZoom" aria-pressed="false" hidden>Zoom</button>
+<button type="button" id="sheetMode" hidden></button>
+</div>
+<div id="sheetScanFrame" class="scan-frame">
+<img id="sheetScan" alt="Scan reference">
+</div>
+<div class="sheet-input-row">
+<textarea id="sheetInput" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+<div id="sheetFrom" class="sheet-side-btns" hidden></div>
+</div>
+<p id="sheetHint"></p>
+</dialog>
+<dialog id="infoSheet" aria-labelledby="infoTitle">
+<header><button type="button" id="infoClose">Done</button><strong id="infoTitle"></strong></header>
+<div id="infoBody"></div>
 </dialog>
 <footer>Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — <a href="https://mateo.uni-mannheim.de/camenaref/gesner.html">https://mateo.uni-mannheim.de/camenaref/gesner.html</a></footer>
 </html>

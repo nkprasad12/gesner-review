@@ -8,6 +8,9 @@ const THEME_CHOICES = new Set(['auto', 'light', 'dark']);
 const DARK_SCAN_CHOICES = new Set(['invert', 'dim', 'original']);
 const DARK_MEDIA = typeof window !== 'undefined' && window.matchMedia
   ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+const LANDSCAPE_MEDIA = typeof window !== 'undefined' && window.matchMedia
+  ? window.matchMedia('(orientation: landscape) and (max-height: 560px)') : null;
+const isLandscape = () => !!LANDSCAPE_MEDIA?.matches;
 
 function readPref(key, valid, fallback) {
   try {
@@ -757,8 +760,8 @@ async function start() {
   // Fold position, question and progress into one slim header bar.
   document.body.classList.add('reviewing');
   const bar = document.querySelector('body > header');
-  bar.insertBefore($('position'), $('settings'));
-  bar.insertBefore($('question'), $('settings'));
+  bar.insertBefore($('position'), $('landTools'));
+  bar.insertBefore($('question'), $('landTools'));
   bar.append($('progress'));
   $('settings').textContent = '⚙';
   let state = {};
@@ -767,6 +770,11 @@ async function start() {
   const model = reviewModel(packet, state);
   const transfers = setupTransfers(id, model.exportAnswers, settings);
   let index = Math.max(0, cards.findIndex(card => !model.complete(card)));
+  let landZoom = false;
+  let activeSpan = 0;
+  let partControllers = [];
+  let sheetState = null;
+
   // Packet coordinates are vertical pixel ranges in the original column.
   function mark(frame, [top, bottom], [start, end]) {
     const marker = frame.querySelector('.marker');
@@ -774,17 +782,39 @@ async function start() {
     marker.style.height = `${100 * (bottom - top) / (end - start)}%`;
   }
 
+  function setLandZoom(active) {
+    const card = cards[index];
+    const next = !!active && !!card?.detail;
+    if (next && !$('context').hidden) toggleContext(false);
+    landZoom = next;
+    document.body.classList.toggle('land-zoom', landZoom);
+    $('landZoom').setAttribute('aria-pressed', landZoom);
+    $('landZoom').textContent = landZoom ? 'Zoom ✓' : 'Zoom';
+  }
+
   function toggleContext(expanded) {
-    $('context').hidden = !expanded;
-    $('more').setAttribute('aria-expanded', expanded);
-    $('more').textContent = expanded ? 'Less context' : 'More context';
-    if (!expanded) return;
-    const {context, targetY} = cards[index];
+    const card = cards[index];
+    const open = !!expanded && !!card;
+    if (open && landZoom) setLandZoom(false);
+    $('contextWrap').hidden = !open;
+    $('context').hidden = !open;
+    document.body.classList.toggle('land-context', open);
+    $('more').setAttribute('aria-expanded', open);
+    $('more').textContent = open ? 'Less context' : 'More context';
+    $('landContext').setAttribute('aria-expanded', open);
+    $('landContext').setAttribute('aria-pressed', open);
+    $('landContext').textContent = open ? 'Context ✓' : 'Context';
+    if (!open) return;
+    const {context, targetY, column, line} = card;
+    $('contextLabel').textContent = `7-line context · ${column}`;
+    $('contextLine').textContent = `Line ${line}`;
     mark($('context'), targetY, context.boundsY);
     $('excerpt').onerror = fail;
     $('excerpt').src = folder + context.image;
   }
   $('more').onclick = () => toggleContext($('context').hidden);
+  $('landContext').onclick = () => toggleContext($('context').hidden);
+  $('landZoom').onclick = () => setLandZoom(!landZoom);
   $('viewport').append(document.querySelector('body > footer').cloneNode(true));
   $('openColumn').onclick = () => {
     const {line, targetY} = cards[index];
@@ -806,7 +836,300 @@ async function start() {
       image.src = folder + column.image;
     }
   };
+  $('landColumn').onclick = () => $('openColumn').click();
   $('closeColumn').onclick = () => $('columnView').close();
+  $('infoClose').onclick = () => $('infoSheet').close();
+
+  function openInfoSheet(title, buildBody) {
+    $('infoTitle').textContent = title;
+    $('infoBody').replaceChildren();
+    buildBody($('infoBody'));
+    $('infoSheet').showModal();
+  }
+
+  function findNextUnansweredSpan(card, fromIndex) {
+    if (!card?.segments) return -1;
+    const total = card.segments.length;
+    for (let offset = 1; offset < total; offset++) {
+      const idx = (fromIndex + offset) % total;
+      const span = card.segments[idx];
+      if (!span.allowed.includes(model.answer(card, span).choice)) return idx;
+    }
+    return -1;
+  }
+
+  function renderEditorSheet() {
+    const card = cards[index];
+    if (!sheetState || !card) return;
+    const ctrl = partControllers[sheetState.partIndex];
+    if (!ctrl) return;
+    const isNeither = sheetState.mode === 'neither';
+    const spanTag = card.segments ? ` · Span ${sheetState.partIndex + 1}` : '';
+    $('sheetTitle').textContent = isNeither ? `Neither · Exact reading${spanTag}` : `Public note${spanTag}`;
+    $('sheetLoc').textContent = `${card.column}:${card.line}`;
+    const hasDetail = !!card.detail;
+    $('sheetZoom').hidden = !hasDetail;
+    const zoomed = hasDetail && sheetState.zoomed;
+    $('sheetZoom').setAttribute('aria-pressed', zoomed);
+    $('sheetZoom').textContent = zoomed ? 'Zoom ✓' : 'Zoom';
+    const scanImg = $('sheetScan');
+    scanImg.classList.toggle('sheet-zoomed', zoomed);
+    const targetSrc = folder + (zoomed ? card.detail : card.image);
+    if (scanImg.getAttribute('src') !== targetSrc) scanImg.src = targetSrc;
+    const canSwitch = ctrl.entry.choice === 'neither';
+    $('sheetMode').hidden = !canSwitch;
+    if (canSwitch) $('sheetMode').textContent = isNeither ? 'Add note' : 'Exact reading';
+
+    const ta = $('sheetInput');
+    ta.value = isNeither ? (ctrl.entry.corrected_text || '') : (ctrl.entry.note || '');
+    ta.placeholder = isNeither ? 'Type exact reading (leave blank if unknown)' : 'Optional public note';
+    ta.setAttribute('aria-label', isNeither ? 'Corrected reading' : 'Optional public note');
+
+    const fromWrap = $('sheetFrom');
+    fromWrap.replaceChildren();
+    fromWrap.hidden = !isNeither || !ctrl.keys.length;
+    if (isNeither && ctrl.keys.length) {
+      for (const k of ctrl.keys) {
+        const text = ctrl.part.options[k];
+        const b = element('button', 'Start from ' + k);
+        b.type = 'button';
+        if (ta.value === text) b.classList.add('picked');
+        b.onclick = () => {
+          ta.value = text;
+          ctrl.setCorrectedText(text);
+          for (const sib of fromWrap.children) sib.classList.toggle('picked', sib === b);
+          ta.focus();
+        };
+        fromWrap.append(b);
+      }
+    }
+    $('sheetHint').textContent = isNeither
+      ? 'Leave blank if reading is unknown (saves as Neither)'
+      : 'Optional public note included in exported answers';
+  }
+
+  function openEditorSheet(mode, partIndex) {
+    const card = cards[index];
+    if (!card || !partControllers[partIndex]) return;
+    sheetState = {mode, partIndex, zoomed: landZoom && !!card.detail};
+    renderEditorSheet();
+    if (!$('editorSheet').open) $('editorSheet').showModal();
+    $('sheetInput').focus();
+  }
+
+  $('sheetInput').oninput = () => {
+    if (!sheetState) return;
+    const ctrl = partControllers[sheetState.partIndex];
+    if (!ctrl) return;
+    if (sheetState.mode === 'neither') ctrl.setCorrectedText($('sheetInput').value);
+    else ctrl.setNote($('sheetInput').value);
+  };
+  $('sheetZoom').onclick = () => {
+    if (!sheetState) return;
+    sheetState.zoomed = !sheetState.zoomed;
+    renderEditorSheet();
+    $('sheetInput').focus();
+  };
+  $('sheetMode').onclick = () => {
+    if (!sheetState) return;
+    sheetState.mode = sheetState.mode === 'neither' ? 'note' : 'neither';
+    renderEditorSheet();
+    $('sheetInput').focus();
+  };
+  $('sheetDone').onclick = () => $('editorSheet').close();
+  $('editorSheet').onclose = () => {
+    sheetState = null;
+    $('sheetFrom').replaceChildren();
+    $('sheetInput').removeAttribute('aria-label');
+    updateLandscapeChrome();
+  };
+
+  function renderSpanBar() {
+    const card = cards[index];
+    const barEl = $('spanBar');
+    if (!card?.segments) { barEl.hidden = true; return; }
+    barEl.hidden = false;
+    const tabs = $('spanTabs');
+    tabs.replaceChildren();
+    const total = card.segments.length;
+    card.segments.forEach((span, i) => {
+      const answered = span.allowed.includes(model.answer(card, span).choice);
+      const active = i === activeSpan;
+      const btn = element('button');
+      btn.type = 'button';
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('aria-selected', active);
+      btn.className = 'span-tab' + (active ? ' active' : '') + (answered ? ' done' : '');
+      if (active) {
+        const dot = element('span');
+        dot.className = 'span-dot';
+        btn.append(dot, `Span ${i + 1} of ${total}${answered ? ' ✓' : ''}`);
+      } else {
+        btn.textContent = answered ? `${i + 1} ✓` : String(i + 1);
+      }
+      btn.onclick = () => setActiveSpan(i);
+      tabs.append(btn);
+    });
+    const prev = $('spanPreview');
+    prev.replaceChildren();
+    const appendPiece = nodeOrText => {
+      if (!nodeOrText) return;
+      if (prev.childNodes.length) prev.append(' ');
+      prev.append(nodeOrText);
+    };
+    if (card.gaps?.[0]) appendPiece(card.gaps[0]);
+    card.segments.forEach((part, i) => {
+      const {choice, corrected_text, note} = model.answer(card, part);
+      const answered = part.allowed.includes(choice);
+      if (answered) {
+        let text = '[?]';
+        if (['A', 'B', 'C'].includes(choice)) text = part.plain_options?.[choice] ?? part.options[choice];
+        else if (choice === 'neither') text = corrected_text?.trim() || note?.trim() || '[neither]';
+        else if (choice === 'cant_tell') text = "[can't tell]";
+        else if (choice === 'line_shift') text = part.plain_options?.A || part.plain_options?.B || '[line shift]';
+        const sp = element('span', text);
+        sp.className = 'sp-answered';
+        appendPiece(sp);
+      } else {
+        const slot = element('span', '[?]');
+        slot.className = 'sp-slot ' + (i === activeSpan ? 'current' : 'pending');
+        appendPiece(slot);
+      }
+      if (card.gaps?.[i + 1]) appendPiece(card.gaps[i + 1]);
+    });
+  }
+
+  function updateLandscapeChrome() {
+    const card = cards[index];
+    if (!card || !isLandscape()) {
+      $('landMeta').replaceChildren();
+      $('landActions').replaceChildren();
+      $('spanTabs').replaceChildren();
+      $('spanPreview').replaceChildren();
+      return;
+    }
+    renderSpanBar();
+    const ctrl = partControllers[activeSpan];
+    const answeredCards = cards.filter(model.complete).length;
+
+    const meta = $('landMeta');
+    meta.replaceChildren();
+    if (ctrl?.diff?.compact) {
+      const btn = element('button', 'Full lines ▸');
+      btn.type = 'button';
+      btn.onclick = () => openInfoSheet('Full lines', body => {
+        for (const k of ctrl.keys) {
+          const line = element('p');
+          line.append(element('b', k + ' '), reading(ctrl.part.options[k]));
+          body.append(line);
+        }
+      });
+      meta.append(btn);
+    }
+    if (ctrl?.raw?.length) {
+      const btn = element('button', 'Original markup ▸');
+      btn.type = 'button';
+      btn.onclick = () => openInfoSheet('Original markup', body => {
+        for (const [label, value] of ctrl.raw) {
+          const line = element('p', `${label}: ${value}`);
+          line.className = 'raw-line';
+          body.append(line);
+        }
+      });
+      meta.append(btn);
+    }
+    const spacer = element('span');
+    spacer.className = 'meta-spacer';
+    meta.append(spacer);
+    if (answeredCards === cards.length) {
+      const finBtn = element('button', 'Finish ✓');
+      finBtn.type = 'button';
+      finBtn.className = 'meta-finish meta-global';
+      finBtn.onclick = jump;
+      meta.append(finBtn);
+    } else {
+      const jumpBtn = element('button', 'Next unanswered');
+      jumpBtn.type = 'button';
+      jumpBtn.className = 'meta-global';
+      jumpBtn.onclick = jump;
+      meta.append(jumpBtn);
+    }
+    const draftBtn = element('button', 'Save draft');
+    draftBtn.type = 'button';
+    draftBtn.className = 'meta-global';
+    draftBtn.onclick = () => $('draft').click();
+    meta.append(draftBtn);
+
+    const actions = $('landActions');
+    actions.replaceChildren();
+    if (ctrl) {
+      const noteBtn = element('button', 'Note');
+      noteBtn.type = 'button';
+      noteBtn.dataset.action = 'note';
+      if (ctrl.hasNote()) noteBtn.classList.add('has-note');
+      noteBtn.onclick = () => openEditorSheet('note', activeSpan);
+      actions.append(noteBtn);
+
+      if (ctrl.part.allowed.includes('line_shift')) {
+        const lsBtn = element('button', 'Line shift');
+        lsBtn.type = 'button';
+        lsBtn.dataset.landChoice = 'line_shift';
+        lsBtn.setAttribute('aria-pressed', ctrl.entry.choice === 'line_shift');
+        lsBtn.onclick = () => ctrl.choose('line_shift');
+        actions.append(lsBtn);
+      }
+      if (ctrl.part.allowed.includes('cant_tell')) {
+        const ctBtn = element('button', 'Can’t tell');
+        ctBtn.type = 'button';
+        ctBtn.dataset.landChoice = 'cant_tell';
+        ctBtn.setAttribute('aria-pressed', ctrl.entry.choice === 'cant_tell');
+        ctBtn.onclick = () => ctrl.choose('cant_tell');
+        actions.append(ctBtn);
+      }
+      if (ctrl.part.allowed.includes('neither')) {
+        const nBtn = element('button', 'Neither');
+        nBtn.type = 'button';
+        nBtn.dataset.landChoice = 'neither';
+        nBtn.setAttribute('aria-pressed', ctrl.entry.choice === 'neither');
+        nBtn.onclick = () => {
+          if (ctrl.entry.choice !== 'neither') ctrl.choose('neither');
+          openEditorSheet('neither', activeSpan);
+        };
+        actions.append(nBtn);
+      }
+    }
+
+    $('landBack').disabled = index === 0;
+    $('landNext').disabled = false;
+    const activePart = card.segments ? card.segments[activeSpan] : card;
+    const activeAnswered = activePart.allowed.includes(model.answer(card, activePart).choice);
+    const nextSpan = card.segments ? findNextUnansweredSpan(card, activeSpan) : -1;
+    if (card.segments && activeAnswered && nextSpan !== -1) {
+      $('landNext').textContent = 'Next span →';
+    } else if (model.complete(card)) {
+      $('landNext').textContent = index + 1 === cards.length ? 'Finish' : 'Next';
+    } else {
+      $('landNext').textContent = 'Skip';
+    }
+  }
+
+  function setActiveSpan(n) {
+    const card = cards[index];
+    if (!card) return;
+    const total = card.segments ? card.segments.length : 1;
+    activeSpan = Math.max(0, Math.min(n, total - 1));
+    const sections = $('choices').querySelectorAll(':scope > section');
+    sections.forEach((sec, idx) => sec.classList.toggle('span-active', idx === activeSpan));
+    updateLandscapeChrome();
+  }
+
+  LANDSCAPE_MEDIA?.addEventListener?.('change', () => {
+    if (!isLandscape()) {
+      if ($('editorSheet').open) $('editorSheet').close();
+      if ($('infoSheet').open) $('infoSheet').close();
+    }
+    updateLandscapeChrome();
+  });
 
   function progress() {
     const answered = cards.filter(model.complete).length;
@@ -816,14 +1139,22 @@ async function start() {
       `${index + 1}/${cards.length} · ${answered} ✓`;
     $('jump').disabled = answered === cards.length;
     $('finishReview').disabled = answered !== cards.length;
-    $('next').textContent = model.complete(cards[index]) ? (index + 1 === cards.length ? 'Finish' : 'Next') : 'Skip';
-    if (cards[index].segments) $('preview').textContent = 'Assembled: ' + model.preview(cards[index]);
+    const card = cards[index];
+    if (!card) return;
+    $('next').textContent = model.complete(card) ? (index + 1 === cards.length ? 'Finish' : 'Next') : 'Skip';
+    if (card.segments) $('preview').textContent = 'Assembled: ' + model.preview(card);
+    updateLandscapeChrome();
   }
 
   function decision(card, part, n) {
     const box = element('section');
+    box.dataset.spanIndex = String(n);
     if (card.segments) box.append(element('h3', `Span ${n + 1} of ${card.segments.length}`));
-    if (part.ligature_hint) box.append(element('small', 'Check ligature: ' + part.ligature_hint));
+    if (part.ligature_hint) {
+      const hint = element('small', 'Check ligature: ' + part.ligature_hint);
+      hint.className = 'ligature-hint';
+      box.append(hint);
+    }
     const entry = {...model.answer(card, part)};
     function save() {
       transfers.invalidate();
@@ -833,6 +1164,7 @@ async function start() {
       progress();
     }
     const correction = element('div');
+    correction.className = 'correction-box';
     const input = element('textarea');
     input.setAttribute('aria-label', 'Corrected reading');
     input.placeholder = 'Leave blank if the reading is unknown';
@@ -844,11 +1176,44 @@ async function start() {
     correction.append(input);
     correction.hidden = entry.choice !== 'neither';
     const controls = [];
+    const mainChoices = element('div');
+    mainChoices.className = 'main-choices';
     const minor = element('div');
     minor.className = 'minor';
     const keys = ['A','B','C'].filter(k => part.options?.[k] !== undefined);
     const diff = keys.length > 1 ? diffViews(keys.map(k => part.options[k])) : null;
     const labels = {neither: 'Neither', cant_tell: 'Can’t tell', line_shift: 'Same text, different breaks', agreed_ok: 'Correct', agreed_error: 'Shared error'};
+    const primaryMinor = new Set(['agreed_ok', 'agreed_error', 'real_error', 'false_alarm']);
+
+    function choose(value) {
+      if (entry.choice === value) {
+        if (value === 'neither') {
+          if (isLandscape()) { openEditorSheet('neither', n); return; }
+          correction.hidden = false;
+          input.focus();
+          return;
+        }
+        if (card.segments) {
+          const nextUnanswered = findNextUnansweredSpan(card, n);
+          if (nextUnanswered !== -1) {
+            if (isLandscape()) {
+              setActiveSpan(nextUnanswered);
+            } else {
+              const target = $('choices').querySelectorAll(':scope > section')[nextUnanswered];
+              target?.scrollIntoView({behavior: 'smooth', block: 'center'});
+            }
+            return;
+          }
+        }
+        advance();
+        return;
+      }
+      entry.choice = value;
+      for (const b of controls) b.setAttribute('aria-pressed', entry.choice === b.value);
+      correction.hidden = entry.choice !== 'neither';
+      save();
+    }
+
     for (const value of part.allowed) {
       const option = element('button');
       option.value = value;
@@ -864,38 +1229,19 @@ async function start() {
         option.textContent = labels[value] || text || value;
         if (part.descriptions?.[value]) option.append(element('small', part.descriptions[value]));
       }
-      option.onclick = () => {
-        if (entry.choice === value) {
-          if (value === 'neither') {
-            correction.hidden = false;
-            input.focus();
-            return;
-          }
-          if (card.segments) {
-            const total = card.segments.length;
-            for (let offset = 1; offset <= total; offset++) {
-              const idx = (n + offset) % total;
-              const span = card.segments[idx];
-              if (!span.allowed.includes(model.answer(card, span).choice)) {
-                const target = $('choices').querySelectorAll(':scope > section')[idx];
-                target?.scrollIntoView({behavior: 'smooth', block: 'center'});
-                return;
-              }
-            }
-          }
-          advance();
-          return;
-        }
-        entry.choice = value;
-        for (const b of controls) b.setAttribute('aria-pressed', entry.choice === b.value);
-        correction.hidden = entry.choice !== 'neither';
-        save();
-      };
+      option.onclick = () => choose(value);
       controls.push(option);
-      (['A','B','C'].includes(value) ? box : minor).append(option);
+      if (['A','B','C'].includes(value)) {
+        mainChoices.append(option);
+      } else {
+        if (primaryMinor.has(value)) minor.classList.add('has-primary');
+        minor.append(option);
+      }
     }
+    if (mainChoices.childElementCount) box.append(mainChoices);
     if (minor.childElementCount) box.append(minor);
     const note = element('textarea');
+    note.className = 'inline-note';
     note.rows = 1;
     note.value = entry.note || '';
     note.placeholder = 'Optional public note';
@@ -919,13 +1265,29 @@ async function start() {
       for (const [label, value] of raw) details.append(element('p', `${label}: ${value}`));
       box.append(details);
     }
+    partControllers[n] = {
+      part,
+      entry,
+      keys,
+      diff,
+      raw,
+      choose,
+      hasNote: () => !!(entry.note && entry.note.trim()),
+      setCorrectedText: val => { input.value = val; entry.corrected_text = val; save(); },
+      setNote: val => { note.value = val; entry.note = val; save(); },
+    };
     return box;
   }
 
   function show(i) {
     index = i;
+    if ($('editorSheet').open) $('editorSheet').close();
+    if ($('infoSheet').open) $('infoSheet').close();
+    setLandZoom(false);
     toggleContext(false);
     const card = cards[index];
+    document.body.classList.toggle('on-finish', !card);
+    document.body.dataset.cardKind = card ? card.kind : '';
     $('review').hidden = !card;
     $('finish').hidden = !!card;
     $('filename').textContent = '';
@@ -948,7 +1310,9 @@ async function start() {
     if (card.auto) $('caption').append('Automatic default: false alarm. ');
     if (card.caption) $('caption').append(card.caption);
     if (card.kind === 'agreed') $('caption').append(reading(card.options.agreed_ok));
+    $('detailFrame').hidden = !card.detail;
     $('detail').hidden = !card.detail;
+    $('landZoom').hidden = !card.detail;
     if (card.detail) $('detail').src = folder + card.detail;
     else $('detail').removeAttribute('src');
     // Don't rely on CSS alone: an empty image would show its alt text.
@@ -956,7 +1320,12 @@ async function start() {
     $('detail').onerror = $('scan').onerror = fail;
     $('scan').src = $('zoom').href = folder + card.image;
     $('preview').hidden = !card.segments;
+    partControllers = [];
     $('choices').replaceChildren(...(card.segments || [card]).map((part, n) => decision(card, part, n)));
+    activeSpan = card.segments
+      ? Math.max(0, card.segments.findIndex(s => !s.allowed.includes(model.answer(card, s).choice)))
+      : 0;
+    setActiveSpan(activeSpan);
     progress();
   }
   function jump() {
@@ -972,6 +1341,17 @@ async function start() {
   $('jump').onclick = jump;
   $('back').onclick = () => show(index - 1);
   $('next').onclick = advance;
+  $('landBack').onclick = () => show(index - 1);
+  $('landNext').onclick = () => {
+    const card = cards[index];
+    if (card?.segments) {
+      const activePart = card.segments[activeSpan];
+      const activeAnswered = activePart.allowed.includes(model.answer(card, activePart).choice);
+      const nextSpan = findNextUnansweredSpan(card, activeSpan);
+      if (activeAnswered && nextSpan !== -1) return setActiveSpan(nextSpan);
+    }
+    advance();
+  };
   $('edit').onclick = () => show(0);
   $('finishReview').onclick = jump;
   $('download').onclick = () => {
