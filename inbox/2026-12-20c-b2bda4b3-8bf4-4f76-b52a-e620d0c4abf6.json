@@ -1,0 +1,1126 @@
+{
+  "packet": "2026-12-20c",
+  "submission": "b2bda4b3-8bf4-4f76-b52a-e620d0c4abf6",
+  "exported_at": "2026-12-20T14:47:35.751Z",
+  "answered_count": 62,
+  "answered_cards": 54,
+  "total_cards": 54,
+  "total_items": 62,
+  "answers": [
+    {
+      "id": "hq-v3c0881-L030",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v3c0881",
+      "seg_line": 30,
+      "tier": "S0",
+      "choice": "B",
+      "chosen_text": "<hw>PIO</hw> <i>cum Deriuatis</i> PIACVLVM <i>etc. vid. s. l.</i>",
+      "note": null,
+      "options": {
+        "A": "PIO <i>cum Deriuatis</i> PIACVLVM <i>etc. vid. s. l.</i>",
+        "B": "<hw>PIO</hw> <i>cum Deriuatis</i> PIACVLVM <i>etc. vid. s. l.</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0887-L033#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0887",
+      "seg_line": 33,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "pili",
+      "note": null,
+      "options": {
+        "A": "pili",
+        "B": "<i>pili</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0887-L033",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "pili <i>ex Polybio et aliunde illustranda multus est Lipsius de Mil. Rom. 7, 4.</i>",
+        "B": "<i>pili ex Polybio et aliunde illustranda multus est</i> Lipsius de Mil. Rom. 7, 4."
+      },
+      "assembled_line": "pili ex Polybio et aliunde illustranda multus est Lipsius de Mil. Rom. 7, 4."
+    },
+    {
+      "id": "hq-v3c0887-L033#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0887",
+      "seg_line": 33,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<i>Lipsius de Mil. Rom. 7, 4.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Lipsius de Mil. Rom. 7, 4.</i>",
+        "B": "Lipsius de Mil. Rom. 7, 4."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0887-L033",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "pili <i>ex Polybio et aliunde illustranda multus est Lipsius de Mil. Rom. 7, 4.</i>",
+        "B": "<i>pili ex Polybio et aliunde illustranda multus est</i> Lipsius de Mil. Rom. 7, 4."
+      },
+      "assembled_line": "pili ex Polybio et aliunde illustranda multus est Lipsius de Mil. Rom. 7, 4."
+    },
+    {
+      "id": "hq-v3c0913-L072",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0913",
+      "seg_line": 72,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<hw>PLEBS</hw>, plēbis. <i>vel</i> <hw type=\"alt\">PLEBES</hw>, ĕi. f. [<gr>λαὸς, πλῆθος, χυδαῖος,</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>PLEBS</hw>, plēbis. <i>vel</i> <hw type=\"alt\">PLEBES</hw>, ĕi. f. [<gr>λαὸς, πλῆθος, χυδαῖος,</gr>",
+        "B": "<hw>PLEBS</hw>, plēbis. <i>vel</i> <hw type=\"alt\">PLEBES</hw>, ēi. f. [<gr>λαὸς, πλῆθος, χυδαῖος,</gr>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0917-L061#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0917",
+      "seg_line": 61,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "plerăque.",
+      "note": null,
+      "options": {
+        "A": "plerăque.",
+        "B": "plerâque."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0917-L061",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>PLERIQVE</hw>, pleraeque, plerăque. [<gr>οἱ πλεῖστοι</gr>] <i>a Plus deducitur,</i>",
+        "B": "<hw>PLERIQVE</hw>, pleraeque, plerâque. [<gr>οἱ πλεῖστοι</gr>] <i>a</i> Plus <i>deducitur,</i>"
+      },
+      "assembled_line": "PLERIQVE, pleraeque, plerăque. [οἱ πλεῖστοι] a Plus deducitur,"
+    },
+    {
+      "id": "hq-v3c0917-L061#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0917",
+      "seg_line": 61,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<i>Plus</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Plus</i>",
+        "B": "Plus"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0917-L061",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>PLERIQVE</hw>, pleraeque, plerăque. [<gr>οἱ πλεῖστοι</gr>] <i>a Plus deducitur,</i>",
+        "B": "<hw>PLERIQVE</hw>, pleraeque, plerâque. [<gr>οἱ πλεῖστοι</gr>] <i>a</i> Plus <i>deducitur,</i>"
+      },
+      "assembled_line": "PLERIQVE, pleraeque, plerăque. [οἱ πλεῖστοι] a Plus deducitur,"
+    },
+    {
+      "id": "hq-v3c0918-L075",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0918",
+      "seg_line": 75,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<hw>PLINTHIS</hw>, ĭdis. f. <i>Forma apud Graecos diminuta</i> <gr>πλινθὶς</gr>, <i>later-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PLINTHIS</hw>, ĭdis. f. <i>Forma apud Graecos diminuta</i> <gr>πλινθὶς</gr>, <i>later-</i>",
+        "B": "<hw>PLINTHIS</hw>, ĭdis. f. <i>Forma apud Graecos diminuta</i> <gr>πλινθίς</gr>, later-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0921-L006#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0921",
+      "seg_line": 6,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "nitet;",
+      "note": null,
+      "options": {
+        "A": "nitet;",
+        "B": "nitet ;"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0921-L006",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>luxuriosa</i>, Pars auro plumata nitet; pars ignea cocco, vt mos est,",
+        "B": "<i>luxuriosa</i>, Pars auro plumata nitet ; pars ignea cocceo, vt mos est,"
+      },
+      "assembled_line": "luxuriosa, Pars auro plumata nitet; pars ignea [neither (reading unknown)] vt mos est,"
+    },
+    {
+      "id": "hq-v3c0921-L006#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0921",
+      "seg_line": 6,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "cocco,",
+        "B": "cocceo,"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0921-L006",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>luxuriosa</i>, Pars auro plumata nitet; pars ignea cocco, vt mos est,",
+        "B": "<i>luxuriosa</i>, Pars auro plumata nitet ; pars ignea cocceo, vt mos est,"
+      },
+      "assembled_line": "luxuriosa, Pars auro plumata nitet; pars ignea [neither (reading unknown)] vt mos est,"
+    },
+    {
+      "id": "hq-v3c0923-L019",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0923",
+      "seg_line": 19,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "tecti, sagittis sine fundis, vel missilibus, defensores omnes de pro-",
+      "note": null,
+      "options": {
+        "A": "tecti, sagittis sine fundis, vel missilibus, defensores omnes de pro-",
+        "B": "tecti, sagittas <sic corr=\"siue\">sine</sic> fundis, vel missilibus, defensores omnes de pro-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0932-L068#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0932",
+      "seg_line": 68,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "ĭnis.",
+      "note": null,
+      "options": {
+        "A": "ïnis.",
+        "B": "ĭnis."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0932-L068",
+      "span_index": 1,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<hw>POLLEN</hw>, ïnis. n. <i>vel</i> <hw type=\"alt\">POLLIS</hw>, ïnis. m. [<gr>γύρις, παιπάλη</gr>]",
+        "B": "<hw>POLLEN</hw>, ĭnis. n. <i>vel</i> <hw type=\"alt\">POLLIS</hw>, ĭnis. m. [<gr>γῦρις, παιπάλη</gr>]"
+      },
+      "assembled_line": "POLLEN, ĭnis. n. vel POLLIS, ĭnis. m. [<gr>γύρυς,</gr> παιπάλη]"
+    },
+    {
+      "id": "hq-v3c0932-L068#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0932",
+      "seg_line": 68,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "ĭnis.",
+      "note": null,
+      "options": {
+        "A": "ïnis.",
+        "B": "ĭnis."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0932-L068",
+      "span_index": 2,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<hw>POLLEN</hw>, ïnis. n. <i>vel</i> <hw type=\"alt\">POLLIS</hw>, ïnis. m. [<gr>γύρις, παιπάλη</gr>]",
+        "B": "<hw>POLLEN</hw>, ĭnis. n. <i>vel</i> <hw type=\"alt\">POLLIS</hw>, ĭnis. m. [<gr>γῦρις, παιπάλη</gr>]"
+      },
+      "assembled_line": "POLLEN, ĭnis. n. vel POLLIS, ĭnis. m. [<gr>γύρυς,</gr> παιπάλη]"
+    },
+    {
+      "id": "hq-v3c0932-L068#s3",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0932",
+      "seg_line": 68,
+      "tier": "S2",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "[<gr>γύρις,</gr>",
+        "B": "[<gr>γῦρις,</gr>"
+      },
+      "corrected_text": "[<gr>γύρυς,</gr>",
+      "card_id": "hq-v3c0932-L068",
+      "span_index": 3,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<hw>POLLEN</hw>, ïnis. n. <i>vel</i> <hw type=\"alt\">POLLIS</hw>, ïnis. m. [<gr>γύρις, παιπάλη</gr>]",
+        "B": "<hw>POLLEN</hw>, ĭnis. n. <i>vel</i> <hw type=\"alt\">POLLIS</hw>, ĭnis. m. [<gr>γῦρις, παιπάλη</gr>]"
+      },
+      "assembled_line": "POLLEN, ĭnis. n. vel POLLIS, ĭnis. m. [<gr>γύρυς,</gr> παιπάλη]"
+    },
+    {
+      "id": "hq-v3c0932-L071",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0932",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "nis coquendo sit saxo, et molendo. <i>Marcellus Dioscoridis interpres di-</i>",
+        "B": "nis coquendo fit faxo, et molendo. <i>Marcellus Dioscoridis interpres di-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0882-L003",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0882",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>PIGEO</hw>, ui, ēre. [<gr>ἀχέω</gr>] <i>Dolere, seu Molestum esse. Frequen-</i>",
+        "B": "<hw>PIGEO</hw>, ui, ēre. [<gr>ἀχθέω</gr>] <i>Dolere, seu Molestum esse. Frequen-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0883-L011",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0883",
+      "seg_line": 11,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ribusque ablatis Crassum institit coërcere. <i>Vid. supra</i> CAEDERE pi-",
+      "note": null,
+      "options": {
+        "A": "ribusque ablatis Crassum institit coërcere. <i>Vid. supra</i> CAEDERE pi-",
+        "B": "ribusque ablatis Crassum instituit coërcere. <i>Vid. supra</i> CAEDERE pi-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0886-L021",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0886",
+      "seg_line": 21,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>numerandis credo pilis praefectus, vt hodie quoque fieri solet in simili ge-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>numerandis credo pilis praefectus, vt hodie quoque fieri solet in simili ge-</i>",
+        "B": "<i>numerandis credo pilis praefectus, vt <sic corr=\"hodie\">bodie</sic> quoque fieri solet in simili ge-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0886-L099",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0886",
+      "seg_line": 99,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "¶ 2 Pileati, <gr>πιλοφόροι</gr> <i>natio Dacica apud</i> Victor. Caes. 13, 3.",
+      "note": null,
+      "options": {
+        "A": "¶ 2 Pileati, <gr>πιλοφόροι</gr> <i>natio Dacica apud</i> Victor. Caes. 13, 3.",
+        "B": "¶ 2 Fileati, <gr>πιλοφόροι</gr> <i>natio Dacica apud</i> Victor. Caes. 13, 3."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0887-L086",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0887",
+      "seg_line": 86,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PILVMNVS</hw>, i. m. [<gr>Πίλουμενος</gr>] <i>Iouis filius.</i> Hic, <i>teste</i> Seruio,",
+      "note": null,
+      "options": {
+        "A": "<hw>PILVMNVS</hw>, i. m. [<gr>Πίλουμνος</gr>] <i>Iouis filius.</i> Hic, <i>teste</i> Seruio,",
+        "B": "<hw>PILVMNVS</hw>, i. m. [<gr>Πίλουμενος</gr>] <i>Iouis filius.</i> Hic, <i>teste</i> Seruio,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0889-L103",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0889",
+      "seg_line": 103,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Acu pingere Ouid. Met. 6, 23. <i>Metaphoric</i><gr>ῶς</gr> Cic. Att. 1, 14 To-",
+      "note": null,
+      "options": {
+        "A": "Acu pingere Ouid. Met. 6, 23. <i>Metaphoricῶs</i> Cic. Att. 1, 14 To-",
+        "B": "Acu pingere Ouid. Met. 6, 23. <i>Metaphoric</i><gr>ῶς</gr> Cic. Att. 1, 14 To-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0890-L033",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0890",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PICTV̄RA</hw>, ae. f. [<gr>ζωγραφία, ὑπόγραμμος</gr>] <i>Actus vel Ars pin-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PICTV̄RA</hw>, ae. f. [<gr>ζωγραφία, ὑπόγραμμος</gr>] <i>Actus vel Ars pin-</i>",
+        "B": "<hw>PICTV̆RA</hw>, ae. f. [<gr>ζωγραφία, ὑπόγραμμος</gr>] <i>Actus vel Ars pin-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0890-L068",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0890",
+      "seg_line": 68,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PINGVIS</hw>, e. Adi. [<gr>πίων, <sic corr=\"παχὺς\">ταχὺς</sic>, πιμελὴς, λιπαρὸς</gr>] <i>Animalium</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PINGVIS</hw>, e. Adi. [<gr>πίων, παχὺς, πιμελὴς, λιπαρὸς</gr>] <i>Animalium</i>",
+        "B": "<hw>PINGVIS</hw>, e. Adi. [<gr>πίων, <sic corr=\"παχὺς\">ταχὺς</sic>, πιμελὴς, λιπαρὸς</gr>] <i>Animalium</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0893-L061",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0893",
+      "seg_line": 61,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>ali a pistoribus.</i> Plaut. Capt. 4, 2, 27 Tum pistores <sic corr=\"scrophipasci\">serophipasci</sic>, qui",
+      "note": null,
+      "options": {
+        "A": "<i>ali a pistoribus.</i> Plaut. Capt. 4, 2, 27 Tum pistores <sic corr=\"scrophipasci\">serophipasci</sic>, qui",
+        "B": "<i>ali a pistoribus.</i> Plaut. Capt. 4, 2, 27 Tum pistores scrophipasci, qui"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0894-L059",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0894",
+      "seg_line": 59,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "gemmae voluntario damno Plin. 37, 1. Idem 25, 4 Hac euulsa",
+      "note": null,
+      "options": {
+        "A": "gemmae voluntario damno Plin. 37, 1. Idem 25, 4 Hac euulsa",
+        "B": "geminae voluntario damno Plin. 37, 1. Idem 25, 4 Hac euulsa"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0896-L002",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0896",
+      "seg_line": 2,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>tens</i> E naui egressum in Piraeeum <i>etc.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>tens</i> E naui egressum in Piraeeum <i>etc.</i>",
+        "B": "<i>tens</i> E naui egressum in <sic corr=\"Piraeeum\">Piraceum</sic> <i>etc.</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0897-L010",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0897",
+      "seg_line": 10,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PISCĬCEPS</hw>, ŭpis. m. <i>Vid.</i> Varr. de L. L. 7, 33 Si ab auibus",
+      "note": null,
+      "options": {
+        "A": "<hw>PISCĬCEPS</hw>, ŭpis. m. <i>Vid.</i> Varr. de L. L. 7, 33 Si ab auibus",
+        "B": "<hw>PISCĬCEPS</hw>, ĭpis. m. <i>Vid.</i> Varr. de L. L. 7, 33 Si ab auibus"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0897-L032",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0897",
+      "seg_line": 32,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PISCATV̄RA</hw>, ae. f. <i>Idem.</i> Tertul. aduers. Marc. 4, 9 De tot",
+      "note": null,
+      "options": {
+        "A": "<hw>PISCATV̆RA</hw>, ae. f. <i>Idem.</i> Tertul. aduers. Marc. 4, 9 De tot",
+        "B": "<hw>PISCATV̄RA</hw>, ae. f. <i>Idem.</i> Tertul. aduers. Marc. 4, 9 De tot"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0897-L071",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0897",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PISCVLENTVS</hw>, a, um. Adi. [<gr>ἰχθυόεις</gr>] Locus pisculentus.",
+      "note": null,
+      "options": {
+        "A": "<hw>PISCVLENTVS</hw>, a, um. Adi. [<gr><sic corr=\"ἰχθυόεις\">ἰχθυέεις</sic></gr>] Locus pisculentus.",
+        "B": "<hw>PISCVLENTVS</hw>, a, um. Adi. [<gr>ἰχθυόεις</gr>] Locus pisculentus."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0898-L002",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0898",
+      "seg_line": 2,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "cilius <i>apud</i> Festum in Piscina.",
+      "note": null,
+      "options": {
+        "A": "cilius <i>apud</i> Festum in Piscina.",
+        "B": "<sic corr=\"cilius\">ciliHs</sic> <i>apud</i> Festum in Piscina."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0899-L008",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0899",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PISTRIX</hw>, īcis, <hw type=\"alt\">PISTRIS</hw>, is, <i>et</i> <hw type=\"alt\">PRISTIS</hw>, is. f. [<gr>πρίστης</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>PISTRIX</hw>, īcis, <hw type=\"alt\">PISTRIS</hw>, is, <i>et</i> <hw type=\"alt\">PRISTIS</hw>, is. f. [<gr>πρίστις</gr>]",
+        "B": "<hw>PISTRIX</hw>, īcis, <hw type=\"alt\">PISTRIS</hw>, is, <i>et</i> <hw type=\"alt\">PRISTIS</hw>, is. f. [<gr>πρίστης</gr>]"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0905-L021",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0905",
+      "seg_line": 21,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Perculsus plaga Nep. 18, 5, 1. Cic. Fam. 9, 16 Gladiatores, aut per-",
+      "note": null,
+      "options": {
+        "A": "Percussus plaga Nep. 18, 5, 1. Cic. Fam. 9, 16 Gladiatores, aut per-",
+        "B": "Perculsus plaga Nep. 18, 5, 1. Cic. Fam. 9, 16 Gladiatores, aut per-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0906-L037",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0906",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>h. l. et Vlit. ad</i> Nemes. Cyneg. 300. <i>Sed tamen Burmann. edidit,</i> Cas-",
+      "note": null,
+      "options": {
+        "A": "<i>h. l. et Vlit. ad</i> Nemes. Cyneg. 300. <i>Sed tamen Burmann. edidit,</i> Cas-",
+        "B": "<i>b. l. et Vlit. ad</i> Nemes. Cyneg. 300. <i>Sed tamen Burmann. edidit,</i> Cas-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0911-L038",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0911",
+      "seg_line": 38,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "bitet Platonem esse praecipuum, siue acumine differendi, siue eloquen-",
+        "B": "bitet Platonem esse praecipuum, siue acumine disserendi, siue eloquen-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0913-L037",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0913",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PLAVSTRILV̄CVS</hw>, a, um. Adi. <i>Lucens instar sideris, quod Plau-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PLAVSTRILV̄CVS</hw>, a, um. Adi. <i>Lucens instar sideris, quod Plau-</i>",
+        "B": "<hw>PLAVSTRILV̆CVS</hw>, a, um. Adi. <i>Lucens instar sideris, quod Plau-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0913-L053",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0913",
+      "seg_line": 53,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>tiquo tamen lexico</i> Plautus <i>exponitur</i> <gr>βαρύωτος</gr>, <i>ab aurium latitudine: et</i>",
+      "note": null,
+      "options": {
+        "A": "<i>tiquo tamen lexico</i> Plautus <i>exponitur</i> <gr>βκρύωτος</gr>, <i>ab aurium latitudine: et</i>",
+        "B": "<i>tiquo tamen lexico</i> Plautus <i>exponitur</i> <gr>βαρύωτος</gr>, <i>ab aurium latitudine: et</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0915-L022",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0915",
+      "seg_line": 22,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PLĒĬĂS</hw>, <i>s. dissyllabice</i> <hw type=\"alt\">PLEIAS</hw>, <i>vel quod fere praeferunt libri</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PLĒÏĂS</hw>, <i>s. dissyllabice</i> <hw type=\"alt\">PLEIAS</hw>, <i>vel quod fere praeferunt libri</i>",
+        "B": "<hw>PLĒĬĂS</hw>, <i>s. dissyllabice</i> <hw type=\"alt\">PLEIAS</hw>, <i>vel quod fere praeferunt libri</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0915-L023",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0915",
+      "seg_line": 23,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<i>optimi</i> <hw type=\"alt\">PLĪAS</hw>, <i>et Plur.</i> <hw type=\"alt\">PLEÏADES</hw> <i>s.</i> <hw type=\"alt\">PLĪĂDES</hw> [<gr>Πληιὰς,</gr>",
+        "B": "<i>optimi</i> <hw type=\"alt\">PLĪAS</hw>, <i>et Plur.</i> <hw type=\"alt\">PLEÏADES</hw> <i>s.</i> <hw type=\"alt\">PLĪĂDES</hw> [<gr>Πληὰς,</gr>"
+      },
+      "corrected_text": "<i>optimi</i> <hw type=\"alt\">PLĪAS</hw>, <i>et Plur.</i> <hw type=\"alt\">PLEÏADES</hw> <i>s.</i> <hw type=\"alt\">PLĪĂDES</hw> [<gr>Πλειὰς,</gr>"
+    },
+    {
+      "id": "hq-v3c0915-L045",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0915",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "dicuntur, <gr>ἀπὸ τοῦ πλέειν.</gr> Latine Vergiliae, a verni temporis signi-",
+      "note": null,
+      "options": {
+        "A": "dicuntur, <gr>ἀπὸ τοῦ <sic corr=\"πλέειν\">πλέην</sic></gr>. Latine Vergiliae, a verni temporis signi-",
+        "B": "dicuntur, <gr>ἀπὸ τοῦ πλέειν.</gr> Latine Vergiliae, a verni temporis signi-"
+      },
+      "ligature_hint": "ει",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0916-L025#s1",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0916",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<gr>χήτει</gr>",
+      "note": null,
+      "options": {
+        "A": "<gr>χήτει</gr>",
+        "B": "<gr>Χήτη</gr>"
+      },
+      "ligature_hint": "ει",
+      "corrected_text": null,
+      "card_id": "hq-v3c0916-L025",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>scribit.</i> <gr>Ὀδυσσῆος δέ που εὐνὴ χήτει ἐνευναίων κάκ’ ἀράχνια κεῖται ἔχουσα.</gr>",
+        "B": "<i>scribit.</i> <gr>Ὀδυσσῆος δέ που εὐνὴ Χήτη ἐνευναίων κάκ᾽ ἀράχνια κεῖται ἔχουσα</gr>."
+      },
+      "assembled_line": "scribit. Ὀδυσσῆος δέ που εὐνὴ χήτει ἐνευναίων κάκ’ ἀράχνια κεῖται ἔχουσα."
+    },
+    {
+      "id": "hq-v3c0916-L025#s2",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0916",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<gr>κάκ’</gr>",
+      "note": null,
+      "options": {
+        "A": "<gr>κάκ’</gr>",
+        "B": "<gr>κάκ᾽</gr>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0916-L025",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>scribit.</i> <gr>Ὀδυσσῆος δέ που εὐνὴ χήτει ἐνευναίων κάκ’ ἀράχνια κεῖται ἔχουσα.</gr>",
+        "B": "<i>scribit.</i> <gr>Ὀδυσσῆος δέ που εὐνὴ Χήτη ἐνευναίων κάκ᾽ ἀράχνια κεῖται ἔχουσα</gr>."
+      },
+      "assembled_line": "scribit. Ὀδυσσῆος δέ που εὐνὴ χήτει ἐνευναίων κάκ’ ἀράχνια κεῖται ἔχουσα."
+    },
+    {
+      "id": "hq-v3c0919-L066",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0919",
+      "seg_line": 66,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PLORĀTOR</hw>, ōris. m. [<gr>οἰμωκτὴς</gr>] <i>De puerulo facile plorante,</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PLORĀTOR</hw>, ōris. m. [<gr>οἰμωκτὴς</gr>] <i>De puerulo facile plorante,</i>",
+        "B": "<hw>PLORĀTOR</hw>, ōris. m. [<gr>οἰμωκλής</gr>] <i>De puerulo facile plorante,</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0922-L027",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0922",
+      "seg_line": 27,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>que</i> Liuium in II. XXI. <i>et</i> XXIII. <i>Saepissime boni codices</i> Liuii plu-",
+      "note": null,
+      "options": {
+        "A": "<i>que</i> Liuium in II. XXI. <i>et</i> XXIII. <i>Saepissime boni codices</i> Liuii plu-",
+        "B": "<i>que</i> Liuium in ll. XXI. <i>et</i> XXIII. <i>Saepissime boni codices</i> Liuii plu-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0930-L083#s1",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0930",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw type=\"alt\">POGONĬAS</hw>,",
+      "note": null,
+      "options": {
+        "A": "<hw type=\"alt\">POGONĬAS</hw>,",
+        "B": "<hw type=\"alt\">POGONI[?]AS</hw>,"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0930-L083",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>POGONIA</hw>, <i>vel</i> <hw type=\"alt\">POGONĬAS</hw>, ae. m. [<gr>πωγωνίας</gr>] <i>Dici potest</i>",
+        "B": "<hw>POGONIA</hw>, <i>vel</i> <hw type=\"alt\">POGONI[?]AS</hw>, ae. m. [<gr>πωγωνία</gr>] <i>Dici potest</i>"
+      },
+      "assembled_line": "POGONIA, vel POGONĬAS, ae. m. [πωγωνία] Dici potest"
+    },
+    {
+      "id": "hq-v3c0930-L083#s2",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0930",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "[<gr>πωγωνία</gr>]",
+      "note": null,
+      "options": {
+        "A": "[<gr>πωγωνίας</gr>]",
+        "B": "[<gr>πωγωνία</gr>]"
+      },
+      "ligature_hint": "ας",
+      "corrected_text": null,
+      "card_id": "hq-v3c0930-L083",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>POGONIA</hw>, <i>vel</i> <hw type=\"alt\">POGONĬAS</hw>, ae. m. [<gr>πωγωνίας</gr>] <i>Dici potest</i>",
+        "B": "<hw>POGONIA</hw>, <i>vel</i> <hw type=\"alt\">POGONI[?]AS</hw>, ae. m. [<gr>πωγωνία</gr>] <i>Dici potest</i>"
+      },
+      "assembled_line": "POGONIA, vel POGONĬAS, ae. m. [πωγωνία] Dici potest"
+    },
+    {
+      "id": "hq-v3c0930-L089",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0930",
+      "seg_line": 89,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "fortuna magis nunc defit, quam genus. <i>ex Poëta.</i> Hor. Epist. 1,",
+        "B": "fortuna magis nunc desit, quam genus. <i>ex Poëta.</i> Hor. Epist. 1,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0931-L042",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0931",
+      "seg_line": 42,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>POLIA</hw>, ae. f. [<gr>πολιὰ</gr>] <i>Gemma quaedam.</i> Plin. 37, 11 Polia ca-",
+      "note": null,
+      "options": {
+        "A": "<hw>POLIA</hw>, ae. f. [<gr>πολιὰ</gr>] <i>Gemma quaedam.</i> Plin. 37, 11 Polia ca-",
+        "B": "<hw>POLIA</hw>, ae. f. [<gr>πολιὰς</gr>] <i>Gemma quaedam.</i> Plin. 37, 11 Polia ca-"
+      },
+      "ligature_hint": "ας",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0932-L078",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0932",
+      "seg_line": 78,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>POLLINARIVS</hw>, a, um. Adi. [<gr>γυρυστικὸς</gr>] <i>Quod ad pollinem</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>POLLINARIVS</hw>, a, um. Adi. [<gr>γυρυστικὸς</gr>] <i>Quod ad pollinem</i>",
+        "B": "<hw>POLLINARIVS</hw>, a, um. Adi. [<gr>γυριστικὸς</gr>] <i>Quod ad pollinem</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v3c0901-L050",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0901",
+      "seg_line": 50,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "liquida pice atque oleo. Scribon. Largus 40 Picis flos, quod pisse-",
+      "note": null,
+      "options": {
+        "agreed_ok": "liquida pice atque oleo. Scribon. Largus 40 Picis flos, quod pisse-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c0921-L028",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0921",
+      "seg_line": 28,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "de L. L. 8, 40 <i>extr.</i> quod quae sub mensuram, ac pondera potius, quam",
+      "note": null,
+      "options": {
+        "agreed_ok": "de L. L. 8, 40 <i>extr.</i> quod quae sub mensuram, ac pondera potius, quam",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c0914-L062",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0914",
+      "seg_line": 62,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "BILIS. Liu. 22, 34 Nec finem ante belli habituros, quam consu-",
+      "note": null,
+      "options": {
+        "agreed_ok": "BILIS. Liu. 22, 34 Nec finem ante belli habituros, quam consu-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c0893-L068",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0893",
+      "seg_line": 68,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>Valent. Guell. Pimpontium.</i> Pinus <i>erat Cybele sacra, quod, vt ait</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>Valent. Guell. Pimpontium.</i> Pinus <i>erat Cybele sacra, quod, vt ait</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c0906-L092",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0906",
+      "seg_line": 92,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<hw>PLANETARIVS</hw>, i. m. <i>Astrologus.</i> August. Confess. 4, 3 Il-",
+      "note": null,
+      "options": {
+        "agreed_ok": "<hw>PLANETARIVS</hw>, i. m. <i>Astrologus.</i> August. Confess. 4, 3 Il-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c0916-L060",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0916",
+      "seg_line": 60,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "diorum plena omnia honesta sunt Cic. Tusc. 5, 67. Gloriarum ple-",
+      "note": null,
+      "options": {
+        "agreed_ok": "diorum plena omnia honesta sunt Cic. Tusc. 5, 67. Gloriarum ple-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c0917-L059",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0917",
+      "seg_line": 59,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "nam addit Ab, quum sufficeret Animo. <i>conf.</i> Quinctil. 1, 5. 8, 3. 9,",
+      "note": null,
+      "options": {
+        "agreed_ok": "nam addit Ab, quum sufficeret Animo. <i>conf.</i> Quinctil. 1, 5. 8, 3. 9,",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v3c0909-L081",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v3c0909",
+      "seg_line": 81,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<hw>PLANITIA</hw>, ae. f. <i>Idem.</i> Vitruu. 7, 3 Planitiae coronarum",
+      "note": null,
+      "options": {
+        "agreed_ok": "<hw>PLANITIA</hw>, ae. f. <i>Idem.</i> Vitruu. 7, 3 Planitiae coronarum",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v3c0914-L046",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v3c0914",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "nis <i>aram illi dedicauit.</i> Plaut. Poenul. 3, 1, 12 Heus tu, quanquam nos",
+      "note": null,
+      "options": {
+        "A": "nis <i>aram illi dedicauit.</i> Plaut. Poenul. 3, 1, 12 Heus tu, quanquam nos",
+        "B": "nis <i>aram illi dedicauit.</i> Plaut. Poenul. 3, 1, 12 Heus tu, quamquam nos"
+      },
+      "line_num": 46,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v3c0920-L035#s1",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v3c0920",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "conserta",
+        "B": "conferta"
+      },
+      "line_num": 34,
+      "corrected_text": null,
+      "card_id": "smps1-v3c0920-L035",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "squamis auro conserta tegebat. Seruius: Pluma est in armatura,",
+        "B": "squamis auro conferta tegebat. Seruius : Pluma est in armatura,"
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "smps1-v3c0920-L035#s2",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v3c0920",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Seruius:",
+      "note": null,
+      "options": {
+        "A": "Seruius:",
+        "B": "Seruius :"
+      },
+      "line_num": 34,
+      "corrected_text": null,
+      "card_id": "smps1-v3c0920-L035",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "squamis auro conserta tegebat. Seruius: Pluma est in armatura,",
+        "B": "squamis auro conferta tegebat. Seruius : Pluma est in armatura,"
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "smps1-v3c0907-L021",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v3c0907",
+      "seg_line": 21,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Pepulere mollem planctum brachia Stat. Theb. 6, 219. Ponere plan-",
+      "note": null,
+      "options": {
+        "A": "Populere mollem planctum brachia Stat. Theb. 6, 219. Ponere plan-",
+        "B": "Pepulere mollem planctum brachia Stat. Theb. 6, 219. Ponere plan-"
+      },
+      "line_num": 21,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v3c0900-L093",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v3c0900",
+      "seg_line": 93,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<i>substituere volebat</i> Polit. <i>Misc. c. 38.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>substituere volebat</i> Polit. <i>Misc. c. 38.</i>",
+        "B": "<i>substituere volebat</i> Polit. Misc. c. 38."
+      },
+      "line_num": 93,
+      "corrected_text": null
+    },
+    {
+      "id": "smps3-v3c0920-L011",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v3c0920",
+      "seg_line": 11,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "xemum <i>esse velut</i> <gr>πλέξιμον</gr>, <i>cum</i> capsi <i>isti textiles seu vitiles ex sirpis et</i>",
+      "note": null,
+      "options": {
+        "A": "xemum <i>esse velut</i> <gr>πλέξιμον</gr>, <i>cum capsi isti textiles seu vitiles ex sirpis et</i>",
+        "B": "xemum <i>esse velut</i> <gr>πλέξιμον</gr>, <i>cum</i> capsi <i>isti textiles seu vitiles ex sirpis et</i>"
+      },
+      "line_num": 11,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v3c0898-L094",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v3c0898",
+      "seg_line": 94,
+      "tier": "S4",
+      "choice": "A",
+      "chosen_text": "Testis, patinas, pistillos, mihi cantant. Neutro Oratius <i>(Apud Ho-</i>",
+      "note": null,
+      "options": {
+        "A": "Testis, patinas, pistillos, mihi cantant. Neutro Oratius <i>(Apud Ho-</i>",
+        "B": "Testis, patinas, pistillos, mihi cantant. Neutro Oratius (<i>Apud Ho-</i>"
+      },
+      "line_num": 94,
+      "corrected_text": null
+    }
+  ]
+}
