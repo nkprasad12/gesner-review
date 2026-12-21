@@ -259,11 +259,21 @@ async function testDiffs(browser) {
     assertEq(diffTexts(two.views[0]), ['alpha', 'kappa'], 'two hunks separate');
     assertEq([...two.views[0].querySelectorAll('.elide')].length, 1, 'middle gap elided');
 
-    // 8. Three options handled cleanly.
+    // 8. Three options handled cleanly (unioning inner-grapheme diffs across all differing peers).
     const tri = diffViews(['et quodcumque est', 'et quodcunque est', 'et quodcvnque est']);
-    assertEq(chTexts(tri.views[0]), ['m'], '3-opt A');
-    assertEq(chTexts(tri.views[1]), ['n'], '3-opt B');
+    assertEq(chTexts(tri.views[0]), ['um'], '3-opt A');
+    assertEq(chTexts(tri.views[1]), ['un'], '3-opt B');
     assertEq(chTexts(tri.views[2]), ['vn'], '3-opt C');
+
+    // 8b. 3-way Neither combining edits from both A and B inside one word (2026-12-21b Card 6).
+    const c6 = diffViews([
+      '<hw>RADVLANVS</hw>, a, um. Adi. [<gr>ξυστρινὸς</gr>] Radulana pix <i>dicta,</i>',
+      '<hw>RADVLANVS</hw>, a, um. Adi. [<gr>ξυστικὸς</gr>] Radulana pix <i>dicta,</i>',
+      '<hw>RADVLANVS</hw>, a, um. Adi. [<gr>ξυστρικὸς</gr>] Radulana pix <i>dicta,</i>',
+    ]);
+    assertEq(chTexts(c6.views[0]), ['ρ', 'ν'], '21b card6 A highlights rho and nu');
+    assertEq(chTexts(c6.views[1]), ['κ'], '21b card6 B highlights kappa');
+    assertEq(chTexts(c6.views[2]), ['ρ', 'κ'], '21b card6 Neither highlights both rho and kappa');
 
     // 9. 3-way Neither spot-check: combining A & B, and accidental typo surfacing out of elision.
     const c8A = '<hw>QVANDOQVĬDEM</hw>. [<gr>ὅτε, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniunctio cau-</i>';

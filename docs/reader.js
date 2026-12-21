@@ -761,8 +761,10 @@ function diffViews(texts) {
             for (const sl of h.slices) {
               const peer = sl.find(t => t.kind === 'word');
               if (!peer || peer.text === core[0].text) continue;
-              charFlags = diffGraphemes(core[0].atoms, peer.atoms);
-              if (charFlags) break;
+              const flags = diffGraphemes(core[0].atoms, peer.atoms);
+              if (!flags) continue;
+              if (!charFlags) charFlags = flags;
+              else for (let k = 0; k < charFlags.length; k++) charFlags[k] |= flags[k];
             }
           }
           mark.className = charFlags ? 'diff' : 'diff all';
