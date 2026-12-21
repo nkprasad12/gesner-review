@@ -124,7 +124,39 @@ function reading(raw) {
 const TAG_RE = /(<\/?(?:i|hw|gr|sic|b|sup)\b[^>]*>|<[^<>]+\/>)/g;
 const OPEN_TAG = /^<(i|hw|gr|sic|b|sup)\b/;
 const CLOSE_TAG = /^<\/(i|hw|gr|sic|b|sup)>$/;
+const MARKUP_TAGS = new Set(['i', 'hw', 'gr', 'sic', 'b', 'sup']);
 const PUNCT_CHAR = /^[\p{P}\p{S}]$/u;
+
+// Check balanced/valid OCR tags in user-edited readings.
+function checkMarkupTags(raw) {
+  if (!raw || (!raw.includes('<') && !raw.includes('>'))) return null;
+  const stack = [];
+  let i = 0;
+  while (i < raw.length) {
+    const ch = raw[i];
+    if (ch === '>') return 'Malformed tag';
+    if (ch !== '<') { i++; continue; }
+    const gt = raw.indexOf('>', i + 1);
+    const nextLt = raw.indexOf('<', i + 1);
+    if (gt === -1 || (nextLt !== -1 && nextLt < gt)) return 'Malformed tag';
+    const tok = raw.slice(i, gt + 1);
+    let m;
+    if (/^<[a-z][a-z0-9]*(?:\s+[a-z][a-z0-9_-]*="[^"]*")*\s*\/>$/.test(tok)) {
+      // Valid self-closing tag (e.g. <gap reason="damage"/>).
+    } else if ((m = tok.match(/^<\/([a-z][a-z0-9]*)>$/))) {
+      if (!stack.length || stack.at(-1) !== m[1]) return `Unexpected </${m[1]}>`;
+      stack.pop();
+    } else if ((m = tok.match(/^<([a-z][a-z0-9]*)(?:\s+[a-z][a-z0-9_-]*="[^"]*")*>$/))) {
+      if (!MARKUP_TAGS.has(m[1])) return `Unknown <${m[1]}>`;
+      stack.push(m[1]);
+    } else {
+      return 'Malformed tag';
+    }
+    i = gt + 1;
+  }
+  if (stack.length) return `Unclosed <${stack.at(-1)}>`;
+  return null;
+}
 const STYLE_KEYS = ['sic', 'hw', 'i', 'b', 'sup', 'gr'];
 const GRAPHEME_SEG = typeof Intl !== 'undefined' && Intl.Segmenter
   ? new Intl.Segmenter(undefined, {granularity: 'grapheme'}) : null;
@@ -302,24 +334,17 @@ function alignAll(lists) {
   const pos = new Int32Array(n);
   let r = 0;
   while (r < R) {
-    // Emit any insertion before ref position r.
-    const ins = lists.map((toks, k) => {
-      const target = matched[k][r];
-      return target >= 0 && target > pos[k] ? toks.slice(pos[k], target) : [];
-    });
-    if (ins.some(s => s.length)) {
-      const slices = lists.map((toks, k) => {
-        const target = matched[k][r];
-        if (target >= 0 && target > pos[k]) {
+    if (matched.every(m => m[r] >= 0)) {
+      // Emit any insertion before synced ref position r.
+      if (lists.some((_, k) => matched[k][r] > pos[k])) {
+        const slices = lists.map((toks, k) => {
+          const target = matched[k][r];
           const sl = toks.slice(pos[k], target);
           pos[k] = target;
           return sl;
-        }
-        return [];
-      });
-      segs.push({type: 'text', slices});
-    }
-    if (matched.every(m => m[r] >= 0)) {
+        });
+        segs.push({type: 'text', slices});
+      }
       const slices = lists.map((toks, k) => [toks[pos[k]++]]);
       const sig0 = slices[0][0].sig;
       const type = slices.every(sl => sl[0].sig === sig0) ? 'same' : 'style';
@@ -476,8 +501,8 @@ function computeWindow(hunks) {
   for (let i = 0; i < n; i++) if (isPrimary(hunks[i])) { keep[i] = 1; primaries.push(i); }
 
   const isWord = i => hunks[i].slices[0].some(t => t.kind === 'word');
-  const isPunct = i => hunks[i].slices[0].every(t => t.kind === 'punct');
-  const isSpace = i => hunks[i].slices[0].every(t => t.kind === 'space');
+  const isPunct = i => hunks[i].slices[0].length > 0 && hunks[i].slices[0].every(t => t.kind === 'punct');
+  const isSpace = i => hunks[i].slices[0].length > 0 && hunks[i].slices[0].every(t => t.kind === 'space');
   const textLen = (from, to) => {
     let len = 0;
     for (let i = from; i < to; i++) len += hunks[i].slices[0].reduce((s, t) => s + t.text.length, 0);
@@ -553,7 +578,7 @@ function computeWindow(hunks) {
 
   // Drop dangling spaces directly adjacent to an elision gap.
   for (let k = 0; k < n; k++) {
-    if (!keep[k] || !isSpace(k)) continue;
+    if (!keep[k] || isPrimary(hunks[k]) || !isSpace(k)) continue;
     const leftGap = k > 0 && !keep[k - 1];
     const rightGap = k + 1 < n && !keep[k + 1];
     if (leftGap || rightGap) keep[k] = 0;
@@ -733,10 +758,12 @@ function diffViews(texts) {
             const c = sl.filter(t => t.kind !== 'space');
             return c.length === 1 && c[0].kind === 'word';
           })) {
-            const peer = h.slices
-              .map(sl => sl.find(t => t.kind === 'word'))
-              .find(t => t && t.text !== core[0].text);
-            if (peer) charFlags = diffGraphemes(core[0].atoms, peer.atoms);
+            for (const sl of h.slices) {
+              const peer = sl.find(t => t.kind === 'word');
+              if (!peer || peer.text === core[0].text) continue;
+              charFlags = diffGraphemes(core[0].atoms, peer.atoms);
+              if (charFlags) break;
+            }
           }
           mark.className = charFlags ? 'diff' : 'diff all';
           const trailingSic = renderAtomList(mark, core.flatMap(t => t.atoms), charFlags, lastSicAtom);
@@ -1074,13 +1101,18 @@ async function start() {
 
     const meta = $('landMeta');
     meta.replaceChildren();
-    if (ctrl?.diff?.compact) {
+    if (ctrl?.hasFullLines) {
       const btn = element('button', 'Full lines ▸');
       btn.type = 'button';
       btn.onclick = () => openInfoSheet('Full lines', body => {
         for (const k of ctrl.keys) {
           const line = element('p');
           line.append(element('b', k + ' '), reading(ctrl.part.options[k]));
+          body.append(line);
+        }
+        if (ctrl.entry.choice === 'neither' && (ctrl.entry.corrected_text || '').trim()) {
+          const line = element('p');
+          line.append(element('b', 'Neither '), reading(ctrl.entry.corrected_text));
           body.append(line);
         }
       });
@@ -1234,7 +1266,7 @@ async function start() {
     input.setAttribute('autocorrect', 'off');
     input.setAttribute('autocapitalize', 'off');
     input.value = entry.corrected_text || '';
-    input.oninput = () => { entry.corrected_text = input.value; save(); };
+    input.oninput = () => { entry.corrected_text = input.value; syncNeitherView(); save(); };
     correction.append(input);
     correction.hidden = entry.choice !== 'neither';
     const controls = [];
@@ -1243,7 +1275,12 @@ async function start() {
     const minor = element('div');
     minor.className = 'minor';
     const keys = ['A','B','C'].filter(k => part.options?.[k] !== undefined);
-    const diff = keys.length > 1 ? diffViews(keys.map(k => part.options[k])) : null;
+    mainChoices.style.setProperty('--choice-cols', String(Math.max(1, keys.length)));
+    const baseDiff = keys.length > 1 ? diffViews(keys.map(k => part.options[k])) : null;
+    const baseRaw = Object.entries(part.options || {}).filter(([key, val]) => ['A','B','C'].includes(key) && val.includes('<'));
+    let activeDiff = baseDiff;
+    let activeRaw = baseRaw;
+    const optionButtons = new Map();
     const labels = {neither: 'Neither', cant_tell: 'Can’t tell', line_shift: 'Same text, different breaks', agreed_ok: 'Correct', agreed_error: 'Shared error'};
     const primaryMinor = new Set(['agreed_ok', 'agreed_error', 'real_error', 'false_alarm']);
 
@@ -1273,6 +1310,7 @@ async function start() {
       entry.choice = value;
       for (const b of controls) b.setAttribute('aria-pressed', entry.choice === b.value);
       correction.hidden = entry.choice !== 'neither';
+      syncNeitherView();
       save();
     }
 
@@ -1285,6 +1323,7 @@ async function start() {
       }
       for (const b of controls) b.setAttribute('aria-pressed', entry.choice === b.value);
       correction.hidden = entry.choice !== 'neither';
+      syncNeitherView();
       save();
     }
 
@@ -1294,7 +1333,8 @@ async function start() {
       option.setAttribute('aria-pressed', entry.choice === value);
       const text = part.options?.[value] || '';
       if (['A','B','C'].includes(value)) {
-        option.append(element('b', value), diff ? diff.views[keys.indexOf(value)] : reading(text));
+        option.append(element('b', value), baseDiff ? baseDiff.views[keys.indexOf(value)] : reading(text));
+        optionButtons.set(value, option);
         const from = element('button', 'Start from ' + value);
         from.className = 'from';
         from.onclick = () => { input.value = text; input.oninput(); input.focus(); };
@@ -1312,7 +1352,28 @@ async function start() {
         minor.append(option);
       }
     }
-    if (mainChoices.childElementCount) box.append(mainChoices);
+
+    let neitherPreview = null;
+    let neitherBody = null;
+    if (part.allowed.includes('neither')) {
+      neitherPreview = element('button');
+      neitherPreview.type = 'button';
+      neitherPreview.className = 'neither-preview';
+      neitherPreview.setAttribute('aria-pressed', 'true');
+      neitherPreview.hidden = true;
+      const badge = element('b', '✎');
+      badge.setAttribute('aria-hidden', 'true');
+      neitherBody = element('span');
+      neitherBody.className = 'neither-body';
+      const editCue = element('span', 'Edit');
+      editCue.className = 'neither-edit';
+      editCue.setAttribute('aria-hidden', 'true');
+      neitherPreview.append(badge, neitherBody, editCue);
+      neitherPreview.onclick = () => choose('neither');
+      mainChoices.append(neitherPreview);
+    }
+
+    if (keys.length || neitherPreview) box.append(mainChoices);
     if (minor.childElementCount) box.append(minor);
     const note = element('textarea');
     note.className = 'inline-note';
@@ -1322,33 +1383,105 @@ async function start() {
     note.setAttribute('aria-label', note.placeholder);
     note.oninput = () => { entry.note = note.value; save(); };
     box.append(correction, note);
-    if (diff?.compact) {
-      const full = element('details');
-      full.append(element('summary', 'Full lines'));
-      for (const k of keys) {
-        const line = element('p');
-        line.append(element('b', k + ' '), reading(part.options[k]));
-        full.append(line);
+
+    const fullDetails = element('details');
+    fullDetails.append(element('summary', 'Full lines'));
+    fullDetails.hidden = true;
+    box.append(fullDetails);
+
+    const rawDetails = element('details');
+    rawDetails.append(element('summary', 'Original markup'));
+    rawDetails.hidden = true;
+    box.append(rawDetails);
+
+    function syncNeitherView() {
+      const isNeither = entry.choice === 'neither';
+      const corrected = entry.corrected_text || '';
+      const hasText = isNeither && !!corrected.trim();
+
+      if (hasText && keys.length) {
+        activeDiff = diffViews([...keys.map(k => part.options[k]), corrected]);
+      } else {
+        activeDiff = baseDiff;
       }
-      box.append(full);
+
+      keys.forEach((k, idx) => {
+        const btn = optionButtons.get(k);
+        if (!btn) return;
+        const nextView = activeDiff ? activeDiff.views[idx] : reading(part.options[k]);
+        btn.lastChild.replaceWith(nextView);
+      });
+
+      if (neitherPreview) {
+        neitherPreview.hidden = !isNeither;
+        mainChoices.classList.toggle('has-neither', isNeither);
+        if (isNeither) {
+          neitherPreview.classList.toggle('is-blank', !hasText);
+          neitherBody.replaceChildren();
+          if (hasText) {
+            const view = activeDiff && keys.length
+              ? activeDiff.views[keys.length]
+              : reading(corrected);
+            neitherBody.append(view);
+            const warn = checkMarkupTags(corrected);
+            if (warn) {
+              const tagWarn = element('span', '⚠ ' + warn);
+              tagWarn.className = 'tag-warn';
+              tagWarn.setAttribute('role', 'status');
+              neitherBody.append(tagWarn);
+            }
+          } else {
+            neitherBody.textContent = 'Neither (blank — unknown reading)';
+          }
+        }
+      }
+      mainChoices.hidden = !keys.length && !isNeither;
+
+      while (fullDetails.children.length > 1) fullDetails.lastChild.remove();
+      if (baseDiff?.compact || activeDiff?.compact) {
+        for (const k of keys) {
+          const line = element('p');
+          line.append(element('b', k + ' '), reading(part.options[k]));
+          fullDetails.append(line);
+        }
+        if (hasText) {
+          const line = element('p');
+          line.append(element('b', 'Neither '), reading(corrected));
+          fullDetails.append(line);
+        }
+        fullDetails.hidden = false;
+      } else {
+        fullDetails.hidden = true;
+      }
+
+      activeRaw = [...baseRaw];
+      if (hasText && (activeRaw.length || corrected.includes('<'))) {
+        activeRaw.push(['Neither', corrected]);
+      }
+      while (rawDetails.children.length > 1) rawDetails.lastChild.remove();
+      if (activeRaw.length) {
+        for (const [label, value] of activeRaw) {
+          rawDetails.append(element('p', `${label}: ${value}`));
+        }
+        rawDetails.hidden = false;
+      } else {
+        rawDetails.hidden = true;
+      }
     }
-    const raw = Object.entries(part.options || {}).filter(([key, val]) => ['A','B','C'].includes(key) && val.includes('<'));
-    if (raw.length) {
-      const details = element('details');
-      details.append(element('summary', 'Original markup'));
-      for (const [label, value] of raw) details.append(element('p', `${label}: ${value}`));
-      box.append(details);
-    }
+
+    syncNeitherView();
+
     partControllers[n] = {
       part,
       entry,
       keys,
-      diff,
-      raw,
+      get diff() { return activeDiff; },
+      get hasFullLines() { return !!(baseDiff?.compact || activeDiff?.compact); },
+      get raw() { return activeRaw; },
       choose,
       revertChoice,
       hasNote: () => !!(entry.note && entry.note.trim()),
-      setCorrectedText: val => { input.value = val; entry.corrected_text = val; save(); },
+      setCorrectedText: val => { input.value = val; entry.corrected_text = val; syncNeitherView(); save(); },
       setNote: val => { note.value = val; entry.note = val; save(); },
     };
     return box;

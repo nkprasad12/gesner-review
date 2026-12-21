@@ -264,6 +264,32 @@ async function testDiffs(browser) {
     assertEq(chTexts(tri.views[0]), ['m'], '3-opt A');
     assertEq(chTexts(tri.views[1]), ['n'], '3-opt B');
     assertEq(chTexts(tri.views[2]), ['vn'], '3-opt C');
+
+    // 9. 3-way Neither spot-check: combining A & B, and accidental typo surfacing out of elision.
+    const c8A = '<hw>QVANDOQVĬDEM</hw>. [<gr>ὅτε, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniunctio cau-</i>';
+    const c8B = '<hw>QVANDOQVĪDEM</hw>. [<gr>ὅπου, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniunctio cau-</i>';
+    const c8Combined = '<hw>QVANDOQVĬDEM</hw>. [<gr>ὅπου, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniunctio cau-</i>';
+    const c8Typo = '<hw>QVANDOQVĬDEM</hw>. [<gr>ὅπου, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniuctio cau-</i>';
+    const dComb = diffViews([c8A, c8B, c8Combined]);
+    assertEq(dComb.compact, true, 'c8 combined stays elided');
+    assertEq(chTexts(dComb.views[0]), ['Ĭ', 'τε'], 'c8 combined A');
+    assertEq(chTexts(dComb.views[1]), ['Ī', 'που'], 'c8 combined B');
+    assertEq(chTexts(dComb.views[2]), ['Ĭ', 'που'], 'c8 combined Neither');
+
+    const dTypo = diffViews([c8A, c8B, c8Typo]);
+    assertEq(chTexts(dTypo.views[0]), ['Ĭ', 'τε', 'n'], 'c8 typo A pinpoints missing n');
+    assertEq(chTexts(dTypo.views[1]), ['Ī', 'που', 'n'], 'c8 typo B pinpoints missing n');
+    assertEq(diffTexts(dTypo.views[2]), ['QVANDOQVĬDEM', 'ὅπου', 'Coniuctio'], 'c8 typo pops out of elision');
+
+    // 10. Markup tag sanity checker.
+    assertEq(checkMarkupTags('plain text'), null, 'plain text valid');
+    assertEq(checkMarkupTags('<hw type="alt"><sic corr="STVOSVS">STVOSV5</sic></hw> <gap reason="damage"/>'), null, 'valid nested + self-closing');
+    assertEq(checkMarkupTags('<i>pro</i> <gr>πρινή. ¶ 13 <i>Obs.</i> Quam,'), 'Unclosed <gr>', 'unclosed gr');
+    assertEq(checkMarkupTags('<i><gr>foo</i></gr>'), 'Unexpected </i>', 'mismatched close tag');
+    assertEq(checkMarkupTags('foo </gr> bar'), 'Unexpected </gr>', 'stray close tag');
+    assertEq(checkMarkupTags('foo <gr bar'), 'Malformed tag', 'unterminated angle bracket');
+    assertEq(checkMarkupTags('foo gr> bar'), 'Malformed tag', 'stray >');
+    assertEq(checkMarkupTags('<g>foo</g>'), 'Unknown <g>', 'unknown tag');
   });
 
   // If 2026-12-20b is present, also verify rendered cards 32, 61, 63 in the live UI.
@@ -896,6 +922,292 @@ async function testLandscape(browser) {
   console.log('Pixel 5 Landscape (851x393): Option C zero-overflow, left-handed nav, Zoom, Context split-pane, multi-span stepper, Neither/Note sheet, and dark-mode no-halo passed');
 }
 
+async function testNeitherPreview(browser) {
+  const pkt17 = JSON.parse(fs.readFileSync(path.join(docs, 'packets/2026-12-17a/packet.json'), 'utf8'));
+  const imgSample = pkt17.cards.find(c => c.detail && c.image && c.context?.image);
+  const synPacket = {
+    id: 'test-neither-preview',
+    storage_key: 'gesner_test_neither_preview',
+    cards: [
+      {
+        id: 'syn-c1',
+        kind: 'dispute',
+        group: 'g2_unsure',
+        column: 'v4c0022',
+        line: 31,
+        seg_line: 31,
+        tier: 'S1',
+        options: {
+          A: '<hw>QVANDOQVĬDEM</hw>. [<gr>ὅτε, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniunctio cau-</i>',
+          B: '<hw>QVANDOQVĪDEM</hw>. [<gr>ὅπου, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniunctio cau-</i>',
+        },
+        allowed: ['A', 'B', 'neither', 'cant_tell'],
+        caption: '',
+        image: 'img.jpg',
+        detail: 'detail.jpg',
+        targetY: imgSample.targetY,
+        context: {image: 'context.jpg', boundsY: imgSample.context.boundsY},
+      },
+      {
+        id: 'syn-plain',
+        kind: 'dispute',
+        group: 'g3_s1_escalated',
+        column: 'v3c1177',
+        line: 63,
+        seg_line: 63,
+        tier: 'S1',
+        options: {
+          A: 'Fast. 6, 318 Et quae puniceas versat asella molas. Martial. 1, 4, 57',
+          B: 'Fast. 6, 318 Et quae pumiceas versat asella molas. Martial. 1, 4, 57',
+        },
+        allowed: ['A', 'B', 'neither', 'cant_tell'],
+        caption: '',
+        image: 'img.jpg',
+        detail: 'detail.jpg',
+        targetY: imgSample.targetY,
+        context: {image: 'context.jpg', boundsY: imgSample.context.boundsY},
+      },
+      {
+        id: 'syn-multi',
+        kind: 'dispute',
+        group: 'g2_unsure',
+        column: 'v3c1184',
+        line: 104,
+        seg_line: 104,
+        tier: 'S1',
+        options: {
+          A: '<hw>PV̆RO</hw>, āre. Varro',
+          B: '<hw>PV̄RO</hw>, āre. <i>Varro</i>',
+        },
+        gaps: ['', 'āre.', ''],
+        segments: [
+          {id: 'syn-multi#s1', span_index: 1, options: {A: '<hw>PV̆RO</hw>,', B: '<hw>PV̄RO</hw>,'}, plain_options: {A: 'PV̆RO,', B: 'PV̄RO,'}, allowed: ['A', 'B', 'neither', 'cant_tell']},
+          {id: 'syn-multi#s2', span_index: 2, options: {A: 'Varro', B: '<i>Varro</i>'}, plain_options: {A: 'Varro', B: 'Varro'}, allowed: ['A', 'B', 'neither', 'cant_tell']},
+        ],
+        caption: '',
+        image: 'img.jpg',
+        detail: 'detail.jpg',
+        targetY: imgSample.targetY,
+        context: {image: 'context.jpg', boundsY: imgSample.context.boundsY},
+      },
+    ],
+    columns: pkt17.columns,
+  };
+
+  const imgMap = {
+    'img.jpg': path.join(docs, 'packets/2026-12-17a', imgSample.image),
+    'detail.jpg': path.join(docs, 'packets/2026-12-17a', imgSample.detail),
+    'context.jpg': path.join(docs, 'packets/2026-12-17a', imgSample.context.image),
+  };
+
+  const routeSynthetic = async page => {
+    await page.route('**/*', async route => {
+      const url = route.request().url();
+      if (!url.startsWith(origin)) return route.abort();
+      const rel = url.slice(origin.length).split('?')[0] || 'index.html';
+      if (rel === 'packets/index.json') return route.fulfill({json: [{id: synPacket.id, count: synPacket.cards.length}]});
+      if (rel === `packets/${synPacket.id}/packet.json`) return route.fulfill({json: synPacket});
+      const prefix = `packets/${synPacket.id}/`;
+      if (rel.startsWith(prefix) && imgMap[rel.slice(prefix.length)]) {
+        return route.fulfill({path: imgMap[rel.slice(prefix.length)]});
+      }
+      return route.fulfill({path: path.join(docs, rel)});
+    });
+  };
+
+  // --- Landscape tests (851x393, dark mode) ---
+  const page = await browser.newPage({
+    ...devices['Pixel 5'],
+    viewport: {width: 851, height: 393},
+    colorScheme: 'dark',
+  });
+  page.setDefaultTimeout(5000);
+  const errors = [];
+  page.on('pageerror', err => errors.push(err));
+  page.on('console', msg => { if (msg.type() === 'error') errors.push(msg.text()); });
+  await routeSynthetic(page);
+  await page.goto(`${origin}?page=${synPacket.id}`);
+  await page.locator('#position').filter({hasText: /^1\/3\b/}).waitFor();
+  await page.waitForFunction(() => document.getElementById('scan').naturalWidth > 0);
+
+  const previewBtn = page.locator('#choices section.span-active button.neither-preview');
+  const btnA = page.locator('#choices section.span-active button[value=A]');
+  const btnB = page.locator('#choices section.span-active button[value=B]');
+
+  // Initially hidden; A & B show standard 2-way diff with elided suffix.
+  assert.equal(await previewBtn.isVisible(), false);
+  assert.deepEqual(await btnA.locator('mark.ch').allTextContents(), ['Ĭ', 'τε']);
+  assert.deepEqual(await btnB.locator('mark.ch').allTextContents(), ['Ī', 'που']);
+  assert.equal(await btnA.locator('.elide').count(), 1);
+
+  // Open Neither, enter combined reading -> 3-way diff, full-width preview, A/B stay 50/50.
+  const combined = '<hw>QVANDOQVĬDEM</hw>. [<gr>ὅπου, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniunctio cau-</i>';
+  await page.locator('#landActions button[data-land-choice="neither"]').tap();
+  await page.waitForFunction(() => document.getElementById('editorSheet').open);
+  await page.locator('#sheetInput').fill(combined);
+  await page.tap('#sheetDone');
+
+  assert.equal(await previewBtn.isVisible(), true);
+  assert.equal(await previewBtn.getAttribute('aria-pressed'), 'true');
+  assert.equal(await previewBtn.locator('.neither-edit').textContent(), 'Edit');
+  assert.equal(await previewBtn.evaluate(el => getComputedStyle(el, '::after').content), 'none');
+  assert.deepEqual(await previewBtn.locator('mark.ch').allTextContents(), ['Ĭ', 'που']);
+  assert.equal(await previewBtn.locator('.tag-warn').count(), 0);
+
+  // Layout geometry: A & B stay 50/50 width; Neither spans full width below them; zero page overflow.
+  const geom = await page.evaluate(() => {
+    const a = document.querySelector('#choices section.span-active button[value="A"]').getBoundingClientRect();
+    const b = document.querySelector('#choices section.span-active button[value="B"]').getBoundingClientRect();
+    const n = document.querySelector('#choices section.span-active button.neither-preview').getBoundingClientRect();
+    const doc = document.documentElement;
+    return {
+      aW: a.width, bW: b.width, nW: n.width,
+      sameRowAB: Math.abs(a.top - b.top) < 2,
+      belowAB: n.top >= a.bottom - 1,
+      overflow: doc.scrollWidth > doc.clientWidth || doc.scrollHeight > doc.clientHeight,
+    };
+  });
+  assert(Math.abs(geom.aW - geom.bW) <= 2, `A & B must stay 50/50 width (${geom.aW} vs ${geom.bW})`);
+  assert(geom.nW > geom.aW * 1.8, `Neither preview must span full width (${geom.nW} vs A ${geom.aW})`);
+  assert.equal(geom.sameRowAB, true, 'A & B stay on the same row');
+  assert.equal(geom.belowAB, true, 'Neither preview renders below A & B');
+  assert.equal(geom.overflow, false, 'Zero overflow with Neither preview active');
+
+  // Full lines ▸ and Original markup ▸ both include Neither.
+  await page.locator('#landMeta button', {hasText: 'Full lines'}).tap();
+  await page.waitForFunction(() => document.getElementById('infoSheet').open);
+  assert.match(await page.locator('#infoBody').textContent(), /Neither\s+QVANDOQVĬDEM/);
+  await page.tap('#infoClose');
+
+  await page.locator('#landMeta button', {hasText: 'Original markup'}).tap();
+  await page.waitForFunction(() => document.getElementById('infoSheet').open);
+  assert.match(await page.locator('#infoBody').textContent(), /Neither:\s*<hw>QVANDOQVĬDEM<\/hw>/);
+  await page.tap('#infoClose');
+
+  // Tapping the Neither preview card itself re-opens the editor sheet in landscape.
+  await previewBtn.tap();
+  await page.waitForFunction(() => document.getElementById('editorSheet').open);
+  assert.equal(await page.locator('#sheetInput').inputValue(), combined);
+
+  // Accidental typo surfaces out of `…` elision in A, B, and Neither!
+  const typo = '<hw>QVANDOQVĬDEM</hw>. [<gr>ὅπου, ὁπηνίκα, ἐπειδήπερ</gr>] <i>Coniuctio cau-</i>';
+  await page.locator('#sheetInput').fill(typo);
+  await page.tap('#sheetDone');
+  assert.deepEqual(await btnA.locator('mark.ch').allTextContents(), ['Ĭ', 'τε', 'n']);
+  assert.deepEqual(await btnB.locator('mark.ch').allTextContents(), ['Ī', 'που', 'n']);
+  assert.deepEqual(await previewBtn.locator('mark.diff').allTextContents(), ['QVANDOQVĬDEM', 'ὅπου', 'Coniuctio']);
+  assert.equal(await previewBtn.locator('.elide').count(), 0);
+
+  // Tag-sanity warning badge on unclosed / mismatched / malformed tags, absent on valid tags.
+  await previewBtn.tap();
+  await page.locator('#sheetInput').fill('<hw>QVANDOQVĬDEM</hw>. [<gr>ὅπου, ὁπηνίκα] <i>Coniunctio cau-</i>');
+  await page.tap('#sheetDone');
+  assert.equal(await previewBtn.locator('.tag-warn').textContent(), '⚠ Unclosed <gr>');
+
+  await previewBtn.tap();
+  await page.locator('#sheetInput').fill('<hw>QVANDOQVĬDEM</hw>. [<i><gr>ὅπου</i></gr>]');
+  await page.tap('#sheetDone');
+  assert.equal(await previewBtn.locator('.tag-warn').textContent(), '⚠ Unexpected </i>');
+
+  await previewBtn.tap();
+  await page.locator('#sheetInput').fill('<hw type="alt"><sic corr="QVANDOQVĬDEM">QVANDOQVĪDEM</sic></hw> <gap reason="damage"/>');
+  await page.tap('#sheetDone');
+  assert.equal(await previewBtn.locator('.tag-warn').count(), 0);
+
+  // Blank Neither restores 2-way A/B diff and shows muted blank preview card; Full lines/Original markup omit Neither.
+  await previewBtn.tap();
+  await page.locator('#sheetInput').fill('');
+  await page.tap('#sheetDone');
+  assert.equal(await previewBtn.isVisible(), true);
+  assert.equal(await previewBtn.evaluate(el => el.classList.contains('is-blank')), true);
+  assert.match(await previewBtn.textContent(), /Neither \(blank — unknown reading\)/);
+  assert.deepEqual(await btnA.locator('mark.ch').allTextContents(), ['Ĭ', 'τε']);
+  assert.deepEqual(await btnB.locator('mark.ch').allTextContents(), ['Ī', 'που']);
+  assert.equal(await btnA.locator('.elide').count(), 1);
+  await page.locator('#landMeta button', {hasText: 'Original markup'}).tap();
+  assert(!/Neither:/.test(await page.locator('#infoBody').textContent()), 'blank Neither omitted from Original markup');
+  await page.tap('#infoClose');
+
+  // Switching back to A hides Neither preview and restores 2-way diff immediately.
+  await previewBtn.tap();
+  await page.locator('#sheetInput').fill(typo);
+  await page.tap('#sheetDone');
+  assert.deepEqual(await btnA.locator('mark.ch').allTextContents(), ['Ĭ', 'τε', 'n']);
+  await btnA.tap();
+  assert.equal(await previewBtn.isVisible(), false);
+  assert.deepEqual(await btnA.locator('mark.ch').allTextContents(), ['Ĭ', 'τε']);
+  assert.equal(await btnA.locator('.elide').count(), 1);
+
+  // Card 2 (plain A & B with NO `<`): Original markup ▸ is absent until Neither introduces `<`.
+  await page.tap('#landNext');
+  await page.locator('#position').filter({hasText: /^2\/3\b/}).waitFor();
+  assert.equal(await page.locator('#landMeta button', {hasText: 'Original markup'}).count(), 0);
+  await page.locator('#landActions button[data-land-choice="neither"]').tap();
+  await page.locator('#sheetInput').fill('Fast. 6, 318 Et quae <i>puniceas</i> versat asella molas. Martial. 1, 4, 57');
+  await page.tap('#sheetDone');
+  await page.locator('#landMeta button', {hasText: 'Original markup'}).tap();
+  assert.match(await page.locator('#infoBody').textContent(), /Neither:.*<i>puniceas<\/i>/);
+  await page.tap('#infoClose');
+  await page.locator('#choices section.span-active button[value=B]').tap();
+  assert.equal(await page.locator('#landMeta button', {hasText: 'Original markup'}).count(), 0);
+
+  assert.deepEqual(errors, []);
+  await page.close();
+
+  // --- Portrait tests (393x851): live updates, tap preview focuses textarea, details & multi-span ---
+  const port = await browser.newPage({...devices['Pixel 5'], colorScheme: 'dark'});
+  port.setDefaultTimeout(5000);
+  const portErrors = [];
+  port.on('pageerror', err => portErrors.push(err));
+  port.on('console', msg => { if (msg.type() === 'error') portErrors.push(msg.text()); });
+  await routeSynthetic(port);
+  await port.goto(`${origin}?page=${synPacket.id}`);
+  await port.locator('#position').filter({hasText: /^1\/3\b/}).waitFor();
+
+  const pPrev = port.locator('#choices button.neither-preview');
+  const pInput = port.locator('textarea[aria-label="Corrected reading"]');
+  await port.locator('#choices button[value=neither]').tap();
+  assert.equal(await pPrev.isVisible(), true);
+  assert.equal(await pPrev.evaluate(el => el.classList.contains('is-blank')), true);
+
+  // Live typing updates 3-way diff, preview card, tag warning, and portrait <details>.
+  await pInput.fill(typo);
+  assert.equal(await pPrev.evaluate(el => el.classList.contains('is-blank')), false);
+  assert.deepEqual(await port.locator('#choices button[value=A] mark.ch').allTextContents(), ['Ĭ', 'τε', 'n']);
+  assert.deepEqual(await pPrev.locator('mark.diff').allTextContents(), ['QVANDOQVĬDEM', 'ὅπου', 'Coniuctio']);
+  await port.locator('#choices details summary', {hasText: 'Full lines'}).tap();
+  assert.match(await port.locator('#choices details', {hasText: 'Full lines'}).textContent(), /Neither\s+QVANDOQVĬDEM/);
+  await port.locator('#choices details summary', {hasText: 'Original markup'}).tap();
+  assert.match(await port.locator('#choices details', {hasText: 'Original markup'}).textContent(), /Neither:\s*<hw>QVANDOQVĬDEM<\/hw>/);
+
+  // Tapping preview card in portrait focuses the inline correction textarea.
+  await port.evaluate(() => document.activeElement?.blur());
+  await pPrev.tap();
+  assert.equal(await port.evaluate(() => document.activeElement?.getAttribute('aria-label')), 'Corrected reading');
+
+  // Card 2 (plain A/B) in portrait: Original markup <details> appears when Neither adds `<`.
+  await port.tap('#next');
+  await port.locator('#position').filter({hasText: /^2\/3\b/}).waitFor();
+  assert.equal(await port.locator('#choices details summary', {hasText: 'Original markup'}).isVisible(), false);
+  await port.locator('#choices button[value=neither]').tap();
+  await port.locator('textarea[aria-label="Corrected reading"]').fill('<i>puniceas</i>');
+  assert.equal(await port.locator('#choices details summary', {hasText: 'Original markup'}).isVisible(), true);
+
+  // Card 3 (multi-span) in portrait: Neither on Span 2 affects only Span 2.
+  await port.tap('#next');
+  await port.locator('#position').filter({hasText: /^3\/3\b/}).waitFor();
+  const secs = port.locator('#choices > section');
+  await secs.nth(1).locator('button[value=neither]').tap();
+  await secs.nth(1).locator('textarea[aria-label="Corrected reading"]').fill('<b>Varro');
+  assert.equal(await secs.nth(0).locator('button.neither-preview').isVisible(), false);
+  assert.equal(await secs.nth(1).locator('button.neither-preview').isVisible(), true);
+  assert.equal(await secs.nth(1).locator('.tag-warn').textContent(), '⚠ Unclosed <b>');
+
+  assert.deepEqual(portErrors, []);
+  await port.close();
+  console.log('Pixel 5 (Landscape + Portrait): Neither diff-highlighted spot-check preview, tag sanity, Full lines/Original markup, and multi-span passed');
+}
+
 (async () => {
   const browser = await chromium.launch({executablePath: chromium.executablePath()});
   try {
@@ -903,5 +1215,6 @@ async function testLandscape(browser) {
     await testDiffs(browser);
     await testTapTwiceAndDarkMode(browser);
     await testLandscape(browser);
+    await testNeitherPreview(browser);
   } finally { await browser.close(); }
 })();
