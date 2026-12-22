@@ -1,0 +1,570 @@
+{
+  "packet": "2026-12-22f",
+  "submission": "43b14092-1772-4f82-8a34-9fa2b13f7ded",
+  "exported_at": "2026-12-22T14:11:11.764Z",
+  "answered_count": 31,
+  "answered_cards": 27,
+  "total_cards": 27,
+  "total_items": 31,
+  "answers": [
+    {
+      "id": "hq-v4c0723-L094",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v4c0723",
+      "seg_line": 94,
+      "tier": "S0",
+      "choice": "B",
+      "chosen_text": "<hw>TAT</hw>! <hw type=\"alt\">TATAE</hw>. <i>Interiectio et velut cantio sibi inuicem responden-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>TAT! TATAE</hw>. <i>Interiectio et velut cantio sibi inuicem responden-</i>",
+        "B": "<hw>TAT</hw>! <hw type=\"alt\">TATAE</hw>. <i>Interiectio et velut cantio sibi inuicem responden-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0728-L008",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0728",
+      "seg_line": 8,
+      "tier": "S2",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>TECTVS</hw>, a, um. Partic. [<gr>κεκαλυμμένος, ἕλυθεὶς, κατερεφὴς</gr>] Ter.",
+        "B": "<hw>TECTVS</hw>, a, um. Partic. [<gr>κεκαλυμμένος, ἐλυθεὶς, κατερεφὴς</gr>] Ter."
+      },
+      "corrected_text": "<hw>TECTVS</hw>, a, um. Partic. [<gr>κεκαλυμμένος, ἑλυθεὶς, κατερεφὴς</gr>] Ter."
+    },
+    {
+      "id": "hq-v4c0729-L001#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0729",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>Budaeus)</i>",
+      "note": null,
+      "options": {
+        "A": "Budaeus)",
+        "B": "<i>Budaeus)</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0729-L001",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>quanquam</i> albarium (<i>inquit</i> Budaeus) <i>ex pura calce fiat, vt <sic corr=\"hodie\">bodie</sic></i> est in",
+        "B": "<i>quanquam</i> albarium <i>(inquit Budaeus) ex pura calce fiat, vt hodie est in</i>"
+      },
+      "assembled_line": "quanquam albarium (inquit Budaeus) ex pura calce fiat, vt hodie est in"
+    },
+    {
+      "id": "hq-v4c0729-L001#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0729",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>hodie est in</i>",
+      "note": null,
+      "options": {
+        "A": "<i><sic corr=\"hodie\">bodie</sic></i> est in",
+        "B": "<i>hodie est in</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0729-L001",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>quanquam</i> albarium (<i>inquit</i> Budaeus) <i>ex pura calce fiat, vt <sic corr=\"hodie\">bodie</sic></i> est in",
+        "B": "<i>quanquam</i> albarium <i>(inquit Budaeus) ex pura calce fiat, vt hodie est in</i>"
+      },
+      "assembled_line": "quanquam albarium (inquit Budaeus) ex pura calce fiat, vt hodie est in"
+    },
+    {
+      "id": "hq-v4c0734-L024#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0734",
+      "seg_line": 24,
+      "tier": "S2",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<i><sic corr=\"Brouckhus\">Brouckkus</sic>.</i>",
+        "B": "<i>Brouckkus.</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0734-L024",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "das. <i>Conf. Drakenb. ad</i> Sil. 2, 472. <i>et</i> 3, 501. <i><sic corr=\"Brouckhus\">Brouckkus</sic>. ad Propert.</i>",
+        "B": "das. <i>Conf. Drakenb. ad</i> Sil. 2, 472. <i>et</i> 3, 501. <i>Brouckkus. ad</i> Propert."
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "hq-v4c0734-L024#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0734",
+      "seg_line": 24,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "Propert.",
+      "note": null,
+      "options": {
+        "A": "<i>Propert.</i>",
+        "B": "Propert."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0734-L024",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "das. <i>Conf. Drakenb. ad</i> Sil. 2, 472. <i>et</i> 3, 501. <i><sic corr=\"Brouckhus\">Brouckkus</sic>. ad Propert.</i>",
+        "B": "das. <i>Conf. Drakenb. ad</i> Sil. 2, 472. <i>et</i> 3, 501. <i>Brouckkus. ad</i> Propert."
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "hq-v4c0760-L033#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0760",
+      "seg_line": 33,
+      "tier": "S2",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "[<gr>νοτιστὴς</gr>]",
+        "B": "[<gr><sic corr=\"νωτιστὴς\">νοτιστὴς</sic></gr>]"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0760-L033",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>TERGIVERSATOR</hw>, ōris. m. [<gr>νοτιστὴς</gr>] <i>Qui</i> bouinator <i>antiquitus</i>",
+        "B": "<hw>TERGIVERSATOR</hw>, ōris. m. [<gr><sic corr=\"νωτιστὴς\">νοτιστὴς</sic></gr>] <i>Qui bouinator antiquitus</i>"
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "hq-v4c0760-L033#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0760",
+      "seg_line": 33,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "bouinator",
+      "note": null,
+      "options": {
+        "A": "bouinator",
+        "B": "<i>bouinator</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0760-L033",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>TERGIVERSATOR</hw>, ōris. m. [<gr>νοτιστὴς</gr>] <i>Qui</i> bouinator <i>antiquitus</i>",
+        "B": "<hw>TERGIVERSATOR</hw>, ōris. m. [<gr><sic corr=\"νωτιστὴς\">νοτιστὴς</sic></gr>] <i>Qui bouinator antiquitus</i>"
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "hq-v4c0743-L074",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0743",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "in tempestate Idem pro Domo 108. ¶ 5 <i>Obseruatt.</i> Tempe-",
+      "note": null,
+      "options": {
+        "A": "in tempestate Idem pro Domo 108. ¶ 5 <i>Obseruatt.</i> <sic corr=\"Tempe-\">Tem-</sic>",
+        "B": "in tempestate Idem pro Domo 108. ¶ 5 <i>Obseruatt.</i> Tempe-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0746-L096",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0746",
+      "seg_line": 96,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Ouid. Fast. 2, 102. Arctius tenere aliquem Idem Epist. 16, 225.",
+      "note": null,
+      "options": {
+        "A": "<sic corr=\"Ouid\">Quid</sic>. Fast. 2, 102. Arctius tenere aliquem Idem Epist. 16, 225.",
+        "B": "Ouid. Fast. 2, 102. Arctius tenere aliquem Idem Epist. 16, 225."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0755-L014",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0755",
+      "seg_line": 14,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Cic. pro Deiot. 36 c. 13. Titulo tenus Tranquill. in Claud. c. 25.",
+      "note": null,
+      "options": {
+        "A": "Cic. pro Deiot. 36 c. 13. Titulo tenus Tranquill. in Claud. c. 25.",
+        "B": "Cic. pro Deiot. 36 <sic corr=\"c.\">e.</sic> 13. Titulo tenus Tranquill. in Claud. c. 25."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0726-L052",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0726",
+      "seg_line": 52,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>TECTOSĂGES</hw>. [<gr>Τεκτοσαγεῖς</gr>] <i>Fortissimi aliquando Gallorum, Pyre-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>TECTOSĂGES</hw>. [<gr>Τεκτοσαγᾶς</gr>] <i>Fortissimi aliquando Gallorum, Pyre-</i>",
+        "B": "<hw>TECTOSĂGES</hw>. [<gr>Τεκτοσαγεῖς</gr>] <i>Fortissimi aliquando Gallorum, Pyre-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0732-L030",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0732",
+      "seg_line": 30,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>Dictum ab eo, quod in longitudinem mittatur: nam apud Graecos</i> <gr><sic corr=\"τῆλε\">τῆλι</sic></gr>",
+      "note": null,
+      "options": {
+        "A": "<i>Dictum ab eo, quod in longitudinem mittatur: nam apud Graecos</i> <gr>τῆλε</gr>",
+        "B": "<i>Dictum ab eo, quod in longitudinem mittatur: nam apud Graecos</i> <gr><sic corr=\"τῆλε\">τῆλι</sic></gr>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0740-L005",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0740",
+      "seg_line": 5,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Genitale tempus, <i>Dies natalis</i> Ouid. Trist. 3, 13, 17. Genitale",
+      "note": null,
+      "options": {
+        "A": "Genitale tempus, <i>Dies natalis</i> Ouid. Trist. 3, 13, 17. Genitale",
+        "B": "Genitale tempus, <i>Dies <sic corr=\"natalis\">natalts</sic></i> Ouid. Trist. 3, 13, 17. Genitale"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0761-L100",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0761",
+      "seg_line": 100,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>i. postrema.</i> ¶ 2 Terminalis <i>herbae nomen</i> Apul. de Herb. c. 114.",
+      "note": null,
+      "options": {
+        "A": "<i>i. postrema.</i> ¶ 2 Terminalis <i>herbae nomen</i> Apul. de Herb. c. 114.",
+        "B": "<i>i. postrema.</i> ¶ 2 Terminalis <i>herbae nomen</i> Apul. deHerb. c. 114."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0762-L001",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0762",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>finire, finibus suis circumscribere.</i> Cic. de Senect. 82 c. 23 Si iisdem fini-",
+      "note": null,
+      "options": {
+        "A": "<i>finire, finibus suis circumscribere.</i> Cic. deSenect. 82 c. 23 Si iisdem fini-",
+        "B": "<i>finire, finibus suis circumscribere.</i> Cic. de Senect. 82 c. 23 Si iisdem fini-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v4c0764-L048",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0764",
+      "seg_line": 48,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Varia cariosaque terra Columel. 2, 4. Vasta Virg. Aen. 10, 57.",
+      "note": null,
+      "options": {
+        "agreed_ok": "Varia cariosaque terra Columel. 2, 4. Vasta Virg. Aen. 10, 57.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0762-L101",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0762",
+      "seg_line": 101,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "vsitatius hoc verbum et tritius. <i>Compar.</i> Tritior mos",
+      "note": null,
+      "options": {
+        "agreed_ok": "vsitatius hoc verbum et tritius. <i>Compar.</i> Tritior mos",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0758-L071",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0758",
+      "seg_line": 71,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>cylindricum: deinde ad facilitatem quandam et volubilitatem orationis re-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>cylindricum: deinde ad facilitatem quandam et volubilitatem orationis re-</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0770-L002",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0770",
+      "seg_line": 2,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "rerum mearum gestarum auctores, testes, laudatores fuerunt. Cic.",
+      "note": null,
+      "options": {
+        "agreed_ok": "rerum mearum gestarum auctores, testes, laudatores fuerunt. Cic.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0722-L102",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0722",
+      "seg_line": 102,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>ris a Sexto filio in Lucretia patrati, cum tota domo Roma expulsus.</i> Cic.",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>ris a Sexto filio in Lucretia patrati, cum tota domo Roma expulsus.</i> Cic.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0770-L033",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0770",
+      "seg_line": 33,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "MERCES. Oculatus testis, <i>vid.</i> OCVLVS. Cic. Fam. 5, 5 Pro",
+      "note": null,
+      "options": {
+        "agreed_ok": "MERCES. Oculatus testis, <i>vid.</i> OCVLVS. Cic. Fam. 5, 5 Pro",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0748-L028",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0748",
+      "seg_line": 28,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "tum subtiles, tum medium quiddam tenemus. <i>vid.</i> MEDIVS. Memoria",
+      "note": null,
+      "options": {
+        "agreed_ok": "tum subtiles, tum medium quiddam tenemus. <i>vid.</i> MEDIVS. Memoria",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0764-L053",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0764",
+      "seg_line": 53,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "6, 6. ¶ 4 <i>Verba:</i> Abscidit deus terras, Oceano Hor.",
+      "note": null,
+      "options": {
+        "agreed_ok": "6, 6. ¶ 4 <i>Verba:</i> Abscidit deus terras, Oceano Hor.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v4c0742-L032#s1",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0742",
+      "seg_line": 32,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "sient",
+      "note": "low conf",
+      "options": {
+        "A": "fient",
+        "B": "sient"
+      },
+      "line_num": 32,
+      "corrected_text": null,
+      "card_id": "smps1-v4c0742-L032",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "Satisne tempori opera fient confecta. <i>Add. ib. c.</i> 3. Vigilare oportet",
+        "B": "Satisne tempori opera sient confecta. <i>Add. ib.</i> c. 3. Vigilare oportet"
+      },
+      "assembled_line": "Satisne tempori opera sient confecta. Add. ib. c. 3. Vigilare oportet"
+    },
+    {
+      "id": "smps1-v4c0742-L032#s2",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0742",
+      "seg_line": 32,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>c.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>c.</i>",
+        "B": "c."
+      },
+      "line_num": 32,
+      "corrected_text": null,
+      "card_id": "smps1-v4c0742-L032",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "Satisne tempori opera fient confecta. <i>Add. ib. c.</i> 3. Vigilare oportet",
+        "B": "Satisne tempori opera sient confecta. <i>Add. ib.</i> c. 3. Vigilare oportet"
+      },
+      "assembled_line": "Satisne tempori opera sient confecta. Add. ib. c. 3. Vigilare oportet"
+    },
+    {
+      "id": "smps1-v4c0766-L034",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0766",
+      "seg_line": 34,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "terruit tonitru Idem ibid. 14, 817. Importunas Volucres in ver-",
+      "note": null,
+      "options": {
+        "A": "terruit tonitru Idem ibid. 14, 817. Importunas Volucres in ver-",
+        "B": "terruit tonitru Idem ibid. 1, 817. Importunas Volucres in ver-"
+      },
+      "line_num": 34,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c0745-L044",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0745",
+      "seg_line": 44,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>quod tendunt, vt se defendant ab iniuria caeli.</i> Lucan. 1, 396 Deserue-",
+      "note": null,
+      "options": {
+        "A": "<i>quod tendunt, vt se defendant ab iniuria caeli.</i> Lucan. 1, 396 Deserue-",
+        "B": "<i>quod tendunt, vt se defendant ab iniuria caeli.</i> Lucan. 1, 396 Deferue-"
+      },
+      "line_num": 44,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v4c0768-L103",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c0768",
+      "seg_line": 103,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "describuntur, vel incisuris notantur, quod et Talea dicitur. Tesse-",
+      "note": null,
+      "options": {
+        "A": "describuntur, vel incisuris <sic corr=\"notantur\">ñotantur</sic>, quod et Talea dicitur. Tesse-",
+        "B": "describuntur, vel incisuris notantur, quod et Talea dicitur. Tesse-"
+      },
+      "line_num": 103,
+      "corrected_text": null
+    },
+    {
+      "id": "smps3-v4c0741-L094",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v4c0741",
+      "seg_line": 94,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "ad meridianum tempus. <i>Sic</i> Hora <i>plagam signat, vbi vid. n.</i> 3.",
+      "note": null,
+      "options": {
+        "A": "ad meridianum tempus. <i>Sic</i> Hora <i>plagam signat, vbi vid.</i> n. 3.",
+        "B": "ad meridianum tempus. <i>Sic</i> Hora <i>plagam signat, vbi vid. n.</i> 3."
+      },
+      "line_num": 94,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v4c0760-L101",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v4c0760",
+      "seg_line": 101,
+      "tier": "S4",
+      "choice": "A",
+      "chosen_text": "sa, facibus ardentibus iniectis fossa (<i>f.</i> fossae) cooperati <i>(i. sacrifi-</i>",
+      "note": null,
+      "options": {
+        "A": "sa, facibus ardentibus iniectis fossa (<i>f.</i> fossae) cooperati <i>(i. sacrifi-</i>",
+        "B": "sa, facibus ardentibus iniectis fossa (<i>f.</i> fossae) cooperati (<i>i. sacrifi-</i>"
+      },
+      "line_num": 101,
+      "corrected_text": null
+    }
+  ]
+}
