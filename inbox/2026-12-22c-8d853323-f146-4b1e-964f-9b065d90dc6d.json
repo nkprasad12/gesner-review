@@ -1,0 +1,482 @@
+{
+  "packet": "2026-12-22c",
+  "submission": "8d853323-f146-4b1e-964f-9b065d90dc6d",
+  "exported_at": "2026-12-22T08:26:32.654Z",
+  "answered_count": 28,
+  "answered_cards": 26,
+  "total_cards": 26,
+  "total_items": 28,
+  "answers": [
+    {
+      "id": "v4c0551-s0-cnt-ALL",
+      "kind": "s0_flag",
+      "group": "g1_s0_flags",
+      "column": "v4c0551",
+      "seg_line": 86,
+      "tier": "S0",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "needs desktop",
+      "options": {
+        "real_error": "A line was dropped or repeated",
+        "false_alarm": "Lines are fine"
+      }
+    },
+    {
+      "id": "hq-v4c0571-L099",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v4c0571",
+      "seg_line": 99,
+      "tier": "S0",
+      "choice": "A",
+      "chosen_text": "<hw>STRIĀTVS</hw>, a, um. Partic. <i>Striis distinctum: vid. Interpp.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>STRIĀTVS</hw>, a, um. Partic. <i>Striis distinctum: vid. Interpp.</i>",
+        "B": "<hw><sic corr=\"STRIĀTVS\">STRIĀTAS</sic></hw>, a, um. Partic. <i>Striis distinctum: vid. Interpp.</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0548-L071#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0548",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>STELLIONĀTVS</hw>,",
+      "note": null,
+      "options": {
+        "A": "<hw>STELLIONĀTVS</hw>,",
+        "B": "<hw>STELLIONA[?]TVS</hw>,"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0548-L071",
+      "span_index": 1,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<hw>STELLIONĀTVS</hw>, ûs. m. <i>Crimen apud Iuriscons. a stellione no-</i>",
+        "B": "<hw>STELLIONA[?]TVS</hw>, ûs. m. <i>Crimen apud Iurisconss. a</i> stellione <i>no-</i>"
+      },
+      "assembled_line": "STELLIONĀTVS, ûs. m. Crimen apud Iuriscons. a stellione no-"
+    },
+    {
+      "id": "hq-v4c0548-L071#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0548",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>Iuriscons.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Iuriscons.</i>",
+        "B": "<i>Iurisconss.</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0548-L071",
+      "span_index": 2,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<hw>STELLIONĀTVS</hw>, ûs. m. <i>Crimen apud Iuriscons. a stellione no-</i>",
+        "B": "<hw>STELLIONA[?]TVS</hw>, ûs. m. <i>Crimen apud Iurisconss. a</i> stellione <i>no-</i>"
+      },
+      "assembled_line": "STELLIONĀTVS, ûs. m. Crimen apud Iuriscons. a stellione no-"
+    },
+    {
+      "id": "hq-v4c0548-L071#s3",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0548",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "stellione",
+      "note": null,
+      "options": {
+        "A": "<i>stellione</i>",
+        "B": "stellione"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0548-L071",
+      "span_index": 3,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<hw>STELLIONĀTVS</hw>, ûs. m. <i>Crimen apud Iuriscons. a stellione no-</i>",
+        "B": "<hw>STELLIONA[?]TVS</hw>, ûs. m. <i>Crimen apud Iurisconss. a</i> stellione <i>no-</i>"
+      },
+      "assembled_line": "STELLIONĀTVS, ûs. m. Crimen apud Iuriscons. a stellione no-"
+    },
+    {
+      "id": "hq-v4c0556-L083",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0556",
+      "seg_line": 83,
+      "tier": "S2",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "ve iculo arctatis.",
+        "B": "<i><sic corr=\"vehiculo\">ve iculo</sic> arctatis.</i>"
+      },
+      "corrected_text": "<sic corr=\"vehiculo\">ve iculo</sic> arctatis."
+    },
+    {
+      "id": "hq-v4c0548-L019",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0548",
+      "seg_line": 19,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "quibus hoc significat <gr>καταστεριθεὶς</gr>, vt qui mediocriter Graecorum literis",
+      "note": "low conf",
+      "options": {
+        "A": "quibus hoc significat <gr>καταστερισθεὶς</gr>, vt qui mediocriter Graecorum literis",
+        "B": "quibus hoc significat <gr>καταστεριθεὶς</gr>, vt qui mediocriter Graecorum literis"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0553-L046",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0553",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>STIGMO</hw>, āre. Quamcumque partem corporis feruens nota Stig-",
+      "note": null,
+      "options": {
+        "A": "<hw>STIGMO</hw>, āre. Quamcumque partem corporis feruens nota Stig-",
+        "B": "<hw>STIGMO</hw>, āre. Quàmcunque partem corporis feruens nota Stig-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0560-L054",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0560",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Senec. de Benef. 2, 29 Quod infra deos sumus, quod non in aequo illis",
+      "note": null,
+      "options": {
+        "A": "Senec. de Benef. 2, 29 Quod infra deos sumus, quod non in aequo illis",
+        "B": "Senec. deBenef. 2, 29 Quod infra deos sumus, quod non in aequo illis"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0563-L006",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0563",
+      "seg_line": 6,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "caret demonstratione, et partium magis exigit narrationem, per quam",
+      "note": null,
+      "options": {
+        "A": "caret demonstratione, et partium magis exigit narrationem, per quam",
+        "B": "caret demonstratione, et partium magis <sic corr=\"exigit\">exlgit</sic> narrationem, per quam"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0566-L092",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0566",
+      "seg_line": 92,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>STOLIDĬTAS</hw>, ātis. f. [<gr>ἀβελτερία, ἠλιθιότης, ἀτασθαλία, ἀφραδία</gr>]",
+        "B": "<hw>STOLIDĬTAS</hw>, ātis. f. [<gr>ἀβελτερία, ἠλιθιότης, ἀταθαλία, ἀφραδία</gr>]"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0573-L101",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0573",
+      "seg_line": 101,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "similis. Pallad. 1, 17, 4 Cum velut strigmentum feceris, <i>massam cras-</i>",
+      "note": null,
+      "options": {
+        "A": "similis. Pallad. 1, 17, 4 <sic corr=\"Cum\">Cuni</sic> velut strigmentum feceris, <i>massam cras-</i>",
+        "B": "similis. Pallad. 1, 17, 4 Cum velut strigmentum feceris, <i>massam cras-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0574-L091",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0574",
+      "seg_line": 91,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ventrem strictissime ligare Gell. 16, 3.",
+      "note": null,
+      "options": {
+        "A": "ventrem strictissime ligare Gell. 16, 3.",
+        "B": "ventrem strictissime ligare Gell. 16, 5."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0586-L009",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0586",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>STYX</hw>, y̆gis. f. [<gr>Στὺξ</gr>] Palus apud inferos dicitur, de qua legimus",
+      "note": null,
+      "options": {
+        "A": "<hw>STYX</hw>, y̆gis. f. [<gr>Στὺξ</gr>] Palus apud inferos dicitur, de qua legimus",
+        "B": "<hw>STYX</hw>, y°gis. f. [<gr>Στὺξ</gr>] Palus apud inferos dicitur, de qua legimus"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v4c0555-L100",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0555",
+      "seg_line": 100,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>poscens a Canidia, quasi bello victus</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>poscens a Canidia, quasi bello victus</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0565-L073",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0565",
+      "seg_line": 73,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "lictores meos cum literis mitterem Idem Fam. 2, 18. <i>Talium et-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "lictores meos cum literis mitterem Idem Fam. 2, 18. <i>Talium et-</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0546-L082",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0546",
+      "seg_line": 82,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "lito. <i>Sed locus non satis sanus videtur. Vid. quae ibi notauimus.</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "lito. <i>Sed locus non satis sanus videtur. Vid. quae ibi notauimus.</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0597-L048",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0597",
+      "seg_line": 48,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "ctare, et arenae tollere nimbos. <i>Vid. sub</i> SVBIICIO.",
+      "note": null,
+      "options": {
+        "agreed_ok": "ctare, et arenae tollere nimbos. <i>Vid. sub</i> SVBIICIO.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0543-L007",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0543",
+      "seg_line": 7,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "que, pondus non auget. Stagnum <i>esse in</i> Vet. Gl. <i>iam monuimus.</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "que, pondus non auget. Stagnum <i>esse in</i> Vet. Gl. <i>iam monuimus.</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0550-L053",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0550",
+      "seg_line": 53,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "4, 12, 62. Dos sterilis, sine commodo aliquo l. 4 in fin. D. de pact.",
+      "note": null,
+      "options": {
+        "agreed_ok": "4, 12, 62. Dos sterilis, sine commodo aliquo l. 4 in fin. D. de pact.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0555-L053",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0555",
+      "seg_line": 53,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "stipendiis Confectis erant, dimisit. Constituere stipendium militi",
+      "note": null,
+      "options": {
+        "agreed_ok": "stipendiis Confectis erant, dimisit. Constituere stipendium militi",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0576-L047",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0576",
+      "seg_line": 47,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "caput strophio. <i>Iterum</i> Prudent. Peristeph. 4, 21 Tu tribus gem-",
+      "note": null,
+      "options": {
+        "agreed_ok": "caput strophio. <i>Iterum</i> Prudent. Peristeph. 4, 21 Tu tribus gem-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v4c0563-L064",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0563",
+      "seg_line": 64,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "quam aut a vestris sanctissimis mentibus dissidere, aut de meo statu",
+      "note": "low conf",
+      "options": {
+        "A": "quam aut a vestris sanctissimis mentibus diffidere, aut de meo statu",
+        "B": "quam aut a vestris sanctissimis mentibus dissidere, aut de meo statu"
+      },
+      "line_num": 64,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c0566-L105",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0566",
+      "seg_line": 105,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "iam non potes ô stolo doceri. <i>Nisi si quis pro Veteri, et antiquo, et</i>",
+        "B": "iam non potes ô stole doceri. <i>Nisi si quis pro Veteri, et antiquo, et</i>"
+      },
+      "line_num": 105,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c0550-L001",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0550",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "aliqua causa tempestiuam stercorationem facere prohibuerit, secunda",
+      "note": null,
+      "options": {
+        "A": "aliqua causa tempestiuan stercorationem facere prohibuerit, secunda",
+        "B": "aliqua causa tempestiuam stercorationem facere prohibuerit, secunda"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v4c0576-L016",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c0576",
+      "seg_line": 16,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "veniam, agamque causam tuam. Martial. 3, 7 Nihil stropharum",
+      "note": null,
+      "options": {
+        "A": "ueniam, agamque causam tuam. Martial. 3, 7 Nihil stropharum",
+        "B": "veniam, agamque causam tuam. Martial. 3, 7 Nihil stropharum"
+      },
+      "line_num": 16,
+      "corrected_text": null
+    },
+    {
+      "id": "smps3-v4c0599-L048",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v4c0599",
+      "seg_line": 48,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "<i>Ipsi</i> Lucilio <i>tribuit Scal. ad Virgilii Cirin 7 respiciens ad locum</i> Festi,",
+      "note": null,
+      "options": {
+        "A": "<i>Ipsi</i> Lucilio <i>tribuit Scal. ad Virgilii Cirin 7 respiciens ad locum Festi,</i>",
+        "B": "<i>Ipsi</i> Lucilio <i>tribuit Scal. ad Virgilii Cirin 7 respiciens ad locum</i> Festi,"
+      },
+      "line_num": 48,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v4c0561-L102",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v4c0561",
+      "seg_line": 102,
+      "tier": "S4",
+      "choice": "B",
+      "chosen_text": "adhuc stabat quo potissimum: sed scies. Cic. Fam. 9, 2 Sed",
+      "note": null,
+      "options": {
+        "A": "adhuc stabat quo potissimum : sed scies. Cic. Fam. 9, 2 Sed",
+        "B": "adhuc stabat quo potissimum: sed scies. Cic. Fam. 9, 2 Sed"
+      },
+      "line_num": 102,
+      "corrected_text": null
+    }
+  ]
+}
