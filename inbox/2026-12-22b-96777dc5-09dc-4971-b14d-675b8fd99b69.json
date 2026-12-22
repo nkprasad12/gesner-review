@@ -1,0 +1,694 @@
+{
+  "packet": "2026-12-22b",
+  "submission": "96777dc5-09dc-4971-b14d-675b8fd99b69",
+  "exported_at": "2026-12-22T08:19:12.788Z",
+  "answered_count": 39,
+  "answered_cards": 35,
+  "total_cards": 35,
+  "total_items": 39,
+  "answers": [
+    {
+      "id": "hq-v4c0490-L001",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0490",
+      "seg_line": 1,
+      "tier": "S2",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "i think the text says disserentium",
+      "options": {
+        "A": "non <sic corr=\"disserentium\">differentium</sic> Philosophorum, sed somniantium Cic. de Nat.",
+        "B": "non differentium Philosophorum, sed somniantium Cic. de Nat."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0528-L099#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0528",
+      "seg_line": 99,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SPLENĬCVS</hw>,",
+      "note": "it's a hybrid of both",
+      "options": {
+        "A": "<hw type=\"alt\">SPLENĬCVS</hw>,",
+        "B": "<hw>SPLENĬCVS</hw>,"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0528-L099",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw type=\"alt\">SPLENĬCVS</hw>, a, um. Adi. [<gr>σπληνικὸς</gr>] <i>Qui ex splene laborat.</i> Sple-",
+        "B": "<hw>SPLENĬCVS</hw>, a, um. Adi. [<gr>σπλενικὸς</gr>] <i>Qui ex splene laborat.</i> Sple-"
+      },
+      "assembled_line": "SPLENĬCVS, a, um. Adi. [σπλενικὸς] Qui ex splene laborat. Sple-"
+    },
+    {
+      "id": "hq-v4c0528-L099#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0528",
+      "seg_line": 99,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "[<gr>σπλενικὸς</gr>]",
+      "note": null,
+      "options": {
+        "A": "[<gr>σπληνικὸς</gr>]",
+        "B": "[<gr>σπλενικὸς</gr>]"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0528-L099",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw type=\"alt\">SPLENĬCVS</hw>, a, um. Adi. [<gr>σπληνικὸς</gr>] <i>Qui ex splene laborat.</i> Sple-",
+        "B": "<hw>SPLENĬCVS</hw>, a, um. Adi. [<gr>σπλενικὸς</gr>] <i>Qui ex splene laborat.</i> Sple-"
+      },
+      "assembled_line": "SPLENĬCVS, a, um. Adi. [σπλενικὸς] Qui ex splene laborat. Sple-"
+    },
+    {
+      "id": "hq-v4c0533-L060#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0533",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>saue</i>",
+      "note": null,
+      "options": {
+        "A": "<i>saue</i>",
+        "B": "<i>sae</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0533-L060",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>saue fit. apud</i> Iustinian. Nouell. 119. <i>et saepe in lib. 5. Cod. et</i>",
+        "B": "<i>sae fit. apud</i> Iustinian. Nouell. 119. <i>et saepe</i> in lib. 5. Cod. <i>et</i>"
+      },
+      "assembled_line": "saue fit. apud Iustinian. Nouell. 119. et saepe in lib. 5. Cod. et"
+    },
+    {
+      "id": "hq-v4c0533-L060#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0533",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "in lib. 5. Cod.",
+      "note": null,
+      "options": {
+        "A": "<i>in lib. 5. Cod.</i>",
+        "B": "in lib. 5. Cod."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0533-L060",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>saue fit. apud</i> Iustinian. Nouell. 119. <i>et saepe in lib. 5. Cod. et</i>",
+        "B": "<i>sae fit. apud</i> Iustinian. Nouell. 119. <i>et saepe</i> in lib. 5. Cod. <i>et</i>"
+      },
+      "assembled_line": "saue fit. apud Iustinian. Nouell. 119. et saepe in lib. 5. Cod. et"
+    },
+    {
+      "id": "hq-v4c0534-L043",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0534",
+      "seg_line": 43,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "expresso quum leuis imbre tumet. <i>Conf.</i> Cels. 6, 7. 8, 4. <i>et</i> 5, 2.",
+      "note": null,
+      "options": {
+        "A": "expresso quum leuis imbre tumet. <i>Conf.</i> Cels. 6, 7. 8, 4. <i>et 5, 6.</i>",
+        "B": "expresso quum leuis imbre tumet. <i>Conf.</i> Cels. 6, 7. 8, 4. <i>et</i> 5, 2."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0501-L008",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0501",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "est. <i>i. Sorte diuisa ad defensionem s. depulsionem pericli.</i> Virg. Aen. 13,",
+      "note": null,
+      "options": {
+        "A": "est. <i>i. Sorte diuisa ad defensionem s. depulsionem pericli.</i> Virg. Aen. 13,",
+        "B": "est. <i>i. Sorte diuisa ad defensionem s. depulsionem pericli.</i> Virg. Aen. 3,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0508-L085",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0508",
+      "seg_line": 85,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Curt. 3, 1, 3. Praestare speciem (dentis) Scribon. 53. Reddere",
+      "note": null,
+      "options": {
+        "A": "Curt. 3, 1, 2. Praestare speciem (dentis) Scribon. 53. Reddere",
+        "B": "Curt. 3, 1, 3. Praestare speciem (dentis) Scribon. 53. Reddere"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0509-L024",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0509",
+      "seg_line": 24,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "cies oblata, Liu. 1, 31. Idem 26, 19 Pleraque apud multitudinem",
+      "note": null,
+      "options": {
+        "A": "cies oblata, Liu. 1, 31. Idem 26, 19 Pleraeque apud multitudinem",
+        "B": "cies oblata, Liu. 1, 31. Idem 26, 19 Pleraque apud multitudinem"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0519-L091",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0519",
+      "seg_line": 91,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ram struentur. Idem Fam. 12, 13 Qui spem saepe transitionis Prae-",
+      "note": null,
+      "options": {
+        "A": "ram struentur. Idem Fam. 12, 13 Qui spem saepe transitionis Prae-",
+        "B": "ram struuntur. Idem Fam. 12, 13 Qui spem saepe transitionis Prae-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0529-L057",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0529",
+      "seg_line": 57,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Cic. pro Rosc. Amer. 140. Idem Verr. 2 c. 71 Istus ipsos principes",
+      "note": null,
+      "options": {
+        "A": "Cic. pro Rosc. Amer. 140. Idem Verr. 2 c. 71 Istos ipsos principes",
+        "B": "Cic. pro Rosc. Amer. 140. Idem Verr. 2 c. 71 Istus ipsos principes"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0485-L059",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0485",
+      "seg_line": 59,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "5, 45 Nuda corpora et soluta somno trucidantur. Vino solutus",
+      "note": null,
+      "options": {
+        "A": "5, 45 Nuda <sic corr=\"corpora\">eorpora</sic> et soluta somno trucidantur. Vino solutus",
+        "B": "5, 45 Nuda corpora et soluta somno trucidantur. Vino solutus"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0487-L006",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0487",
+      "seg_line": 6,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SOLĬTAS</hw>, ātis. f. <i>pro Solitudo.</i> Accius Eurysace, <i>apud</i> Non. 2,",
+      "note": null,
+      "options": {
+        "A": "<hw>SOLĬTAS</hw>, ātis. f. <i>pro Solitudo.</i> Accius Eurysace, <i>apud</i> Non. 2,",
+        "B": "<hw>SOLĬTAS</hw>, ātis. f. <i>pro Solitudo.</i> Accius Euryface, <i>apud</i> Non. 2,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0490-L005",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0490",
+      "seg_line": 5,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "mniatoribus totus Sen. Controu. 3, 22. <i>Conf.</i> Tertull. de Anima c.",
+      "note": "low conf",
+      "options": {
+        "A": "mniatoribus totus Sen. Controu. 3, 28. <i>Conf.</i> Tertull. de Anima c.",
+        "B": "mniatoribus totus Sen. Controu. 3, 22. <i>Conf.</i> Tertull. de Anima c."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0490-L041",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0490",
+      "seg_line": 41,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "In verba media somnolentus desinit.",
+      "note": "low conf",
+      "options": {
+        "A": "In verba media somnolentus definit.",
+        "B": "In verba media somnolentus desinit."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0497-L062",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0497",
+      "seg_line": 62,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "contra Soritas ars ista adiuuat, quae nec augendi nec minuendi quid",
+      "note": null,
+      "options": {
+        "A": "contra <sic corr=\"Soritas\">Sbritas</sic> ars ista adiuuat, quae nec augendi nec minuendi quid",
+        "B": "contra Soritas ars ista adiuuat, quae nec augendi nec minuendi quid"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0502-L035",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0502",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<sic corr=\"cibus\">clbus</sic> exposcunt, vti volens propitius suam semper sospitet progeniem.",
+      "note": null,
+      "options": {
+        "A": "<sic corr=\"cibus\">clbus</sic> exposcunt, vti volens propitius suam semper sospitet progeniem.",
+        "B": "cibus exposcunt, vti volens propitius suam semper sospitet progeniem."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0514-L010",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0514",
+      "seg_line": 10,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SPECVLATIO</hw>, ōnis. f. Ammian. 26, 10 Speculationibus doctus.",
+      "note": null,
+      "options": {
+        "A": "<hw>SPECVLATIO</hw>, ōnis. f. Ammian. 26, 10 Speculationibus ductus.",
+        "B": "<hw>SPECVLATIO</hw>, ōnis. f. Ammian. 26, 10 Speculationibus doctus."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0521-L037",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0521",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SPERATVS</hw>, a, um. <i>Aliud</i> Partic. [<gr>ἐλπιθεὶς</gr>] Plaut. Merc. 5,",
+      "note": null,
+      "options": {
+        "A": "<hw>SPERATVS</hw>, a, um. <i>Aliud</i> Partic. [<gr>ἐλπισθεὶς</gr>] Plaut. Merc. 5,",
+        "B": "<hw>SPERATVS</hw>, a, um. <i>Aliud</i> Partic. [<gr>ἐλπιθεὶς</gr>] Plaut. Merc. 5,"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0531-L032",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0531",
+      "seg_line": 32,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<sic corr=\"ibid\">ibib</sic>. 1, 11 Nesciebas ab eo Cn. Carbonem Consulem, cuius reuera Quae-",
+      "note": null,
+      "options": {
+        "A": "<sic corr=\"ibid\">ibib</sic>. 1, 11 Nesciebas ab eo Cn. Carbonem Consulem, cuius reuera Quae-",
+        "B": "<sic corr=\"ibid.\">ibib.</sic> 1, 11 Nesciebas ab eo Cn. Carbonem Consulem, cuius reuera Quae-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0537-L005",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0537",
+      "seg_line": 5,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SPVTĀTOR</hw>, ōris. m. [<gr>πτύστης</gr>] Plaut. Milit. 3, 1, 52 Minime",
+      "note": null,
+      "options": {
+        "A": "<hw>SPVTĀTOR</hw>, ōris. m. [<gr>πτύστης</gr>] Plaut. Milit. 3, 1, 52 Minime",
+        "B": "<hw>SPVTÄTOR</hw>, ōris. m. [<gr>πτύστης</gr>] Plaut. Milit. 3, 1, 52 Minime"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0537-L064",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0537",
+      "seg_line": 64,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>Foedare, vitiare.</i> Cels. Iuriscons. <i>ait apud</i> Vlpian. in l. Si seruus D. ad",
+      "note": null,
+      "options": {
+        "A": "<i>Foedare, vitiare.</i> Cels. Iuriscons. <i>ait apud</i> Vlpian. in l. Si seruus D. ad",
+        "B": "<i>Foedare, vitiare.</i> Cels. Iurisconf. <i>ait apud</i> Vlpian. in l. Si seruus D. ad"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0542-L022",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0542",
+      "seg_line": 22,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>STAGNATVS</hw>, a, um. Partic. [<gr>λιμναθεὶς</gr>] Columel. 10, 11",
+      "note": "low conf",
+      "options": {
+        "A": "<hw>STAGNATVS</hw>, a, um. Partic. [<gr>λιμναθεὶς</gr>] Columel. 10, 11",
+        "B": "<hw>STAGNATVS</hw>, a, um. Partic. [<gr>λιμνασθεὶς</gr>] Columel. 10, 11"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v4c0502-L076",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0502",
+      "seg_line": 76,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "teneras vuiferae comas lagei. <i>Et</i> p. 2601 Sotadius est, Carmen lepidae",
+      "note": null,
+      "options": {
+        "agreed_ok": "teneras vuiferae comas lagei. <i>Et</i> p. 2601 Sotadius est, Carmen lepidae",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0521-L072",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0521",
+      "seg_line": 72,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>ex omni parte exteriore rotundus apparet.</i> Cic. de Nat. Deor. 2, 47",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>ex omni parte exteriore rotundus apparet.</i> Cic. de Nat. Deor. 2, 47",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0517-L026",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0517",
+      "seg_line": 26,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>ipse</i> Liu. 4, 20 <i>extr.</i> Iouem — Romulumque intuens, haud spernen-",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>ipse</i> Liu. 4, 20 <i>extr.</i> Iouem — Romulumque intuens, haud spernen-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0527-L065",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0527",
+      "seg_line": 65,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "268. Ventorum spiramina Ammian. 17, 7. Aromatis Prudent. Apoth.",
+      "note": null,
+      "options": {
+        "agreed_ok": "268. Ventorum spiramina Ammian. 17, 7. Aromatis Prudent. Apoth.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0490-L088",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0490",
+      "seg_line": 88,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "tur, eum significari Cassius ait, qui noceat, Nocere autem intelligi, qui",
+      "note": null,
+      "options": {
+        "agreed_ok": "tur, eum significari Cassius ait, qui noceat, Nocere autem intelligi, qui",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0519-L048",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0519",
+      "seg_line": 48,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Lapsus. Laborare in spem Ouid. Met. 15, 367. Laudari spe",
+      "note": null,
+      "options": {
+        "agreed_ok": "Lapsus. Laborare in spem Ouid. Met. 15, 367. Laudari spe",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0520-L037",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0520",
+      "seg_line": 37,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "in cursu Ouid. Fast. 6, 362. Cels. 5, 27 <i>in curatione aduersus ca-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "in cursu Ouid. Fast. 6, 362. Cels. 5, 27 <i>in curatione aduersus ca-</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0526-L105",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0526",
+      "seg_line": 105,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "vandae dedisset fidem, etiam spiritu Priuauit. Recipere spiritum,",
+      "note": null,
+      "options": {
+        "agreed_ok": "vandae dedisset fidem, etiam spiritu Priuauit. Recipere spiritum,",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v4c0518-L067",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0518",
+      "seg_line": 67,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "turbatos iacere. Cic. Philipp. 7, 13 Cui cum pridie frequentes esse-",
+      "note": null,
+      "options": {
+        "A": "turbatos iacere. Cic. Philipp. 7, 13 Cui cum pridie frequentes esse-",
+        "B": "turbatus iacere. Cic. Philipp. 7, 13 Cui cum pridie frequentes esse-"
+      },
+      "line_num": 67,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c0508-L033",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0508",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SPECIES</hw>, ēi. f. [<gr>ἰδέα, εἶδος, σχῆμα, πρόσχημα</gr>] <i>Quidquid oculis</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SPECIES</hw>, ēi. f. [<gr>ἰδέα, εἶδος, σχῆμα, πρόσχημα</gr>] <i>Quidquid oculis</i>",
+        "B": "<hw>SPECIES</hw>, ēi. f. [<gr>ἰδέα, εἶδος, σχῆμα, <sic corr=\"πρόσχημα\">πρόχημα</sic></gr>] <i>Quidquid oculis</i>"
+      },
+      "ligature_hint": "σχ",
+      "line_num": 32,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c0515-L049",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0515",
+      "seg_line": 49,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "serendum, diducendaeque eo palpebrae sunt. <i>Add.</i> Idem 5, 26.",
+      "note": "low conf",
+      "options": {
+        "A": "ferendum, diducendaeque eo palpebrae sunt. <i>Add.</i> Idem 5, 26.",
+        "B": "serendum, diducendaeque eo palpebrae sunt. <i>Add.</i> Idem 5, 26."
+      },
+      "line_num": 49,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v4c0504-L070#s1",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c0504",
+      "seg_line": 70,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>Lacedaemon,</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Lacedæmon,</i>",
+        "B": "<i>Lacedaemon,</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null,
+      "card_id": "smps2-v4c0504-L070",
+      "span_index": 1,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<i>et Lacedæmon, vrbs Laconiæ in Peloponneso, ciuitas Græciæ insignis,</i>",
+        "B": "<i>et Lacedaemon, vrbs Laconiae in Peloponneso, ciuitas Graeciae insignis,</i>"
+      },
+      "assembled_line": "et Lacedaemon, vrbs Laconiae in Peloponneso, ciuitas Graeciae insignis,"
+    },
+    {
+      "id": "smps2-v4c0504-L070#s2",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c0504",
+      "seg_line": 70,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>Laconiae</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Laconiæ</i>",
+        "B": "<i>Laconiae</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null,
+      "card_id": "smps2-v4c0504-L070",
+      "span_index": 2,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<i>et Lacedæmon, vrbs Laconiæ in Peloponneso, ciuitas Græciæ insignis,</i>",
+        "B": "<i>et Lacedaemon, vrbs Laconiae in Peloponneso, ciuitas Graeciae insignis,</i>"
+      },
+      "assembled_line": "et Lacedaemon, vrbs Laconiae in Peloponneso, ciuitas Graeciae insignis,"
+    },
+    {
+      "id": "smps2-v4c0504-L070#s3",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c0504",
+      "seg_line": 70,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>Graeciae</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Græciæ</i>",
+        "B": "<i>Graeciae</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null,
+      "card_id": "smps2-v4c0504-L070",
+      "span_index": 3,
+      "total_spans": 3,
+      "line_options": {
+        "A": "<i>et Lacedæmon, vrbs Laconiæ in Peloponneso, ciuitas Græciæ insignis,</i>",
+        "B": "<i>et Lacedaemon, vrbs Laconiae in Peloponneso, ciuitas Graeciae insignis,</i>"
+      },
+      "assembled_line": "et Lacedaemon, vrbs Laconiae in Peloponneso, ciuitas Graeciae insignis,"
+    },
+    {
+      "id": "smps3-v4c0522-L014",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v4c0522",
+      "seg_line": 14,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "titur. <i>Vid. Beroald. Var. Annot. 2, 8. Gruter. ad</i> Sen. <i>l. c. P. Fabr.</i>",
+      "note": null,
+      "options": {
+        "A": "titur. <i>Vid. Beroald. Var. Annot. 2, 8. Gruter. ad Sen. l. c. P. Fabr.</i>",
+        "B": "titur. <i>Vid. Beroald. Var. Annot. 2, 8. Gruter. ad</i> Sen. <i>l. c. P. Fabr.</i>"
+      },
+      "line_num": 14,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v4c0493-L023",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v4c0493",
+      "seg_line": 23,
+      "tier": "S4",
+      "choice": "B",
+      "chosen_text": "philosophum putetis scholam vobis aliquam explicaturum: quod ne",
+      "note": null,
+      "options": {
+        "A": "philosophum putetis scholam vobis aliquam explicaturum : quod ne",
+        "B": "philosophum putetis scholam vobis aliquam explicaturum: quod ne"
+      },
+      "line_num": 23,
+      "corrected_text": null
+    }
+  ]
+}
