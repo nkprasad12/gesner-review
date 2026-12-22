@@ -1,0 +1,553 @@
+{
+  "packet": "2026-12-22e",
+  "submission": "1a233fd1-6817-494c-b50a-1e7099f13f9c",
+  "exported_at": "2026-12-22T08:44:24.015Z",
+  "answered_count": 31,
+  "answered_cards": 28,
+  "total_cards": 28,
+  "total_items": 31,
+  "answers": [
+    {
+      "id": "v4c0712-s0-cnt-ALL",
+      "kind": "s0_flag",
+      "group": "g1_s0_flags",
+      "column": "v4c0712",
+      "seg_line": 11,
+      "tier": "S0",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "theres a table",
+      "options": {
+        "real_error": "A line was dropped or repeated",
+        "false_alarm": "Lines are fine"
+      }
+    },
+    {
+      "id": "hq-v4c0674-L095#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0674",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "[<gr>ἀνίστημαι,</gr>",
+      "note": null,
+      "options": {
+        "A": "[<gr>ἀνίσταμαι,</gr>",
+        "B": "[<gr>ἀνίστημαι,</gr>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0674-L095",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>SVRGO</hw>, surrexi, surrectum, ĕre. [<gr>ἀνίσταμαι, ἐγείρομαι, ἀνορθόω</gr>] <i>Neu-</i>",
+        "B": "<hw>SVRGO</hw>, surrexi, surrectum, ĕre. [<gr>ἀνίστημαι, ἐγείρομαι, ἀνορθόω</gr>] Neu-"
+      },
+      "assembled_line": "SVRGO, surrexi, surrectum, ĕre. [ἀνίστημαι, ἐγείρομαι, ἀνορθόω] Neu-"
+    },
+    {
+      "id": "hq-v4c0674-L095#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0674",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>Neu-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Neu-</i>",
+        "B": "Neu-"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0674-L095",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>SVRGO</hw>, surrexi, surrectum, ĕre. [<gr>ἀνίσταμαι, ἐγείρομαι, ἀνορθόω</gr>] <i>Neu-</i>",
+        "B": "<hw>SVRGO</hw>, surrexi, surrectum, ĕre. [<gr>ἀνίστημαι, ἐγείρομαι, ἀνορθόω</gr>] Neu-"
+      },
+      "assembled_line": "SVRGO, surrexi, surrectum, ĕre. [ἀνίστημαι, ἐγείρομαι, ἀνορθόω] Neu-"
+    },
+    {
+      "id": "hq-v4c0698-L033#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0698",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Syntom",
+      "note": null,
+      "options": {
+        "A": "Syntom",
+        "B": "Syntoni"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0698-L033",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>qui</i> Syntom <i>ait esse</i> scabilla symphoniacorum. <i>Vid. mox</i> SYNTONARIVS.",
+        "B": "<i>qui</i> Syntoni <i>ait esse scabilla symphoniacorum. Vid. mox</i> SYNTONARIVS."
+      },
+      "assembled_line": "qui Syntom ait esse scabilla symphoniacorum. Vid. mox SYNTONARIVS."
+    },
+    {
+      "id": "hq-v4c0698-L033#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0698",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>scabilla symphoniacorum.</i>",
+      "note": null,
+      "options": {
+        "A": "scabilla symphoniacorum.",
+        "B": "<i>scabilla symphoniacorum.</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0698-L033",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>qui</i> Syntom <i>ait esse</i> scabilla symphoniacorum. <i>Vid. mox</i> SYNTONARIVS.",
+        "B": "<i>qui</i> Syntoni <i>ait esse scabilla symphoniacorum. Vid. mox</i> SYNTONARIVS."
+      },
+      "assembled_line": "qui Syntom ait esse scabilla symphoniacorum. Vid. mox SYNTONARIVS."
+    },
+    {
+      "id": "hq-v4c0707-L060",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0707",
+      "seg_line": 60,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "rendarum vinculum Val. Max. 2, 2, 1. Inuida taciturnitas Hor.",
+      "note": "damage",
+      "options": {
+        "A": "rendarum vinculum Val. Max. 2, 2, 1. Inuida taciturnitas Hor.",
+        "B": "rendarum vinculum Val. Max. 2. 2. 1. Inuida taciturnitas Hor."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0660-L072",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0660",
+      "seg_line": 72,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "rata Ouid. Met. 9, 15. <i>de Hercule.</i>",
+      "note": null,
+      "options": {
+        "A": "rata Ouid. Met. 9, 15. <i>de Hercule.</i>",
+        "B": "rata Ouid. Met. 6, 15. <i>de Hercule.</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0686-L039",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0686",
+      "seg_line": 39,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "suscipere quod sustinere non possis Idem pro Rosc. Amer. 112 c. 38",
+      "note": null,
+      "options": {
+        "A": "suscipere quod sustinere non possis Idem pro Rosc. Amer. 112 c. 38",
+        "B": "suscipere quod sustinere non possis Idem pro Rosc. Amer. 112 c. 88"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0665-L001",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0665",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SVPERVRGEO</hw>, ēre. Fluctu superurgente Tac. Ann. 2, 23, 5.",
+      "note": null,
+      "options": {
+        "A": "<hw>SVPERVRGEO</hw>, ēre. Fluctu superurgente Tac. Ann. 2, 23, 5.",
+        "B": "<hw>SVPERVRGEO</hw>, ēre. Fluctui superurgente Tac. Ann. 2, 23, 5."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0692-L018",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0692",
+      "seg_line": 18,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SYLVICVLTRIX</hw>, <i>s.</i> <hw type=\"alt\">SILVICVLTRIX</hw>, īcis. f. [<gr>ὑλειῶτις</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>SYLVICVLTRIX</hw>, <i>s.</i> <hw type=\"alt\">SILVICVLTRIX</hw>, īcis. f. [<gr>ὑλειῶτις</gr>]",
+        "B": "<hw>SYLVICVLTRIX</hw>, <i>s.</i> <hw type=\"alt\">SILVICVLTRIX</hw>, īcis. f. [<gr>ὑλαιῶτις</gr>]"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0694-L055",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0694",
+      "seg_line": 55,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Diuin. in Caec. 55 c. 4 Ab hac muliere Praefectus Antonii quidam",
+      "note": null,
+      "options": {
+        "A": "Diuin. in Cæc. 55 c. 4 Ab hac muliere Praefectus Antonii quidam",
+        "B": "Diuin. in Caec. 55 c. 4 Ab hac muliere Praefectus Antonii quidam"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0705-L018",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0705",
+      "seg_line": 18,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "labes Cic. de Amicit. 41. Idem de lege Agr. 2, 4 c. 2 Quod meis co-",
+      "note": null,
+      "options": {
+        "A": "<sic corr=\"labes\">Iabes</sic> Cic. de Amicit. 41. Idem de lege Agr. 2, 4 c. 2 Quod meis co-",
+        "B": "labes Cic. de Amicit. 41. Idem de lege Agr. 2, 4 c. 2 Quod meis co-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0706-L060",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0706",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Adel. 3, 4, 38 Ignotum est, tacitum est, creditum <gap reason=\"damage\"/> Martial. de",
+      "note": null,
+      "options": {
+        "A": "Adel. 3, 4, 38 Ignotum est, tacitum est, creditum est Martial. de",
+        "B": "Adel. 3, 4, 38 Ignotum est, tacitum est, creditum <gap reason=\"damage\"/> Martial. de"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0706-L092",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0706",
+      "seg_line": 92,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>nobis non <sic corr=\"auditur\">audisur</sic>.</i> Cogitationes tacitae Quinctil. 6, 1. Com-",
+      "note": null,
+      "options": {
+        "A": "<i>nobis non auditur.</i> Cogitationes tacitae Quinctil. 6, 1. Com-",
+        "B": "<i>nobis non <sic corr=\"auditur\">audisur</sic>.</i> Cogitationes tacitae Quinctil. 6, 1. Com-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0711-L001",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0711",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>magna cum libertate repugnare.</i> Talum <i>autem siue</i> astragalum <i>adscri-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>magna cum libertate repugnare.</i> Talum <i>autem siue</i> astragalum <i>adscri-</i>",
+        "B": "<i>magna cum libertate repugnare.</i> Talum <i>autem siue</i> <sic corr=\"astragalum\">astragallim</sic> <i>adscri-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0714-L068",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0714",
+      "seg_line": 68,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "tuti sint, nihilo minus Scribon. 122.",
+      "note": null,
+      "options": {
+        "A": "tuti sint, nihilo minus Scribon. 122.",
+        "B": "tuti sint, nihilo minus Scribon. 22."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v4c0685-L004",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0685",
+      "seg_line": 4,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Susque deque habere siue ferre, <i>auctore</i> Gel. 16, 19 Significat aequo ani-",
+      "note": null,
+      "options": {
+        "agreed_ok": "Susque deque habere siue ferre, <i>auctore</i> Gel. 16, 19 Significat aequo ani-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0678-L032",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0678",
+      "seg_line": 32,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "lium Plin. Epist. 1, 22. Cic. de Nat. Deor. 2, 62 Suscepit autem",
+      "note": null,
+      "options": {
+        "agreed_ok": "lium Plin. Epist. 1, 22. Cic. de Nat. Deor. 2, 62 Suscepit autem",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0668-L026",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0668",
+      "seg_line": 26,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Philipp. 3, 15 Cuius etiam naturalis pater, si vita suppeditasset, Consul fa-",
+      "note": null,
+      "options": {
+        "agreed_ok": "Philipp. 3, 15 Cuius etiam naturalis pater, si vita suppeditasset, Consul fa-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0688-L100",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0688",
+      "seg_line": 100,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "cum tristisque hilarisque nec vnquam. Ille suus, vultumque tuo",
+      "note": null,
+      "options": {
+        "agreed_ok": "cum tristisque hilarisque nec vnquam. Ille suus, vultumque tuo",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0682-L048",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0682",
+      "seg_line": 48,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "suspecta atque inuisa? Pax suspecta Sil. 7, 266. Tumores",
+      "note": null,
+      "options": {
+        "agreed_ok": "suspecta atque inuisa? Pax suspecta Sil. 7, 266. Tumores",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0679-L023",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0679",
+      "seg_line": 23,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "pro Lege Manil. 7 Non modo adhuc Poenam nullam suo dignam sce-",
+      "note": null,
+      "options": {
+        "agreed_ok": "pro Lege Manil. 7 Non modo adhuc Poenam nullam suo dignam sce-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0689-L018",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0689",
+      "seg_line": 18,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "suamet ipse scelera occultare, pensi habebat Id. Cat. c. 23. Suismet",
+      "note": null,
+      "options": {
+        "agreed_ok": "suamet ipse scelera occultare, pensi habebat Id. Cat. c. 23. Suismet",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0680-L014",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0680",
+      "seg_line": 14,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "praelia Virg. Aen. 11, 728. Bellum ciuile suscitare <i>ap.</i> Cic. Fam.",
+      "note": null,
+      "options": {
+        "agreed_ok": "praelia Virg. Aen. 11, 728. Bellum ciuile suscitare <i>ap.</i> Cic. Fam.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v4c0664-L021",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0664",
+      "seg_line": 21,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Metello comperta sunt: quamquam inter Thalam flumenque proxi-",
+      "note": null,
+      "options": {
+        "A": "Metello comperta sunt : quanquam inter Thalam flumenque proxi-",
+        "B": "Metello comperta sunt: quamquam inter Thalam flumenque proxi-"
+      },
+      "line_num": 21,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c0708-L080#s1",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0708",
+      "seg_line": 80,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>et</i>",
+      "note": null,
+      "options": {
+        "A": "<i>et</i>",
+        "B": "et"
+      },
+      "line_num": 79,
+      "corrected_text": null,
+      "card_id": "smps1-v4c0708-L080",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>TAGES</hw>, is. <i>et</i> ētis. m. [<gr>Τάγις</gr>] <i>Aruspicinae inuentor,</i> Cicerone",
+        "B": "<hw>TAGES</hw>, is. et ētis. m. [<gr>Τάγης</gr>] <i>Aruspicinae inuentor</i>, Cicerone"
+      },
+      "assembled_line": "TAGES, is. et ētis. m. [Τάγις] Aruspicinae inuentor, Cicerone"
+    },
+    {
+      "id": "smps1-v4c0708-L080#s2",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0708",
+      "seg_line": 80,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "[<gr>Τάγις</gr>]",
+      "note": null,
+      "options": {
+        "A": "[<gr>Τάγις</gr>]",
+        "B": "[<gr>Τάγης</gr>]"
+      },
+      "line_num": 79,
+      "corrected_text": null,
+      "card_id": "smps1-v4c0708-L080",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>TAGES</hw>, is. <i>et</i> ētis. m. [<gr>Τάγις</gr>] <i>Aruspicinae inuentor,</i> Cicerone",
+        "B": "<hw>TAGES</hw>, is. et ētis. m. [<gr>Τάγης</gr>] <i>Aruspicinae inuentor</i>, Cicerone"
+      },
+      "assembled_line": "TAGES, is. et ētis. m. [Τάγις] Aruspicinae inuentor, Cicerone"
+    },
+    {
+      "id": "smps1-v4c0677-L002",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c0677",
+      "seg_line": 2,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Plin. 19, 7 Duritie surculacea in folliculo sunt raphano, sinapi, rapo.",
+      "note": null,
+      "options": {
+        "A": "Plin. 19, 7 Duritie surculacea in folliculo sunt raphano, sinapi, rapo.",
+        "B": "Plin. 19, 7 Durities surculacea in folliculo sunt raphano, sinapi, rapo."
+      },
+      "line_num": 2,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v4c0697-L024",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c0697",
+      "seg_line": 24,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "res coniungere, et communi opinioni cum ratione aduersari: et ha-",
+      "note": null,
+      "options": {
+        "A": "<i>res coniungere, et communi opinioni cum ratione aduersari</i> : <i>et ha-</i>",
+        "B": "res coniungere, et communi opinioni cum ratione aduersari: et ha-"
+      },
+      "line_num": 24,
+      "corrected_text": null
+    },
+    {
+      "id": "smps3-v4c0665-L082",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v4c0665",
+      "seg_line": 82,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "suimus. Sen. Nat. Quaest. 5, 8 Alia superius rapiuntur alia dif-",
+      "note": null,
+      "options": {
+        "A": "suimus, Sen. Nat. Quaest. 5, 8 Alia superius rapiuntur alia dif-",
+        "B": "suimus. Sen. Nat. Quaest. 5, 8 Alia superius rapiuntur alia dif-"
+      },
+      "line_num": 82,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v4c0708-L024",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v4c0708",
+      "seg_line": 24,
+      "tier": "S4",
+      "choice": "B",
+      "chosen_text": "<hw>TAENARIVS</hw>, a, um. Adi. [<gr>Ταινάριος</gr>] <i>Vt</i>, Luci Taenarii",
+      "note": null,
+      "options": {
+        "A": "<hw>TAENARIVS</hw>, a, um. Adi. [<gr>Ταινάριος</gr>] <i>Vt,</i> Luci Taenarii",
+        "B": "<hw>TAENARIVS</hw>, a, um. Adi. [<gr>Ταινάριος</gr>] <i>Vt</i>, Luci Taenarii"
+      },
+      "line_num": 24,
+      "corrected_text": null
+    }
+  ]
+}
