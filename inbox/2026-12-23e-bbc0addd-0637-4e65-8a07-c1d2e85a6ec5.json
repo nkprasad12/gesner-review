@@ -1,0 +1,392 @@
+{
+  "packet": "2026-12-23e",
+  "submission": "bbc0addd-0637-4e65-8a07-c1d2e85a6ec5",
+  "exported_at": "2026-12-23T17:08:56.306Z",
+  "answered_count": 23,
+  "answered_cards": 22,
+  "total_cards": 22,
+  "total_items": 23,
+  "answers": [
+    {
+      "id": "v2c0805-s0-mhw-ALL-GENITABILIS",
+      "kind": "s0_flag",
+      "group": "g1_s0_flags",
+      "column": "v2c0805",
+      "seg_line": 96,
+      "tier": "S0",
+      "choice": "false_alarm",
+      "chosen_text": "Text is fine",
+      "note": null,
+      "options": {
+        "real_error": "Add the missing <hw>",
+        "false_alarm": "Text is fine"
+      }
+    },
+    {
+      "id": "v2c0870-s0-mhw-ALL-HALYAETUS",
+      "kind": "s0_flag",
+      "group": "g1_s0_flags",
+      "column": "v2c0870",
+      "seg_line": 4,
+      "tier": "S0",
+      "choice": "false_alarm",
+      "chosen_text": "Text is fine",
+      "note": null,
+      "options": {
+        "real_error": "Add the missing <hw>",
+        "false_alarm": "Text is fine"
+      }
+    },
+    {
+      "id": "hq-v2c0625-L003",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v2c0625",
+      "seg_line": 3,
+      "tier": "S0",
+      "choice": "B",
+      "chosen_text": "<hw>FEBRVLIS</hw>, <i>item</i> <hw type=\"alt\">FEBRVALIS</hw>, is. <i>et</i> <hw type=\"alt\">FEBRVATA</hw>, ae. f.",
+      "note": null,
+      "options": {
+        "A": "<hw><sic corr=\"FEBRVLIS\">FÆBRVLIS</sic></hw>, <i>item</i> <hw type=\"alt\">FEBRVALIS</hw>, is. <i>et</i> <hw type=\"alt\">FEBRVATA</hw>, ae. f.",
+        "B": "<hw>FEBRVLIS</hw>, <i>item</i> <hw type=\"alt\">FEBRVALIS</hw>, is. <i>et</i> <hw type=\"alt\">FEBRVATA</hw>, ae. f."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0921-L018",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0921",
+      "seg_line": 18,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>HORTOR</hw>, āri. Dep. [<gr>παρακαλέω, παρακελεύομαι, ἐγκελεύω</gr>] <i>Ver-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>HORTOR</hw>, āri. Dep. [<gr>παρακαλέω, <sic corr=\"παρακελεύομαι\">παρακελεύθμαι</sic>, ἐγκελεύω</gr>] <i>Ver-</i>",
+        "B": "<hw>HORTOR</hw>, āri. Dep. [<gr>παρακαλέω, παρακελεύομαι, ἐγκελεύω</gr>] <i>Ver-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0940-L033",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0940",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>HYPHEN</hw>. n. Indecl. [<gr>ὑφὲν</gr>] <i>Figura, cum duae partes orationis</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>HYPHEN</hw>. n. Indecl. [<gr>ὑφὲν</gr>] <i>Figura, <sic corr=\"cum\">oum</sic> duae partes orationis</i>",
+        "B": "<hw>HYPHEN</hw>. n. Indecl. [<gr>ὑφὲν</gr>] <i>Figura, cum duae partes orationis</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0984-L010",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0984",
+      "seg_line": 10,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Arusp. Resp. 4 Videbam illud scelus tam importunum, audaciam tam",
+      "note": null,
+      "options": {
+        "A": "Arusp. Resp. 4 Videbam illud scelus tam importunum, audaciam tam",
+        "B": "Arusp. Resp. 4 Videbam illud scelus tam importunum, <sic corr=\"audaciam\">audaciiam</sic> tam"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0984-L054",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0984",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "mane quanto angori quantaeque inuidiae fuit Apul. Apol. p. 451. <i>Flo-</i>",
+      "note": null,
+      "options": {
+        "A": "mane quanto angori quantaeque inuidiae fuit Apul. Apol. p. 451. <i>Flo-</i>",
+        "B": "mane quanto angori quantaeque inuidiae fuit Apul. Apol. p. 451. <i>Fla-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0984-L104",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0984",
+      "seg_line": 104,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Clar. Orat. 125 c. 33 Damnum enim illius immaturo interitu res Ro-",
+      "note": null,
+      "options": {
+        "A": "Clar. Orat. 125 c. 33 Damnum enim illius immaturo interitu res Ro-",
+        "B": "Clar. Orat. 125 c. 33 <sic corr=\"Damnum\">Damaum</sic> enim illius immaturo interitu res Ro-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v2c0630-L014",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0630",
+      "seg_line": 14,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>Sunt enim re vera</i> Sacra <i>posteriori parte</i> Februarii <i>celebrari solita, quod</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>Sunt enim re vera</i> Sacra <i>posteriori parte</i> Februarii <i>celebrari solita, quod</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0716-L006",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0716",
+      "seg_line": 6,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "dia pacta sit. <i>Conf.</i> Id. 2, 97 <i>extr.</i> Suet. Iul. c. 25. Censendi",
+      "note": null,
+      "options": {
+        "agreed_ok": "dia pacta sit. <i>Conf.</i> Id. 2, 97 <i>extr.</i> Suet. Iul. c. 25. Censendi",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0805-L019",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0805",
+      "seg_line": 19,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "rem scrupulosissime requirant saltationis ac musicae artis studiosi.",
+      "note": null,
+      "options": {
+        "agreed_ok": "rem scrupulosissime requirant saltationis ac musicae artis studiosi.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0611-L025",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0611",
+      "seg_line": 25,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>verit</i> Seruius <i>ad</i> Aen. 3, 326 Liber, qui dierum habet computationem,",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>verit</i> Seruius <i>ad</i> Aen. 3, 326 Liber, qui dierum habet computationem,",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0864-L067",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0864",
+      "seg_line": 67,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>habitamus.</i> Columel. 1, 6 Villico iuxta ianuam fiat habitatio. <i>Pro</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>habitamus.</i> Columel. 1, 6 Villico iuxta ianuam fiat habitatio. <i>Pro</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0799-L046",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0799",
+      "seg_line": 46,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>nius centum rursus legit ex multitudine plebeia, qui</i> Minorum Gentium",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>nius centum rursus legit ex multitudine plebeia, qui</i> Minorum Gentium",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0940-L018",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0940",
+      "seg_line": 18,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "surgens. <i>Add.</i> Auien. Phaenom. 396.",
+      "note": null,
+      "options": {
+        "agreed_ok": "surgens. <i>Add.</i> Auien. Phaenom. 396.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0805-L091",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0805",
+      "seg_line": 91,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<hw>GESTATORIVS</hw>, a, um. Adi. [<gr>φορηματικὸς</gr>] Sella gestato-",
+      "note": null,
+      "options": {
+        "agreed_ok": "<hw>GESTATORIVS</hw>, a, um. Adi. [<gr>φορηματικὸς</gr>] Sella gestato-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v2c0660-L073",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v2c0660",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "120. <i>vid.</i> CANORVS. Adhibere fides epulis Quinctil. 1, 10. As-",
+      "note": null,
+      "options": {
+        "A": "120. <i>vid.</i> CANORVS. Adhibere fides epulis Quinctil. 1, 10. Af-",
+        "B": "120. <i>vid.</i> CANORVS. Adhibere fides epulis Quinctil. 1, 10. As-"
+      },
+      "line_num": 73,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v2c0722-L075",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v2c0722",
+      "seg_line": 75,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>FORTIFĬCO</hw>, āre. [<gr>κρατύνω, διισχυρίζω</gr>] <i>Affertur.</i> Plauti For-",
+      "note": null,
+      "options": {
+        "A": "<hw>FORTIFĬCO</hw>, āre. [<gr>κρατύνω, διισχυρίζω</gr>] <i>Affertur.</i> Plauti For-",
+        "B": "<hw>FORTIFĬCO</hw>, āre. [<gr>κρατύνω, διαχυρίζω</gr>] <i>Affertur.</i> Plauti For-"
+      },
+      "line_num": 75,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v2c0617-L009",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v2c0617",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>FAVCES</hw>, ium. f. <i>Pl.</i> [<gr>λάριγξ, ἀσφάραγος</gr>] <i>Superior pars gulae,</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>FAVCES</hw>, ium. f. <i>Pl.</i> [<gr>λάριγξ, ἀσφάραγος</gr>] <i>Superior pars gulae,</i>",
+        "B": "<hw>FAVCES</hw>, ium. f. <i>Pl.</i> [<gr>λάρυγξ, ἀσφάραγος</gr>] <i>Superior pars gulae,</i>"
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v2c0940-L025#s1",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v2c0940",
+      "seg_line": 25,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "Ouid. Epist. 14, 1.",
+      "note": null,
+      "options": {
+        "A": "<i>Ouid. Epist. 14, 1.</i>",
+        "B": "Ouid. Epist. 14, 1."
+      },
+      "line_num": 25,
+      "corrected_text": null,
+      "card_id": "smps2-v2c0940-L025",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>Ouid. Epist. 14, 1. Fabulam totam dedimus in</i> Aegyptus.",
+        "B": "Ouid. Epist. 14, 1. <i>Fabulam totam dedimus in Aegyptus.</i>"
+      },
+      "assembled_line": "Ouid. Epist. 14, 1. Fabulam totam dedimus in Aegyptus."
+    },
+    {
+      "id": "smps2-v2c0940-L025#s2",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v2c0940",
+      "seg_line": 25,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>Aegyptus.</i>",
+      "note": null,
+      "options": {
+        "A": "Aegyptus.",
+        "B": "<i>Aegyptus.</i>"
+      },
+      "line_num": 25,
+      "corrected_text": null,
+      "card_id": "smps2-v2c0940-L025",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>Ouid. Epist. 14, 1. Fabulam totam dedimus in</i> Aegyptus.",
+        "B": "Ouid. Epist. 14, 1. <i>Fabulam totam dedimus in Aegyptus.</i>"
+      },
+      "assembled_line": "Ouid. Epist. 14, 1. Fabulam totam dedimus in Aegyptus."
+    },
+    {
+      "id": "smps3-v2c0938-L001",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v2c0938",
+      "seg_line": 1,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "12, 215 Ecce canunt Hymenaeon, et ignibus atria fumant. <i>Et ex</i>",
+      "note": null,
+      "options": {
+        "A": "12, 215 Ecce canunt Hymenaeon, et ignibus atria fumant. <i>Et</i> ex",
+        "B": "12, 215 Ecce canunt Hymenaeon, et ignibus atria fumant. <i>Et ex</i>"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v2c0732-L095",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v2c0732",
+      "seg_line": 95,
+      "tier": "S4",
+      "choice": "A",
+      "chosen_text": "<i>(in prouincia, ipse decedens)</i> dicerent iniqui, non me plane post an-",
+      "note": null,
+      "options": {
+        "A": "<i>(in prouincia, ipse decedens)</i> dicerent iniqui, non me plane post an-",
+        "B": "(<i>in prouincia, ipse decedens</i>) dicerent iniqui, non me plane post an-"
+      },
+      "line_num": 95,
+      "corrected_text": null
+    }
+  ]
+}
