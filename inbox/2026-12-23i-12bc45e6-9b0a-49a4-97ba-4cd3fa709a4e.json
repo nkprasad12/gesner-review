@@ -1,0 +1,665 @@
+{
+  "packet": "2026-12-23i",
+  "submission": "12bc45e6-9b0a-49a4-97ba-4cd3fa709a4e",
+  "exported_at": "2026-12-23T19:19:31.382Z",
+  "answered_count": 38,
+  "answered_cards": 35,
+  "total_cards": 35,
+  "total_items": 38,
+  "answers": [
+    {
+      "id": "v4c1055-s0-mhw-H-v5-UITILITIGATOR",
+      "kind": "s0_flag",
+      "group": "g1_s0_flags",
+      "column": "v4c1055",
+      "seg_line": 46,
+      "tier": "S0",
+      "choice": "false_alarm",
+      "chosen_text": "Text is fine",
+      "note": null,
+      "options": {
+        "real_error": "Add the missing <hw>",
+        "false_alarm": "Text is fine"
+      }
+    },
+    {
+      "id": "hq-v4c1055-L045",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v4c1055",
+      "seg_line": 45,
+      "tier": "S0",
+      "choice": "B",
+      "chosen_text": "<hw>VITILITIGĀTOR</hw>, ōris. m. [<gr>συκοφαντης</gr>] <i>Quasi dicas, Vitiosus</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>VITILIGATOR</hw>, ōris. m. [<gr>συκοφαντης</gr>] <i>Quasi dicas, Vitiosus</i>",
+        "B": "<hw>VITILITIGĀTOR</hw>, ōris. m. [<gr>συκοφαντης</gr>] <i>Quasi dicas, Vitiosus</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1029-L049#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1029",
+      "seg_line": 49,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "ĭcis.",
+      "note": null,
+      "options": {
+        "A": "ïcis.",
+        "B": "ĭcis."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c1029-L049",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>VINDEX</hw>, ïcis. c. [<gr>ἔκδικος, τιμωρὸς, ἀμυνίας, ἀμύντωρ</gr>] <i>Vltor</i>",
+        "B": "<hw>VINDEX</hw>, ĭcis. c. [<gr>ἔνδικος, τιμωρὸς, ἀμυνίας, ἀμύντωρ</gr>] <i>Vltor</i>"
+      },
+      "assembled_line": "VINDEX, ĭcis. c. [ἔκδικος, τιμωρὸς, ἀμυνίας, ἀμύντωρ] Vltor"
+    },
+    {
+      "id": "hq-v4c1029-L049#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1029",
+      "seg_line": 49,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "[<gr>ἔκδικος,</gr>",
+      "note": null,
+      "options": {
+        "A": "[<gr>ἔκδικος,</gr>",
+        "B": "[<gr>ἔνδικος,</gr>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c1029-L049",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>VINDEX</hw>, ïcis. c. [<gr>ἔκδικος, τιμωρὸς, ἀμυνίας, ἀμύντωρ</gr>] <i>Vltor</i>",
+        "B": "<hw>VINDEX</hw>, ĭcis. c. [<gr>ἔνδικος, τιμωρὸς, ἀμυνίας, ἀμύντωρ</gr>] <i>Vltor</i>"
+      },
+      "assembled_line": "VINDEX, ĭcis. c. [ἔκδικος, τιμωρὸς, ἀμυνίας, ἀμύντωρ] Vltor"
+    },
+    {
+      "id": "hq-v4c1035-L011",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1035",
+      "seg_line": 11,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "bere permisit Probus Eutrop. 9, 11. Infestantur vineta Austris et",
+      "note": null,
+      "options": {
+        "A": "bere permisit Probus Eutrop. 9, 11. Infestantur vineta Austris et",
+        "B": "bere permisit Probus Eutrop. 9, 17. Infestantur vineta Austris et"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1035-L081",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1035",
+      "seg_line": 81,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<i>bona esset. Sed Festus et Nonius ad elementum</i> V <i>eam aperte referunt.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>bona esset. Sed Festus et Nonius ad elementum</i> V <i>eam aperte referunt.</i>",
+        "B": "<i>bona esset.</i> Sed Festus et Nonius ad elementum v eam aperte referunt:"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1060-L049#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1060",
+      "seg_line": 49,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "Sol.",
+      "note": null,
+      "options": {
+        "A": "<i>Sol.</i>",
+        "B": "Sol."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c1060-L049",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>ad Sol.</i> p. <sic corr=\"770b\">7706</sic>. 77. Plin. 12, 19 Contra reuehunt vitrea, et ahe-",
+        "B": "<i>ad</i> Sol. p. 7706. 77. Plin. 12, 19 Contra reuehunt vitrea, et ahe-"
+      },
+      "assembled_line": "ad Sol. p. 7706. 77. Plin. 12, 19 Contra reuehunt vitrea, et ahe-"
+    },
+    {
+      "id": "hq-v4c1060-L049#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1060",
+      "seg_line": 49,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "7706.",
+      "note": null,
+      "options": {
+        "A": "<sic corr=\"770b\">7706</sic>.",
+        "B": "7706."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c1060-L049",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>ad Sol.</i> p. <sic corr=\"770b\">7706</sic>. 77. Plin. 12, 19 Contra reuehunt vitrea, et ahe-",
+        "B": "<i>ad</i> Sol. p. 7706. 77. Plin. 12, 19 Contra reuehunt vitrea, et ahe-"
+      },
+      "assembled_line": "ad Sol. p. 7706. 77. Plin. 12, 19 Contra reuehunt vitrea, et ahe-"
+    },
+    {
+      "id": "hq-v4c1046-L089",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1046",
+      "seg_line": 89,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>odore vini, ap.</i> Plin. 14, 20 s. 25 <i>et</i> 17, 9 s. 6. <i>Sed iam monuimus, omnis</i>",
+      "note": null,
+      "options": {
+        "A": "<i>odore vini, ap.</i> Plin. 14, 20 s. 25 <i>et</i> 17, 9 s. 6. <i>Sed iam monuimus, omnis</i>",
+        "B": "<i>odore vini, ap.</i> Plin. 14, 26 s. 25 <i>et</i> 17, 9 s. 6. <i>Sed iam monuimus, omnis</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1049-L046",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1049",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "suas Quinct. 1, 2. Ouid. ex Pont. 3, 6, 24. Torpent infractae ad",
+        "B": "suas Quinct. 1, 12. Ouid. ex Pont. 3, 6, 24. Torpent infractae ad"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1077-L059",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1077",
+      "seg_line": 59,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "8, 5 Vncus impactus est fugitiuo illi, qui in C. Marii nomen inuaserat.",
+        "B": "1, 5 Vncus impactus est fugitiuo illi, qui in C. Marii nomen inuaserat."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1084-L100",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1084",
+      "seg_line": 100,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Prol. 19 Hic postquam hunc emit, dedit <sic corr=\"eum\">cum</sic> huic nato suo peculiari,",
+      "note": "valid corr?",
+      "options": {
+        "A": "Prol. 19 Hic postquam hunc emit, dedit eum huic nato suo peculiari,",
+        "B": "Prol. 19 Hic postquam hunc emit, dedit <sic corr=\"eum\">cum</sic> huic nato suo peculiari,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1030-L036",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1030",
+      "seg_line": 36,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "pecuniae aut aestimationis, quam amittat, ni sua sit hereditas, de qua",
+      "note": null,
+      "options": {
+        "A": "pecuniae aut aestimationis, quam amittat, ni sua <sic corr=\"sit\">fit</sic> hereditas, de qua",
+        "B": "pecuniae aut aestimationis, quam amittat, ni sua sit hereditas, de qua"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1032-L023",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1032",
+      "seg_line": 23,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "rum, vt ex itinere deflectat ad te. Si voles vindicta liberare, quos",
+      "note": null,
+      "options": {
+        "A": "rum, vt ex itinere deflectat ad te. Si voles vindicta liberare, quos",
+        "B": "rum, vt ex itinere deflectat ad te. Si voles vindicta lib<gap reason=\"damage\"/>are, quos"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1035-L002",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1035",
+      "seg_line": 2,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "agrum vineis vestire. <i>conf.</i> ib. c. 20. Cic. de Nat. Deor. 2, 67 c. 66",
+        "B": "agrum vineis vestire. <i>conf.</i> ib. c. 20. Cic. de Nat. Deor. 2, 167 c. 66"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1037-L085",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1037",
+      "seg_line": 85,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Quod non modo in puero siue adolescente, sed etiam in viro admira-",
+      "note": null,
+      "options": {
+        "A": "Quod non modo in puero siue adolescente, sed etiam in viro admira-",
+        "B": "Quod no<gap reason=\"damage\"/> modo in puero siue adolescente, sed etiam in viro admira-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1043-L054",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1043",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>VIRIATI[?]NVS</hw>, a, um. Adi. <i>Vt,</i> Viriatinum bellum Sueton.",
+        "B": "<hw>VIRIATĪNVS</hw>, a, um. Adi. <i>Vt,</i> Viriatinum bellum Sueton."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1049-L086",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1049",
+      "seg_line": 86,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "hac lege tenetur, et tertia parte bonorum multatur, et infamis sit.",
+      "note": null,
+      "options": {
+        "A": "hac lege tenetur, et tertia parte bonorum multatur, et infamis sit.",
+        "B": "hac lege tenetur, et tertia parte bonorum multatur, et infamis fit."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1057-L097",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1057",
+      "seg_line": 97,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>Verba:</i> Absterrere animum vitiis Hor. Serm. 1, 4, 129. Cic. Verr.",
+      "note": null,
+      "options": {
+        "A": "<i>Verba:</i> Absterrere animum vitiis Hor. Serm. 1, 4, 129. Cic. Verr.",
+        "B": "<i>Verba:</i> Absterrere animum <sic corr=\"vitiis\">witiis</sic> Hor. Serm. 1, 4, 129. Cic. Verr."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1061-L050",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1061",
+      "seg_line": 50,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>VITVLĪNVS</hw>, a, um. Adi. [<gr>μοσχιναῖος</gr>] <i>Quod ex vitulo est: vt</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>VITVLĪNVS</hw>, a, um. Adi. [<gr>μοσχιναῖος</gr>] <i>Quod ex vitulo est: vt</i>",
+        "B": "<hw>VITVLĬNVS</hw>, a, um. Adi. [<gr>μοσχιναῖος</gr>] <i>Quod ex vitulo est: vt</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1061-L068",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1061",
+      "seg_line": 68,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>VITVNVS</hw>, <i>et</i> <hw type=\"alt\">VITVMNVS</hw>, i. m. [<gr>Ζεόδωρος</gr>] <i>Deus, qui cre-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>VITVNVS</hw>, <i>et</i> <hw type=\"alt\">VITVMNVS</hw>, i. m. [<gr>Ζεόδωρος</gr>] <i>Deus, qui cre-</i>",
+        "B": "<hw>VITVNVS</hw>, <i>et</i> <hw type=\"alt\">VITVMNVS</hw>, i. m. [<gr>Ζείδωρος</gr>] <i>Deus, qui cre-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1069-L096",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1069",
+      "seg_line": 96,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>VLTERIVS</hw>. Adu. [<gr><sic corr=\"ἀντιπέρας\">ἐντιπέρας</sic>, προσωτέρω</gr>] Ouid. Met. 2, 875",
+      "note": "unsure about corr",
+      "options": {
+        "A": "<hw>VLTERIVS</hw>. Adu: [<gr>ἐντιπέρως, προσωτέρω</gr>] Ouid. Met. 2, 875",
+        "B": "<hw>VLTERIVS</hw>. Adu. [<gr><sic corr=\"ἀντιπέρας\">ἐντιπέρας</sic>, προσωτέρω</gr>] Ouid. Met. 2, 875"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1077-L030",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1077",
+      "seg_line": 30,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "mo vetita versura. <i>Vid. Graeu. ad</i> Cic. Att. 1, 12 p. 63. Stips vn-",
+      "note": null,
+      "options": {
+        "A": "mo vetita versura. <i>Vid. <sic corr=\"Graeu.\">Gracu.</sic> ad</i> Cic. Att. 1, 12 p. 63. Stips vn-",
+        "B": "mo vetita versura. <i>Vid. Graeu. ad</i> Cic. Att. 1, 12 p. 63. Stips vn-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v4c1060-L013",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1060",
+      "seg_line": 13,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "res herbam vitrum vocant. <i>Hinc apud</i> Caes. Bell. Gall. 5, 14 <i>scribi-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "res herbam vitrum vocant. <i>Hinc apud</i> Caes. Bell. Gall. 5, 14 <i>scribi-</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1055-L043",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1055",
+      "seg_line": 43,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<hw>VITILENA</hw>, ae. f. <i>i. lena vitiosa.</i> Corrumpit mulierem male-",
+      "note": null,
+      "options": {
+        "agreed_ok": "<hw>VITILENA</hw>, ae. f. <i>i. lena vitiosa.</i> Corrumpit mulierem male-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1055-L080",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1055",
+      "seg_line": 80,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<hw>VITĬLIS</hw>, e. Adi. [<gr>ἑλικτὸς</gr>] <i>Quidquid</i> viendo <i>factum, aut ple-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<hw>VITĬLIS</hw>, e. Adi. [<gr>ἑλικτὸς</gr>] <i>Quidquid</i> viendo <i>factum, aut ple-</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1083-L045",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1083",
+      "seg_line": 45,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "nascitur. <i>Vid. totum <sic corr=\"caput\">eaput</sic>.</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "nascitur. <i>Vid. totum <sic corr=\"caput\">eaput</sic>.</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1035-L034",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1035",
+      "seg_line": 34,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "quam vigilantium, siccorum, sanorum. Idem de Lege Agrar. 1, 1",
+      "note": null,
+      "options": {
+        "agreed_ok": "quam vigilantium, siccorum, sanorum. Idem de Lege Agrar. 1, 1",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1037-L061",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1037",
+      "seg_line": 61,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<hw>VIPERĀLIS</hw>, e. Adi. <i>Vt,</i> Herba viperalis Apul. de Herb. c. 89.",
+      "note": null,
+      "options": {
+        "agreed_ok": "<hw>VIPERĀLIS</hw>, e. Adi. <i>Vt,</i> Herba viperalis Apul. de Herb. c. 89.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1061-L012",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1061",
+      "seg_line": 12,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "546. ¶ 2 Vitula, <i>etiam Dea hilaritatis praeses.</i> Macrob.",
+      "note": null,
+      "options": {
+        "agreed_ok": "546. ¶ 2 Vitula, <i>etiam Dea hilaritatis praeses.</i> Macrob.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1046-L007",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1046",
+      "seg_line": 7,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>incensam esse. Tale est</i> Horat. Sat. 2, 1, 72 Quin vbi se a vulgo et sce-",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>incensam esse. Tale est</i> Horat. Sat. 2, 1, 72 Quin vbi se a vulgo et sce-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v4c1072-L031",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c1072",
+      "seg_line": 31,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Certent et cygnis vlulae, sit Tityrus Orpheus. Plin. 10, 12 Vncos",
+      "note": null,
+      "options": {
+        "A": "Certent et cygnis vlulae, sit Tityrus Orpheus. Plin. 10, 12 Vncos",
+        "B": "Certent et cygnis vlulae, fit Tityrus Orpheus. Plin. 10, 12 Vncos"
+      },
+      "line_num": 29,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c1072-L084",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c1072",
+      "seg_line": 84,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<i>Diphthongum Gen. et Dat.</i> Vlyssã <i>vel</i> Vlyssi, <i>trium Syllabarum. Est et</i>",
+        "B": "<i>Diphthongum Gen. et Dat.</i> Vlysseî <i>vel</i> Vlyssi, <i>trium Syllabarum. Est et</i>"
+      },
+      "line_num": 81,
+      "corrected_text": "is it greek?"
+    },
+    {
+      "id": "smps1-v4c1034-L026#s1",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c1034",
+      "seg_line": 26,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>causa,</i>",
+      "note": null,
+      "options": {
+        "A": "<i>causa,</i>",
+        "B": "<i>caussa</i>,"
+      },
+      "line_num": 26,
+      "corrected_text": null,
+      "card_id": "smps1-v4c1034-L026",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "Illutos <i>quibus aqua non est affusa lorae faciendae causa,</i> Id. 147. Cal-",
+        "B": "Illutos <i>quibus aqua non est affusa lorae faciendae caussa</i>, Id. 147. Cál-"
+      },
+      "assembled_line": "Illutos quibus aqua non est affusa lorae faciendae causa, Id. 147. Cal-"
+    },
+    {
+      "id": "smps1-v4c1034-L026#s2",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c1034",
+      "seg_line": 26,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Cal-",
+      "note": null,
+      "options": {
+        "A": "Cal-",
+        "B": "Cál-"
+      },
+      "line_num": 26,
+      "corrected_text": null,
+      "card_id": "smps1-v4c1034-L026",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "Illutos <i>quibus aqua non est affusa lorae faciendae causa,</i> Id. 147. Cal-",
+        "B": "Illutos <i>quibus aqua non est affusa lorae faciendae caussa</i>, Id. 147. Cál-"
+      },
+      "assembled_line": "Illutos quibus aqua non est affusa lorae faciendae causa, Id. 147. Cal-"
+    },
+    {
+      "id": "smps2-v4c1078-L103",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c1078",
+      "seg_line": 103,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "Nilus bello vndans Idem Georg. 3, 28. Seruius, quasi non vndas, sed",
+      "note": null,
+      "options": {
+        "A": "Nilus bello vndans Idem Georg. 3, 28. Seruius, <i>quasi non vndas, sed</i>",
+        "B": "Nilus bello vndans Idem Georg. 3, 28. Seruius, quasi non vndas, sed"
+      },
+      "line_num": 103,
+      "corrected_text": null
+    },
+    {
+      "id": "smps3-v4c1064-L105",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v4c1064",
+      "seg_line": 105,
+      "tier": "S3",
+      "choice": "A",
+      "chosen_text": "<i>rant.</i> Resecare ad viuum Cic. de Amicit. 18. <i>Vid.</i> AD Praeposit.",
+      "note": null,
+      "options": {
+        "A": "<i>rant.</i> Resecare ad viuum Cic. de Amicit. 18. <i>Vid.</i> AD Praeposit.",
+        "B": "<i>rant.</i> Resecare ad viuum Cic. de Amicit. 18. <i>Vid.</i> AD <i>Praeposit.</i>"
+      },
+      "line_num": 105,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v4c1062-L048",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v4c1062",
+      "seg_line": 48,
+      "tier": "S4",
+      "choice": "B",
+      "chosen_text": "<hw>VIVERRARIVM</hw>, i. n. Gloss. Gr. Lat. <gr>γαλεάγρα</gr>, Viuerrarium,",
+      "note": null,
+      "options": {
+        "A": "<hw>VIVERRARIVM</hw>, i. n. Gloss. Gr. Lat. <gr>γαλεάγρα,</gr> Viuerrarium,",
+        "B": "<hw>VIVERRARIVM</hw>, i. n. Gloss. Gr. Lat. <gr>γαλεάγρα</gr>, Viuerrarium,"
+      },
+      "line_num": 46,
+      "corrected_text": null
+    }
+  ]
+}
