@@ -1,0 +1,780 @@
+{
+  "packet": "2026-12-23d",
+  "submission": "318d99c9-5e52-4f19-9745-4c2f38abc23c",
+  "exported_at": "2026-12-23T15:33:58.791Z",
+  "answered_count": 43,
+  "answered_cards": 38,
+  "total_cards": 38,
+  "total_items": 43,
+  "answers": [
+    {
+      "id": "v2c0332-s0-mhw-ALL-ELECTA",
+      "kind": "s0_flag",
+      "group": "g1_s0_flags",
+      "column": "v2c0332",
+      "seg_line": 1,
+      "tier": "S0",
+      "choice": "false_alarm",
+      "chosen_text": "Text is fine",
+      "note": null,
+      "options": {
+        "real_error": "Add the missing <hw>",
+        "false_alarm": "Text is fine"
+      }
+    },
+    {
+      "id": "v2c0395-s0-mhw-H-v5-ERCTUMCITUM",
+      "kind": "s0_flag",
+      "group": "g1_s0_flags",
+      "column": "v2c0395",
+      "seg_line": 64,
+      "tier": "S0",
+      "choice": "real_error",
+      "chosen_text": "Add the missing <hw>",
+      "note": null,
+      "options": {
+        "real_error": "Add the missing <hw>",
+        "false_alarm": "Text is fine"
+      }
+    },
+    {
+      "id": "hq-v2c0163-L051#s1",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v2c0163",
+      "seg_line": 51,
+      "tier": "S0",
+      "choice": "B",
+      "chosen_text": "<hw>DIFFICILITER</hw>.",
+      "note": null,
+      "options": {
+        "A": "<hw><sic corr=\"DIFFICILITER\">DIFFICIL9ITER</sic></hw>.",
+        "B": "<hw>DIFFICILITER</hw>."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0163-L051",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw><sic corr=\"DIFFICILITER\">DIFFICIL9ITER</sic></hw>. Adu. [<gr>δυσχερῶς</gr>] <i>rarius: legitur tamen apud</i>",
+        "B": "<hw>DIFFICILITER</hw>. Adu. [<gr>δυσχερῶς</gr>] <i>rarius : legitur tamen apud</i>"
+      },
+      "assembled_line": "DIFFICILITER. Adu. [δυσχερῶς] rarius: legitur tamen apud"
+    },
+    {
+      "id": "hq-v2c0163-L051#s2",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v2c0163",
+      "seg_line": 51,
+      "tier": "S0",
+      "choice": "A",
+      "chosen_text": "<i>rarius:</i>",
+      "note": null,
+      "options": {
+        "A": "<i>rarius:</i>",
+        "B": "<i>rarius :</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0163-L051",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw><sic corr=\"DIFFICILITER\">DIFFICIL9ITER</sic></hw>. Adu. [<gr>δυσχερῶς</gr>] <i>rarius: legitur tamen apud</i>",
+        "B": "<hw>DIFFICILITER</hw>. Adu. [<gr>δυσχερῶς</gr>] <i>rarius : legitur tamen apud</i>"
+      },
+      "assembled_line": "DIFFICILITER. Adu. [δυσχερῶς] rarius: legitur tamen apud"
+    },
+    {
+      "id": "hq-v2c0332-L081#s1",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v2c0332",
+      "seg_line": 81,
+      "tier": "S0",
+      "choice": "B",
+      "chosen_text": "<hw>ELATEÏA</hw>",
+      "note": null,
+      "options": {
+        "A": "ELATEÏA",
+        "B": "<hw>ELATEÏA</hw>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0332-L081",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "ELATEÏA proles, <i>laudata modo Caenis vocatur, vt et</i> 497.",
+        "B": "<hw>ELATEÏA</hw> proles, <i>laudata modo</i> Caenis <i>vocatur, vt et</i> 497."
+      },
+      "assembled_line": "ELATEÏA proles, laudata modo Caenis vocatur, vt et 497."
+    },
+    {
+      "id": "hq-v2c0332-L081#s2",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v2c0332",
+      "seg_line": 81,
+      "tier": "S0",
+      "choice": "B",
+      "chosen_text": "Caenis",
+      "note": null,
+      "options": {
+        "A": "<i>Caenis</i>",
+        "B": "Caenis"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0332-L081",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "ELATEÏA proles, <i>laudata modo Caenis vocatur, vt et</i> 497.",
+        "B": "<hw>ELATEÏA</hw> proles, <i>laudata modo</i> Caenis <i>vocatur, vt et</i> 497."
+      },
+      "assembled_line": "ELATEÏA proles, laudata modo Caenis vocatur, vt et 497."
+    },
+    {
+      "id": "hq-v2c0395-L064#s1",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v2c0395",
+      "seg_line": 64,
+      "tier": "S0",
+      "choice": "A",
+      "chosen_text": "<hw>ERCTVM CITVM</hw>.",
+      "note": null,
+      "options": {
+        "A": "<hw>ERCTVM CITVM</hw>.",
+        "B": "ERCTVM CITVM."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0395-L064",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>ERCTVM CITVM</hw>. <i>Hanc formulam fuisse in legibus XII tabb. col-</i>",
+        "B": "ERCTVM CITVM. <i>Hanc formulam fuisse in legibus</i> XII tabb. <i>col-</i>"
+      },
+      "assembled_line": "ERCTVM CITVM. Hanc formulam fuisse in legibus XII tabb. col-"
+    },
+    {
+      "id": "hq-v2c0395-L064#s2",
+      "kind": "dispute",
+      "group": "g1_s0_disputes",
+      "column": "v2c0395",
+      "seg_line": 64,
+      "tier": "S0",
+      "choice": "A",
+      "chosen_text": "<i>XII tabb.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>XII tabb.</i>",
+        "B": "XII tabb."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0395-L064",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>ERCTVM CITVM</hw>. <i>Hanc formulam fuisse in legibus XII tabb. col-</i>",
+        "B": "ERCTVM CITVM. <i>Hanc formulam fuisse in legibus</i> XII tabb. <i>col-</i>"
+      },
+      "assembled_line": "ERCTVM CITVM. Hanc formulam fuisse in legibus XII tabb. col-"
+    },
+    {
+      "id": "hq-v2c0363-L020#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v2c0363",
+      "seg_line": 20,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Donatum",
+      "note": null,
+      "options": {
+        "A": "<i>Donatum</i>",
+        "B": "Donatum"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0363-L020",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>Donatum in</i> Ter. Andr. 1, 4 <gr>δύο δι’ ἑνὸς</gr>, <i>i. duo per vnum.</i>",
+        "B": "Donatum <i>in</i> Ter. Andr. 1, 4 <gr>δύο δἰ ἑνὸς</gr>, <i>i. duo per vnum.</i>"
+      },
+      "assembled_line": "Donatum in Ter. Andr. 1, 4 δύο δι’ ἑνὸς, i. duo per vnum."
+    },
+    {
+      "id": "hq-v2c0363-L020#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v2c0363",
+      "seg_line": 20,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<gr>δι’</gr>",
+      "note": null,
+      "options": {
+        "A": "<gr>δι’</gr>",
+        "B": "<gr>δἰ</gr>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0363-L020",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>Donatum in</i> Ter. Andr. 1, 4 <gr>δύο δι’ ἑνὸς</gr>, <i>i. duo per vnum.</i>",
+        "B": "Donatum <i>in</i> Ter. Andr. 1, 4 <gr>δύο δἰ ἑνὸς</gr>, <i>i. duo per vnum.</i>"
+      },
+      "assembled_line": "Donatum in Ter. Andr. 1, 4 δύο δι’ ἑνὸς, i. duo per vnum."
+    },
+    {
+      "id": "hq-v2c0469-L091#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v2c0469",
+      "seg_line": 91,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>Schol. philol. ad Instit. p. 40.</i>",
+      "note": null,
+      "options": {
+        "A": "Schol. philol. ad Instit. p. 40.",
+        "B": "<i>Schol. philol. ad Instit. p. 40.</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0469-L091",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "Schol. philol. ad Instit. p. 40. <i>et Ritter. ad lib. nouellar. Theod. 1, 1 p. 7 a.</i>",
+        "B": "<i>Schol. philol. ad Instit. p. 40. et</i> Ritter. <i>ad lib. nouellar. Theod. 1, 1 p. 7 a.</i>"
+      },
+      "assembled_line": "Schol. philol. ad Instit. p. 40. et Ritter. ad lib. nouellar. Theod. 1, 1 p. 7 a."
+    },
+    {
+      "id": "hq-v2c0469-L091#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v2c0469",
+      "seg_line": 91,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<i>Ritter.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Ritter.</i>",
+        "B": "Ritter."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v2c0469-L091",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "Schol. philol. ad Instit. p. 40. <i>et Ritter. ad lib. nouellar. Theod. 1, 1 p. 7 a.</i>",
+        "B": "<i>Schol. philol. ad Instit. p. 40. et</i> Ritter. <i>ad lib. nouellar. Theod. 1, 1 p. 7 a.</i>"
+      },
+      "assembled_line": "Schol. philol. ad Instit. p. 40. et Ritter. ad lib. nouellar. Theod. 1, 1 p. 7 a."
+    },
+    {
+      "id": "hq-v2c0163-L085",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0163",
+      "seg_line": 85,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Q. Frat. 1, 1 Vt rem posse confici non diffiderem. Idem Acad. 4,",
+      "note": null,
+      "options": {
+        "A": "Q. Fratr. 1, 1 Vt rem posse confici non diffiderem. Idem Acad. 4,",
+        "B": "Q. Frat. 1, 1 Vt rem posse confici non diffiderem. Idem Acad. 4,"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0229-L074",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0229",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "diuitiae Lucret. 5, 1117. Improbae Hor. Carm. 3, 24, 163. <i>improbi-</i>",
+      "note": null,
+      "options": {
+        "A": "diuitiae Lucret. 5, 1117. Improbae Hor. Carm. 3, 24, 63. <i>improbi-</i>",
+        "B": "diuitiae Lucret. 5, 1117. Improbae Hor. Carm. 3, 24, 163. <i>improbi-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0131-L096",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0131",
+      "seg_line": 96,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DEVĪTO</hw>, āre. [<gr>φυλάττομαι, ἐξίσταμαι, παραιτέομαι</gr>] <i>Declinare,</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DEVĪTO</hw>, āre. [<gr>φυλάττομαι, ἐξίσταμαι, <sic corr=\"παραιτέομαι\">παραιτέυμαι</sic></gr>] <i>Declinare,</i>",
+        "B": "<hw>DEVĪTO</hw>, āre. [<gr>φυλάττομαι, ἐξίσταμαι, παραιτέομαι</gr>] <i>Declinare,</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0163-L013",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0163",
+      "seg_line": 13,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "difficultas subsequatur. Celsus 2, 1 <i>ad finem</i>, Obesi plerumque acu-",
+      "note": null,
+      "options": {
+        "A": "difficultas subsequatur. Celsus 2, 1 <i>ad finem</i>, Obesi plerumque acu-",
+        "B": "difficultas subsequatur. Celsus 2, 1 <i>ad finem</i>, Obesi plerunque acu-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0173-L014",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0173",
+      "seg_line": 14,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DIIVDICATVS</hw>, a, um. Partic. [<gr>διαδικασθεὶς</gr>] Cic. in Partit.",
+      "note": null,
+      "options": {
+        "A": "<hw>DIIVDICATVS</hw>, a, um. Partic. [<gr>διαδικασθεὶς</gr>] Cic. in Partit.",
+        "B": "<hw>DIIVDICATVS</hw>, a, um. Partic. [<gr>διαδικαθεὶς</gr>] Cic. in Partit."
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0173-L019",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0173",
+      "seg_line": 19,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DIIVDICATIO</hw>, ōnis. f. [<gr>διάγνωσις</gr>] Cic. de Legib. 1, 56 c. 21",
+      "note": null,
+      "options": {
+        "A": "<hw>DIIVDICATIO</hw>, ōnis. f. [<gr>διάγνωσις</gr>] Cic. de Legib. 1, 56 c. 21",
+        "B": "<hw><sic corr=\"DIIVDICATIO\">DIIV'DICATIO</sic></hw>, ōnis. f. [<gr>διάγνωσις</gr>] Cic. de Legib. 1, 56 c. 21"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0173-L038",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0173",
+      "seg_line": 38,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DILĀBOR</hw>, apsus sum, ābi. Dep. [<gr>διολισθαίνω</gr>] <i>Diffugere, discedere</i>,",
+      "note": null,
+      "options": {
+        "A": "<hw>DILĀBOR</hw>, apsus sum, ābi. Dep. [<gr>διολισθαίνω</gr>] <i>Diffugere, discedere</i>,",
+        "B": "<hw>DILĀBOR</hw>, apsus sum, ābi. Dep. [<gr>διολιθαίνω</gr>] <i>Diffugere, discedere,</i>"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0173-L054",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0173",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DILABENS</hw>, entis. Partic. [<gr>διολισθαίνων</gr>] Hor. Od. 29, 34 Nunc",
+      "note": null,
+      "options": {
+        "A": "<hw>DILABENS</hw>, entis. Partic. [<gr>διολισθαίνων</gr>] Hor. Od. 29, 34 Nunc",
+        "B": "<hw>DILABENS</hw>, entis. Partic. [<gr>διολιθαίνων</gr>] Hor. Od. 29, 34 Nunc"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0173-L057",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0173",
+      "seg_line": 57,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DILAPSVS</hw>, a, um. Partic. [<gr>διολισθηκὼς</gr>] <i>Vt</i>, Dilapsus rapide",
+      "note": null,
+      "options": {
+        "A": "<hw>DILAPSVS</hw>, a, um. Partic. [<gr>διολιθηκὼς</gr>] <i>Vt</i>, Dilapsus rapide",
+        "B": "<hw>DILAPSVS</hw>, a, um. Partic. [<gr>διολισθηκὼς</gr>] <i>Vt</i>, Dilapsus rapide"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0173-L069",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0173",
+      "seg_line": 69,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DILABĬDVS</hw>, a, um. Adi. [<gr>ὀλισθηρὸς</gr>] <i>Quod facile diffluit, di-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DILABĬDVS</hw>, a, um. Adi. [<gr>ὀλισθηρὸς</gr>] <i>Quod facile diffluit, di-</i>",
+        "B": "<hw>DILABĬDVS</hw>, a, um. Adi. [<gr>ὀλιθηρὸς</gr>] <i>Quod facile diffluit, di-</i>"
+      },
+      "ligature_hint": "σθ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0186-L077",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0186",
+      "seg_line": 77,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "chum illud suum aperiat, et reseret claustra testarum. <i>Nempe</i> Dipty-",
+      "note": null,
+      "options": {
+        "A": "chum illud suum aperiat, et reseret claustra testarum. <i>Nempe</i> Dipty-",
+        "B": "chum illud suum aperiat, et referet claustra testarum. <i>Nempe</i> Dipty-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0243-L094",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0243",
+      "seg_line": 94,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>i. medicamentum soporiferum.</i> Hor. Serm. 1, 1, 2",
+      "note": null,
+      "options": {
+        "A": "<i>i. medicamentum soporiferum.</i> Hor. Serm. 1, 1, 2",
+        "B": "<i>i. medic<gap reason=\"damage\"/>entum soporiferum.</i> Hor. Serm. 1, 1, 2"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0243-L096",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0243",
+      "seg_line": 96,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Seu ratio dederit, seu sors obiecerit, illa",
+      "note": null,
+      "options": {
+        "A": "Seu ratio dederit, seu sors obiecerit, illa",
+        "B": "Seu ratio dederit, seu fors obiecerit, illa"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0268-L007",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0268",
+      "seg_line": 7,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DORMĪTO</hw>, āre. [<gr>ὑπνώττω</gr>] <i>Leuiter dormio.</i> Cic. Att. 2, 16",
+      "note": null,
+      "options": {
+        "A": "<hw>DORMĪTO</hw>, āre. [<gr>ὑπνώττω</gr>] <i>Leuiter dormio.</i> Cic. Att. 2, 16",
+        "B": "<hw>DORMĪTO</hw>, āre. [<gr>ὑπνάττω</gr>] <i>Leuiter dormio.</i> Cic. Att. 2, 16"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0287-L088",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0287",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>Haec, inquam, nescio vnde adferat. Addit</i> Tertull. ad vxor. 2, 8 s.",
+      "note": null,
+      "options": {
+        "A": "<i>Haec, inquam, nescio vnde adferat. Addit</i> Tertull. ad vxor. 2, 8 f.",
+        "B": "<i>Haec, inquam, nescio vnde adferat. Addit</i> Tertull. ad vxor. 2, 8 s."
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0460-L066",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0460",
+      "seg_line": 66,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "exciderunt: beneficia eiusdem cogito Cic. Att. 9, 5. <i>de voluntaria</i>",
+      "note": null,
+      "options": {
+        "A": "exciderunt: beneficia eiusdem cogito Cic. Att. 9, 5. <i>de <sic corr=\"voluntaria\">voluntariæ</sic></i>",
+        "B": "exciderunt: beneficia eiusdem cogito Cic. Att. 9, 5. <i>de voluntaria</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0460-L067",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0460",
+      "seg_line": 67,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>obliuione.</i> Excidit, <i>Qui memoria labitur.</i> Quinctil. 11, 2, 19 Nam",
+      "note": null,
+      "options": {
+        "A": "<i>obliuione.</i> Excidit, <i><sic corr=\"Qui\">Qut</sic> memoria labitur.</i> Quinctil. 11, 2, 19 Nam",
+        "B": "<i>obliuione.</i> Excidit, <i>Qui memoria labitur.</i> Quinctil. 11, 2, 19 Nam"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v2c0536-L007",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0536",
+      "seg_line": 7,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "20, 1 Expromerent quid sentirent, cum bona venia se auditurum.",
+      "note": null,
+      "options": {
+        "agreed_ok": "20, 1 Expromerent quid sentirent, cum bona venia se auditurum.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0229-L043",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0229",
+      "seg_line": 43,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "ves Propert. 3, 1, 59. Gemma diues Idem 3, 4, 4. Ingenium di-",
+      "note": null,
+      "options": {
+        "agreed_ok": "ves Propert. 3, 1, 59. Gemma diues Idem 3, 4, 4. Ingenium di-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0439-L071",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0439",
+      "seg_line": 71,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<hw>EVTHYMEDES</hw>, is. m. [<gr>Εὐθυμήδης</gr>] Pictor sui temporis non",
+      "note": null,
+      "options": {
+        "agreed_ok": "<hw>EVTHYMEDES</hw>, is. m. [<gr>Εὐθυμήδης</gr>] Pictor sui temporis non",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0522-L064",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0522",
+      "seg_line": 64,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "et aemulationum Id. Tusc. 1, 44. Liu. 1, 25 Consederant vtrin-",
+      "note": null,
+      "options": {
+        "agreed_ok": "et aemulationum Id. Tusc. 1, 44. Liu. 1, 25 Consederant vtrin-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0558-L008",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0558",
+      "seg_line": 8,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "potius, quam Fidem exueret, clamitans. Flore exuitur vitis",
+      "note": null,
+      "options": {
+        "agreed_ok": "potius, quam Fidem exueret, clamitans. Flore exuitur vitis",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0442-L015",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0442",
+      "seg_line": 15,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "4, 3, 4 Verum ex eo nunc misera quem Capit dolorem. Compa-",
+      "note": null,
+      "options": {
+        "agreed_ok": "4, 3, 4 Verum ex eo nunc misera quem Capit dolorem. Compa-",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0439-L093",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0439",
+      "seg_line": 93,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>net haec appellatio, quatenus</i> ¶ 2 <i>fuit cognomen</i> Volumnii,",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>net haec appellatio, quatenus</i> ¶ 2 <i>fuit cognomen</i> Volumnii,",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0268-L025",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0268",
+      "seg_line": 25,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>vt vigilare noctu possit.</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>vt vigilare noctu possit.</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v2c0243-L013",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v2c0243",
+      "seg_line": 13,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "2, 310 — iam Deiphobi dedit ampla Ruinam Vulcano superante",
+      "note": null,
+      "options": {
+        "A": "2, 310 — iam Deiphobi dedit ampla Ruinam Vulcano superante",
+        "B": "2, 310 — iam Deiphobi dedit ampla Ruinam Volcano superante"
+      },
+      "line_num": 13,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v2c0469-L077",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v2c0469",
+      "seg_line": 77,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>EXCOMITE</hw>. Ammian. 14, 7 <i>qui fuit comes. Vid.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>EXCOMITE</hw>. Ammian. 14, 7 <i>qui fuit comes. Vid.</i>",
+        "B": "<hw>EX COMITE</hw>. Ammian. 14, 7 <i>qui fuit comes. Vid.</i>"
+      },
+      "line_num": 77,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v2c0395-L058",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v2c0395",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "ciscundi. <i>Quamquam de hoc non valde pugnauerim, cum</i> secundus <i>a ver-</i>",
+      "note": null,
+      "options": {
+        "A": "ciscundi. <i>Quanquam de hoc non valde pugnauerim, cum</i> secundus <i>a ver-</i>",
+        "B": "ciscundi. <i>Quamquam de hoc non valde pugnauerim, cum</i> secundus <i>a ver-</i>"
+      },
+      "line_num": 58,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v2c0363-L004",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v2c0363",
+      "seg_line": 4,
+      "tier": "S2",
+      "choice": "A",
+      "chosen_text": "<i>Brouckh. ex MS. pro</i> habeat<i>) per quem, tanquam per infundibulum, fun-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>Brouckh. ex MS. pro</i> habeat<i>) per quem, tanquam per infundibulum, fun-</i>",
+        "B": "<i>Brouckh. ex MS. pro</i> habeat) per quem, tanquam per infundibulum, fun-"
+      },
+      "line_num": 4,
+      "corrected_text": null
+    },
+    {
+      "id": "smps3-v2c0588-L049",
+      "kind": "sample_s3",
+      "group": "g5_sampled_decided",
+      "column": "v2c0588",
+      "seg_line": 49,
+      "tier": "S3",
+      "choice": "B",
+      "chosen_text": "Q. Hortensius, cui summam copiam facultatemque dicendi natura lar-",
+      "note": null,
+      "options": {
+        "A": "Q. Hortensius, cüi summam copiam facultatemque dicendi natura lar-",
+        "B": "Q. Hortensius, cui summam copiam facultatemque dicendi natura lar-"
+      },
+      "line_num": 49,
+      "corrected_text": null
+    },
+    {
+      "id": "smps4-v2c0513-L005",
+      "kind": "sample_s4",
+      "group": "g5_sampled_decided",
+      "column": "v2c0513",
+      "seg_line": 5,
+      "tier": "S4",
+      "choice": "A",
+      "chosen_text": "<i>libris legitur</i>, Expallido colore. <i>Editur autem</i> Pallido.",
+      "note": null,
+      "options": {
+        "A": "<i>libris legitur</i>, Expallido colore. <i>Editur autem</i> Pallido.",
+        "B": "<i>libris legitur,</i> Expallido colore. <i>Editur autem</i> Pallido."
+      },
+      "line_num": 5,
+      "corrected_text": null
+    }
+  ]
+}
