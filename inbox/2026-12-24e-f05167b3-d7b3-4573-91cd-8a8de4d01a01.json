@@ -1,0 +1,249 @@
+{
+  "packet": "2026-12-24e",
+  "submission": "f05167b3-d7b3-4573-91cd-8a8de4d01a01",
+  "exported_at": "2026-12-24T04:45:17.950Z",
+  "answered_count": 14,
+  "answered_cards": 14,
+  "total_cards": 14,
+  "total_items": 14,
+  "answers": [
+    {
+      "id": "dots-v1c0030-L048",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v1c0030",
+      "seg_line": 48,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ritas. Poëta absolutissimus Dial. de Orator. c. 5. Plin. 35, 10 s. 36",
+      "note": null,
+      "options": {
+        "A": "ritas. Poëta absolutissimus Dial. de Orator. c. 5. Plin. 35, 10 s. 36",
+        "B": "ritas. Pöëta absolutissimus Dial. de Orator. c. 5. Plin. 35, 10 s. 36"
+      },
+      "line_num": 48,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v1c0366-L024",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v1c0366",
+      "seg_line": 24,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "rum. <i>Beroaldus: Vt,</i> Anteloquia <i>dicuntur praefamina, sic et</i> Ante-",
+      "note": null,
+      "options": {
+        "A": "rum. <i>Beroaldus: Vt,</i> Anteloquia <i>dicuntur praefamina, sic et</i> Ante-",
+        "B": "rum. <i>Beröaldus: Vt,</i> Anteloquia <i>dicuntur praefamina, sic et</i> Ante-"
+      },
+      "line_num": 24,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v1c0945-L048",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v1c0945",
+      "seg_line": 48,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Nona super tremulo genitrix clangore vocabat. Poëta Astron. de",
+      "note": null,
+      "options": {
+        "A": "Nona super tremulo genitrix clangore vocabat. Poëta Astron. de",
+        "B": "Nona super tremulo genitrix clangore vocabat. Pöëta Astron. de"
+      },
+      "line_num": 48,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v2c0241-L074",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v2c0241",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<i>patrem familïas esse.</i> Plaut. Asin. 5, 2, 21 Ego censeo eum etiam",
+        "B": "<i>patrem familiäs esse.</i> Plaut. Asin. 5, 2, 21 Ego censeo eum etiam"
+      },
+      "line_num": 74,
+      "corrected_text": "<i>patrem familias esse.</i> Plaut. Asin. 5, 2, 21 Ego censeo eum etiam"
+    },
+    {
+      "id": "dots-v1c0809-L101",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v1c0809",
+      "seg_line": 101,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CAVMA</hw>, ătis. n. [<gr>καῦμα</gr>] <i>Aestus.</i> Vulg. Interpr. Iobi 30, 30",
+      "note": null,
+      "options": {
+        "A": "<hw>CAVMA</hw>, ätis. n. [<gr>καῦμα</gr>] <i>Aestus.</i> Vulg. Interpr. Iobi 30, 30",
+        "B": "<hw>CAVMA</hw>, ătis. n. [<gr>καῦμα</gr>] <i>Aestus.</i> Vulg. Interpr. Iobi 30, 30"
+      },
+      "line_num": 101,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v1c0876-L026",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v1c0876",
+      "seg_line": 26,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CHARISMA</hw>, ătis. n. <i>Gratia, munus.</i> Tertull. adu. Iud. c. 8.",
+      "note": null,
+      "options": {
+        "A": "<hw>CHARISMA</hw>, ätis. n. <i>Gratia, munus.</i> Tertull. adu. Iud. c. 8.",
+        "B": "<hw>CHARISMA</hw>, ătis. n. <i>Gratia, munus.</i> Tertull. adu. Iud. c. 8."
+      },
+      "line_num": 26,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v2c0139-L045",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v2c0139",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DIADĒMA</hw>, ătis. n. [<gr>διάδημα, μίτρα</gr>] <i>Redimiculum, ornamen-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DIADĒMA</hw>, ätis. n. [<gr>διάδημα, μίτρα</gr>] <i>Redimiculum, ornamen-</i>",
+        "B": "<hw>DIADĒMA</hw>, ătis. n. [<gr>διάδημα, μίτρα</gr>] <i>Redimiculum, ornamen-</i>"
+      },
+      "line_num": 45,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v2c0155-L009",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v2c0155",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DIDRACHMVM</hw>, i. <i>vel</i> <hw type=\"alt\">DIDRACHMA</hw>, ătis. n. [<gr>δίδραχμον</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>DIDRACHMVM</hw>, i. <i>vel</i> <hw type=\"alt\">DIDRACHMA</hw>, ätis. n. [<gr>δίδραχμον</gr>]",
+        "B": "<hw>DIDRACHMVM</hw>, i. <i>vel</i> <hw type=\"alt\">DIDRACHMA</hw>, ătis. n. [<gr>δίδραχμον</gr>]"
+      },
+      "line_num": 9,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v3c0273-L018",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v3c0273",
+      "seg_line": 18,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>METHYMNIAS</hw>, ădis. f. [<gr>Μηθυμνιὰς</gr>] Ouid. Epist. 15, 15 Nec",
+      "note": null,
+      "options": {
+        "A": "<hw>METHYMNIAS</hw>, ädis. f. [<gr>Μηθυμνιὰς</gr>] Ouid. Epist. 15, 15 Nec",
+        "B": "<hw>METHYMNIAS</hw>, ădis. f. [<gr>Μηθυμνιὰς</gr>] Ouid. Epist. 15, 15 Nec"
+      },
+      "line_num": 18,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v3c0909-L098",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v3c0909",
+      "seg_line": 98,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PLASMA</hw>, ătis, <i>et</i> <hw type=\"alt\">PLASMATVM</hw>, i. n. [<gr>πλάσμα</gr>] <i>Figmentum,</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PLASMA</hw>, ätis, <i>et</i> <hw type=\"alt\">PLASMATVM</hw>, i. n. [<gr>πλάσμα</gr>] <i>Figmentum,</i>",
+        "B": "<hw>PLASMA</hw>, ătis, <i>et</i> <hw type=\"alt\">PLASMATVM</hw>, i. n. [<gr>πλάσμα</gr>] <i>Figmentum,</i>"
+      },
+      "line_num": 98,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v3c1048-L083",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v3c1048",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAGMA</hw>, ătis. n. [<gr>πρᾶγμα</gr>] <i>Latine dicitur Actio, siue nego-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAGMA</hw>, ätis. n. [<gr>πρᾶγμα</gr>] <i>Latine dicitur Actio, siue nego-</i>",
+        "B": "<hw>PRAGMA</hw>, ătis. n. [<gr>πρᾶγμα</gr>] <i>Latine dicitur Actio, siue nego-</i>"
+      },
+      "line_num": 83,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v4c0380-L096",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v4c0380",
+      "seg_line": 96,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SEMĬMAS</hw>, ăris. m. [<gr>ἡμιάῤῥην</gr>] <i>Castratus, euiratus.</i> Varro de",
+      "note": null,
+      "options": {
+        "A": "<hw>SEMĬMAS</hw>, äris. m. [<gr>ἡμιάῤῥην</gr>] <i>Castratus, euiratus.</i> Varro de",
+        "B": "<hw>SEMĬMAS</hw>, ăris. m. [<gr>ἡμιάῤῥην</gr>] <i>Castratus, euiratus.</i> Varro de"
+      },
+      "line_num": 96,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v4c0560-L001",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v4c0560",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>STO</hw>, stĕti, stătum, stāre. [<gr>ἵσταμαι, στήκω, ἱδρύομαι</gr>] <i>Erectum esse in pe-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>STO</hw>, stĕti, stätum, stāre. [<gr>ἵσταμαι, στήκω, ἱδρύομαι</gr>] <i>Erectum esse in pe-</i>",
+        "B": "<hw>STO</hw>, stĕti, stătum, stāre. [<gr>ἵσταμαι, στήκω, ἱδρύομαι</gr>] <i>Erectum esse in pe-</i>"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "dots-v4c0694-L096",
+      "kind": "dispute",
+      "group": "dots",
+      "column": "v4c0694",
+      "seg_line": 96,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SYMPLEGMA</hw>, ătis. n. [<gr>σύμπλεγμα</gr>] <i>Amplexus, Complicatio.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SYMPLEGMA</hw>, ätis. n. [<gr>σύμπλεγμα</gr>] <i>Amplexus, Complicatio.</i>",
+        "B": "<hw>SYMPLEGMA</hw>, ătis. n. [<gr>σύμπλεγμα</gr>] <i>Amplexus, Complicatio.</i>"
+      },
+      "line_num": 96,
+      "corrected_text": null
+    }
+  ]
+}
