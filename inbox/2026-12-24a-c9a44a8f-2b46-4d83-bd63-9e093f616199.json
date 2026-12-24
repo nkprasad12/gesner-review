@@ -1,0 +1,446 @@
+{
+  "packet": "2026-12-24a",
+  "submission": "c9a44a8f-2b46-4d83-bd63-9e093f616199",
+  "exported_at": "2026-12-24T01:30:08.668Z",
+  "answered_count": 23,
+  "answered_cards": 19,
+  "total_cards": 19,
+  "total_items": 23,
+  "answers": [
+    {
+      "id": "hq-v1c0663-L090",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v1c0663",
+      "seg_line": 90,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>nota ap.</i> Scribon. <i>vbi vid. Rhod. Not. ad</i> Comp. 71. C. Caesar, Cen-",
+      "note": null,
+      "options": {
+        "A": "<i>nota ap.</i> Scribon. <i>vbi vid.</i> Rhod. Not. ad Comp. 71. C. Caesar, Cen-",
+        "B": "<i>nota ap.</i> Scribon. <i>vbi vid. Rhod. Not. ad</i> Comp. 71. C. Caesar, Cen-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0941-L082",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v2c0941",
+      "seg_line": 82,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "lae 3 p. 58. <i>Respondet Graecorum</i> Iota. Cic. de Orat. 3, 46 c. 10",
+      "note": "hard to tell but i think line number",
+      "options": {
+        "A": "lae 3 p. 58. <i>Respondet Graecorum</i> Iota. Cic. de Orat. 3, 46 c. 10",
+        "B": "lae 3 p. 58. <i>Respondet Graecorum</i> Iota. Cic. de Orat. 3, 46 c. 109"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0161-L054#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0161",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>:</i>",
+      "note": null,
+      "options": {
+        "A": ":",
+        "B": "<i>:</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v3c0161-L054",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>sita</i> : <i>vt, quod illi</i> <gr>μῦσαν</gr>, <gr>Φάρμακον</gr>, <i>Latini</i> Musam, Pharmacum <i>expri-</i>",
+        "B": "<i>sita : vt, quod illi</i> <gr>μοῦσαν, φάρμακον,</gr> <i>Latini</i> Musam, Pharmacum <i>expri-</i>"
+      },
+      "assembled_line": "sita : vt, quod illi μοῦσαν, φάρμακον, Latini Musam, Pharmacum expri-"
+    },
+    {
+      "id": "hq-v3c0161-L054#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0161",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<gr>μοῦσαν, φάρμακον,</gr>",
+      "note": null,
+      "options": {
+        "A": "<gr>μῦσαν</gr>, <gr>Φάρμακον</gr>,",
+        "B": "<gr>μοῦσαν, φάρμακον,</gr>"
+      },
+      "ligature_hint": "ου",
+      "corrected_text": null,
+      "card_id": "hq-v3c0161-L054",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>sita</i> : <i>vt, quod illi</i> <gr>μῦσαν</gr>, <gr>Φάρμακον</gr>, <i>Latini</i> Musam, Pharmacum <i>expri-</i>",
+        "B": "<i>sita : vt, quod illi</i> <gr>μοῦσαν, φάρμακον,</gr> <i>Latini</i> Musam, Pharmacum <i>expri-</i>"
+      },
+      "assembled_line": "sita : vt, quod illi μοῦσαν, φάρμακον, Latini Musam, Pharmacum expri-"
+    },
+    {
+      "id": "hq-v3c0647-L087",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v3c0647",
+      "seg_line": 87,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>vnde Latinitas fluxit, nihil vsitatius quam mutatio</i> P <i>in</i> Q, <i>vt apud</i>",
+      "note": null,
+      "options": {
+        "A": "<i>vnde Latinitas fluxit, nihil vsitatius quam mutatio</i> P <i>in</i> Q, <i>vt apud</i>",
+        "B": "<i>vnde Latinitas fluxit,</i> <sic corr=\"nihil\">nibil</sic> <i>vsitatius quam mutatio</i> P <i>in</i> Q, <i>vt apud</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0063-L058#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0063",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "should be greek",
+      "options": {
+        "A": "P,",
+        "B": "<gr>Ρ,</gr>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0063-L058",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>R</hw> LITERA <i>Consonans semiuocalis, Graecis</i> P, <gr>ρ</gr>, <i>quae</i> spiritum",
+        "B": "<hw>R</hw> LITERA <i>Consonans semiuocalis, Graecis</i> <gr>Ρ, ρ</gr>, <i>quae spiritum</i>"
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "hq-v4c0063-L058#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c0063",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "spiritum",
+      "note": null,
+      "options": {
+        "A": "spiritum",
+        "B": "<i>spiritum</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c0063-L058",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<hw>R</hw> LITERA <i>Consonans semiuocalis, Graecis</i> P, <gr>ρ</gr>, <i>quae</i> spiritum",
+        "B": "<hw>R</hw> LITERA <i>Consonans semiuocalis, Graecis</i> <gr>Ρ, ρ</gr>, <i>quae spiritum</i>"
+      },
+      "assembled_line": null
+    },
+    {
+      "id": "hq-v4c1140-L059",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1140",
+      "seg_line": 59,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "due to rendering on my phone number, its hard to tell which lines sre over which chars in the transcribed",
+      "options": {
+        "A": "<i>piunt ad</i> X <i>relata sint. Hinc</i> X<gr>ρ̅ς̅</gr>, X<gr>ρ̅ι̅</gr>, X<gr>ρ̅ο̅</gr>, <i>Christus, Christi,</i>",
+        "B": "<i>piunt ad</i> X <i>relata sint.</i> <i>Hinc</i> <gr>Χρ̄ς, Χρ̄ι, Χρ̄ο,</gr> <i>Christus, Christi,</i>"
+      },
+      "ligature_hint": "χρ",
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1144-L079#s1",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1144",
+      "seg_line": 79,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "quod Saturni falx ibi reperta fuerit.",
+      "note": null,
+      "options": {
+        "A": "<i>quod Saturni falx ibi reperta fuerit.</i>",
+        "B": "quod Saturni falx ibi reperta fuerit."
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c1144-L079",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>ait, quod Saturni falx ibi reperta fuerit. Id autem a Poëtis idcirco</i>",
+        "B": "<i>ait</i>, quod Saturni falx ibi reperta fuerit. <i>Id autem a Poĕtis idcirco</i>"
+      },
+      "assembled_line": "ait, quod Saturni falx ibi reperta fuerit. Id autem a Poĕtis idcirco"
+    },
+    {
+      "id": "hq-v4c1144-L079#s2",
+      "kind": "dispute",
+      "group": "g2_unsure",
+      "column": "v4c1144",
+      "seg_line": 79,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "<i>Poĕtis</i>",
+      "note": "or stray mark?",
+      "options": {
+        "A": "<i>Poëtis</i>",
+        "B": "<i>Poĕtis</i>"
+      },
+      "corrected_text": null,
+      "card_id": "hq-v4c1144-L079",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>ait, quod Saturni falx ibi reperta fuerit. Id autem a Poëtis idcirco</i>",
+        "B": "<i>ait</i>, quod Saturni falx ibi reperta fuerit. <i>Id autem a Poĕtis idcirco</i>"
+      },
+      "assembled_line": "ait, quod Saturni falx ibi reperta fuerit. Id autem a Poĕtis idcirco"
+    },
+    {
+      "id": "hq-v2c0560-L076",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0560",
+      "seg_line": 76,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "greek",
+      "options": {
+        "A": "aspiratione: sicut etiam apud veteres Graecos pro <gr>Φ, Π</gr> et H. —",
+        "B": "aspiratione: sicut etiam apud veteres Graecos pro <gr>Φ</gr>, <gr>Π</gr> et <gr>Η</gr>. —"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v2c0779-L073",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v2c0779",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>potest, vnde fit, vt</i> G <i>locum haberet inter</i> F <i>et</i> H, <i>cum</i> <gr>γ</gr> <i>Graecorum secun-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>potest, vnde sit, vt</i> G <i>locum haberet inter</i> F <i>et</i> H, <i>cum</i> <gr>γ</gr> <i>Graecorum secun-</i>",
+        "B": "<i>potest, vnde fit, vt</i> G <i>locum haberet inter</i> F <i>et</i> H, <i>cum</i> <gr>γ</gr> <i>Graecorum secun-</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v3c0647-L088",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v3c0647",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "greek",
+      "options": {
+        "A": "<i>Graecos</i> <gr>Π</gr> <i>in</i> <gr>Κ</gr>, <i>vt</i> <gr>κῶς</gr> <i>ex</i> <gr>πῶς</gr>. <i>Etiam aliquando in deriuatis in initio</i>",
+        "B": "<i>Graecos</i> <gr>Π</gr> <i>in</i> K, <i>vt</i> <gr>κῶς</gr> <i>ex</i> <gr>πῶς</gr>. <i>Etiam aliquando in deriuatis in initio</i>"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c0063-L079",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c0063",
+      "seg_line": 79,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "greek",
+      "options": {
+        "A": "permutamus. Quippe <gr>Ρ</gr> (<gr>ῥῶ</gr>) literae, qua Demosthenes quoque labo-",
+        "B": "permutamus. Quippe P (<gr>ῥῶ</gr>) literae, qua Demosthenes quoque labo-"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "hq-v4c1139-L093",
+      "kind": "dispute",
+      "group": "g3_s1_escalated",
+      "column": "v4c1139",
+      "seg_line": 93,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "p. 1342. s. Decussis inductus, <i>vt loquitur</i> Charis. 1 p. 58 <i>est figura</i> 𐆖",
+      "note": null,
+      "options": {
+        "A": "p. 1342. s. Decussis inductus, <i>vt loquitur</i> Charis. 1 p. 58 <i>est figura</i> X̶",
+        "B": "p. 1342. s. Decussis inductus, <i>vt loquitur</i> Charis. 1 p. 58 <i>est figura</i> 𐆖"
+      },
+      "corrected_text": null
+    },
+    {
+      "id": "ag-v2c0560-L048",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0560",
+      "seg_line": 48,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "vestri exuuiis nauticis et classium spoliis ornatum reliquissent. Virg.",
+      "note": null,
+      "options": {
+        "agreed_ok": "vestri exuuiis nauticis et classium spoliis ornatum reliquissent. Virg.",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c0249-L074",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c0249",
+      "seg_line": 74,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>rapina bonorum suorum in ius vocat. Nempe Attici ea fere ratione,</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>rapina bonorum suorum in ius vocat. Nempe Attici ea fere ratione,</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v2c0559-L085",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v2c0559",
+      "seg_line": 85,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>cuius formam habet planissime. Vid.</i> DIGAMMA. <i>Caeterum ab illa</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>cuius formam habet planissime. Vid.</i> DIGAMMA. <i>Caeterum ab illa</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "ag-v4c1139-L076",
+      "kind": "agreed",
+      "group": "g4_agreed_sampled",
+      "column": "v4c1139",
+      "seg_line": 76,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "V <i>in</i> X, <i>vt</i> Viuo, vixi. Item, H <i>in</i> X, <i>vt</i> Veho, vexi. X <i>per-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "V <i>in</i> X, <i>vt</i> Viuo, vixi. Item, H <i>in</i> X, <i>vt</i> Veho, vexi. X <i>per-</i>",
+        "agreed_error": "Shared error"
+      }
+    },
+    {
+      "id": "smps1-v1c0663-L045",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v1c0663",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>BVZYGES</hw>, is. m. [<gr>Βουζύγης</gr>] <i>Quasi tu iunctorem boum dicas, He-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>BVZYGES</hw>, is. m. [<gr>Βυζύγης</gr>] <i>Quasi tu iunctorem boum dicas, He-</i>",
+        "B": "<hw>BVZYGES</hw>, is. m. [<gr>Βουζύγης</gr>] <i>Quasi tu iunctorem boum dicas, He-</i>"
+      },
+      "ligature_hint": "ου",
+      "line_num": 42,
+      "corrected_text": null
+    },
+    {
+      "id": "smps1-v4c1144-L048",
+      "kind": "sample_s1",
+      "group": "g5_sampled_decided",
+      "column": "v4c1144",
+      "seg_line": 48,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>ZALĂTES</hw>, ae. m. Iuuen. Sat. 2, 164 Armenius Zalates <sic corr=\"cunctis\">cunctls</sic>",
+      "note": null,
+      "options": {
+        "A": "<hw>ZALĂTES</hw>, ae. m. Iuuen. Sat. 2, 164 Armenius Zalates cunctis",
+        "B": "<hw>ZALĂTES</hw>, ae. m. Iuuen. Sat. 2, 164 Armenius Zalates <sic corr=\"cunctis\">cunctls</sic>"
+      },
+      "line_num": 43,
+      "corrected_text": null
+    },
+    {
+      "id": "smps2-v4c1143-L090#s1",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c1143",
+      "seg_line": 90,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "et fertilitate praecipuam, et",
+      "note": null,
+      "options": {
+        "A": "<i>et fertilitate praecipuam, et</i>",
+        "B": "et fertilitate praecipuam, et"
+      },
+      "line_num": 81,
+      "corrected_text": null,
+      "card_id": "smps2-v4c1143-L090",
+      "span_index": 1,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>et fertilitate praecipuam, et</i> Hyrie <i>aliquando dictam. Nunc ab in-</i>",
+        "B": "et fertilitate praecipuam, et Hyrie aliquando dictam. <i>Nunc ab in-</i>"
+      },
+      "assembled_line": "et fertilitate praecipuam, et Hyrie aliquando dictam. Nunc ab in-"
+    },
+    {
+      "id": "smps2-v4c1143-L090#s2",
+      "kind": "sample_s2",
+      "group": "g5_sampled_decided",
+      "column": "v4c1143",
+      "seg_line": 90,
+      "tier": "S2",
+      "choice": "B",
+      "chosen_text": "aliquando dictam.",
+      "note": null,
+      "options": {
+        "A": "<i>aliquando dictam.</i>",
+        "B": "aliquando dictam."
+      },
+      "line_num": 81,
+      "corrected_text": null,
+      "card_id": "smps2-v4c1143-L090",
+      "span_index": 2,
+      "total_spans": 2,
+      "line_options": {
+        "A": "<i>et fertilitate praecipuam, et</i> Hyrie <i>aliquando dictam. Nunc ab in-</i>",
+        "B": "et fertilitate praecipuam, et Hyrie aliquando dictam. <i>Nunc ab in-</i>"
+      },
+      "assembled_line": "et fertilitate praecipuam, et Hyrie aliquando dictam. Nunc ab in-"
+    }
+  ]
+}
