@@ -1,0 +1,436 @@
+{
+  "packet": "2026-12-24i",
+  "submission": "6b99700f-39eb-4df5-af16-ca954f4fee9a",
+  "exported_at": "2026-12-24T07:12:45.224Z",
+  "answered_count": 25,
+  "answered_cards": 25,
+  "total_cards": 25,
+  "total_items": 25,
+  "answers": [
+    {
+      "id": "unseen-v1c0685-L040",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0685",
+      "seg_line": 40,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Aquae: sed terra quoque ingenito humore egens. Hor. Ep. 2, 1,",
+      "note": null,
+      "options": {
+        "A": "Aquae: sed terra quoque ingenito humore egens. Hor. Ep. 2, 1,",
+        "B": "Aquae: sed terra quoque ingenito humore egens. Hor. Ep. 2, 1, 40"
+      },
+      "line_num": 40,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c1184-L049",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c1184",
+      "seg_line": 49,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>INTEREMTIO</hw>, ōnis. f. [<gr>ἀφανισμὸς</gr>] Cic. pro L. Manil. 30",
+      "note": null,
+      "options": {
+        "A": "<hw>INTEREMTIO</hw>, ōnis. f. [<gr>ἀφανισμὸς</gr>] Cic. pro L. Manil. 30",
+        "B": "<hw>INTEREMTIO</hw>, ōnis. f. [<gr>ἀφανισμὸς</gr>] Cic. pro L. Manil."
+      },
+      "line_num": 49,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0266-L006",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0266",
+      "seg_line": 6,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>MERETRICVLA</hw>. Dimin. [<gr>ἑταιρίδιον</gr>] Cic. Verr. 3, 30 A mere-",
+      "note": null,
+      "options": {
+        "A": "<hw>MERETRICVLA</hw>. Dimin. [<gr>ἑταιρίδιον</gr>] Cic. Verr. 5, 30 A mere-",
+        "B": "<hw>MERETRICVLA</hw>. Dimin. [<gr>ἑταιρίδιον</gr>] Cic. Verr. 3, 30 A mere-"
+      },
+      "line_num": 6,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0468-L047",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0468",
+      "seg_line": 47,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "fuit Id. ibid. 2, 53. Notabilis tempestas Id. ibid. 1, 38.",
+      "note": null,
+      "options": {
+        "A": "fuit Id. ibid. 2, 53. Notabilis tempestas Id. ibid. 1, 38.",
+        "B": "fuit Id. ibid. 2, 53. Notabilis tempestas Id. ibid. 1, 58."
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0266-L097",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0266",
+      "seg_line": 97,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>MERSATVS</hw> condimento Sen. Quaest. Nat. l. 4 <i>extr.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>MERSATVS</hw> condimento Sen. Quaest. Nat. 1. 4 <i>extr.</i>",
+        "B": "<hw>MERSATVS</hw> condimento Sen. Quaest. Nat. l. 4 <i>extr.</i>"
+      },
+      "line_num": 97,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1173-L025",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1173",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "Legib. 1, 7. Vbertatem orationis Cic. de Finib. 3, 19. Verba",
+        "B": "Legib. 1, 17. Vbertatem orationis Cic. de Finib. 3, 19. Verba"
+      },
+      "line_num": 25,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0104-L050",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0104",
+      "seg_line": 50,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "natus. <i>adde</i> Inscript. <i>Gruteri</i> p. 1. 11. 22. etc.",
+      "note": null,
+      "options": {
+        "A": "natus. <i>adde</i> Inscript. <i>Gruteri</i> p. 1. 11. 22. etc.",
+        "B": "natus. <i>adde</i> Inscript. <i>Gruteri</i> p. I. II. 22. etc."
+      },
+      "line_num": 50,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0929-L105",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0929",
+      "seg_line": 105,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "10 c. 5 Etenim cum mediocribus multis, et aut nulla, aut humili ali-",
+      "note": null,
+      "options": {
+        "A": "c. 5 Etenim cum mediocribus multis, et aut nulla, aut humili ali-",
+        "B": "10 c. 5 Etenim cum mediocribus multis, et aut nulla, aut humili ali-"
+      },
+      "line_num": 105,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1043-L095",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1043",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>Conf.</i> Id. ib. 2, 13. Varr. L. L. 5, 4 p. 50, 3. Liu. 3, 11. Dies",
+      "note": null,
+      "options": {
+        "A": "<i>Conf.</i> Id. ib. 2, 13. Varr. L. L. 5, 4 p. 50, 3. Liu. 3, 11. Dies",
+        "B": "<i>Conf.</i> Id. ib. 2, 13. Varr. L. L. 5, 4 p. 50, 3. Liu. 5, 11. Dies"
+      },
+      "line_num": 95,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0332-L005",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0332",
+      "seg_line": 5,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "cere tristes Tibull. 4, 11, 3. Euolitant animae non morbis Lucret. 3,",
+      "note": null,
+      "options": {
+        "A": "cere tristes Tibull. 4, 11, 3. Euolitant animae non morbis Lucret. 5,",
+        "B": "cere tristes Tibull. 4, 11, 3. Euolitant animae non morbis Lucret. 3,"
+      },
+      "line_num": 5,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0343-L088",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0343",
+      "seg_line": 90,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "sito mouere Scribon. Ep. in. Cic. de Nat. Deor. 3, 5 Nec me ex",
+        "B": "sito mouere Scribon. Ep. 111. Cic. de Nat. Deor. 3, 5 Nec me ex"
+      },
+      "line_num": 88,
+      "corrected_text": "sito mouere Scribon. Ep. m. Cic. de Nat. Deor. 3, 5 Nec me ex"
+    },
+    {
+      "id": "unseen-v3c0103-L003",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0103",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "dus Virg. Georg. 3, 984. Gelidos haurire liquores Ouid. Met. 6,",
+      "note": null,
+      "options": {
+        "A": "dus Virg. Georg. 3, 984. Gelidos haurire liquores Ouid. Met. 6,",
+        "B": "dus Virg. Georg. 3, 984. Gelidos haurire liquores Ouid. Met. 5,"
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0584-L092",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0584",
+      "seg_line": 93,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>catione Graecum esse ostendunt viri docti e Strabon. l.</i> 14 <i>p.</i> 446, 5.",
+      "note": "i think its all italic",
+      "options": {
+        "A": "<i>catione Graecum esse ostendunt viri docti e Strabon. l.</i> 14 <i>p.</i> 446, 5.",
+        "B": "<i>catione Graecum esse ostendunt viri docti e Strabon. l.</i> 14 p. 446, <i>s.</i>"
+      },
+      "line_num": 92,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0133-L060",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0133",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>licetur.</i> Aduersarius palam Cic. Verr. 1 c. 15. Id. de Arusp. Resp.",
+      "note": null,
+      "options": {
+        "A": "<i>licetur.</i> Aduersarius palam Cic. Verr. 1 c. 15. Id. de Arusp. Resp. 60",
+        "B": "<i>licetur.</i> Aduersarius palam Cic. Verr. 1 c. 15. Id. de Arusp. Resp."
+      },
+      "line_num": 60,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0948-L050",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0948",
+      "seg_line": 50,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Aquil. l. Item si obstetrix §. Sed etsi, Si a iaculantibus per lusum,",
+      "note": null,
+      "options": {
+        "A": "Aquil. l. Item si obstetrix §. Sed etsi, Si a iaculantibus per lusum,",
+        "B": "Aquil. 1. Item si obstetrix §. Sed etsi, Si a iaculantibus per lusum,"
+      },
+      "line_num": 50,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1035-L092",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1035",
+      "seg_line": 92,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "12 p. 369 <i>pr. In Antitauro conualles sunt profundae et angustae, in qui-</i>",
+      "note": null,
+      "options": {
+        "A": "12 p. 369 <i>pr. In Antitauro conualles sunt profundae et angustae, in qui-</i>",
+        "B": "12 p. 569 <i>pr.</i> In Antitauro conualles sunt profundae et angustae, in qui-"
+      },
+      "line_num": 92,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c1243-L089",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c1243",
+      "seg_line": 89,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "iussit, <i>velle se ostendit,</i> legatos ponere, <i>i. vt ponerent legati.</i> ¶ 5",
+      "note": null,
+      "options": {
+        "A": "iussit, <i>velle se ostendit</i>, legatos ponere, <i>i. vt ponerent legati.</i>",
+        "B": "iussit, <i>velle se ostendit,</i> legatos ponere, <i>i. vt ponerent legati.</i> ¶ 5"
+      },
+      "line_num": 89,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1124-L023",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1124",
+      "seg_line": 23,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Fam. 8, 18. Ferre conditiones, <i>est victoris et superioris</i> : Accipere",
+      "note": null,
+      "options": {
+        "A": "Fam. 8, 18. Ferre conditiones, <i>est victoris et superioris</i> : Accipere",
+        "B": "Fam. 8, 8. Ferre conditiones, <i>est victoris et superioris:</i> Accipere"
+      },
+      "line_num": 23,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0660-L035",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0660",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>didicerunt de saporibus recte iudicare.</i> Rescissum Lucan. 4, 328.",
+      "note": null,
+      "options": {
+        "A": "<i>didicerunt de saporibus recte iudicare.</i> Rescissum Lucan. 4, 528.",
+        "B": "<i>didicerunt de saporibus recte iudicare.</i> Rescissum Lucan. 4, 328."
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1118-L092",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1118",
+      "seg_line": 92,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Cato 76, 2 Postea farinae lib. 11 conspergito, condepsitoque. <i>Add.</i> ib.",
+      "note": null,
+      "options": {
+        "A": "Cato 76, 2 Postea farinae lib. 11 conspergito, condepsitoque. <i>Add.</i> ib.",
+        "B": "Cato 76, 2 Postea farinae lib. II conspergito, condepsitoque. <i>Add. ib.</i>"
+      },
+      "line_num": 92,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0817-L025",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0817",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "S. pernumeratum est. Liu. 28, 34 Paucos moratus dies dum impe-",
+      "note": null,
+      "options": {
+        "A": "8. pernumeratum est. Liu. 28, 34 Paucos moratus dies dum impe-",
+        "B": "S. pernumeratum est. Liu. 28, 34 Paucos moratus dies dum impe-"
+      },
+      "line_num": 25,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0369-L036",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0369",
+      "seg_line": 36,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "p. 390. <i>Sed editur</i> Ante pedes. <i>Fundum habet eius sententiae</i> Agroe-",
+      "note": null,
+      "options": {
+        "A": "p. 390. <i>Sed editur</i> Ante pedes. <i>Fundum habet eius sententiae</i> Agroe-",
+        "B": "p. 590. <i>Sed editur</i> Ante pedes. <i>Fundum habet eius sententiae Agroe-</i>"
+      },
+      "line_num": 36,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0539-L086",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0539",
+      "seg_line": 86,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>ST</hw>. [<gr>στ</gr>] <i>Vox est silentium indicentis.</i> Ter. Phorm. 5, 1, 16 Quid?",
+      "note": null,
+      "options": {
+        "A": "<hw>ST</hw>. [5] <i>Vox est silentium indicentis.</i> Ter. Phorm. 5, 1, 16 Quid ?",
+        "B": "<hw>ST</hw>. [<gr>στ</gr>] <i>Vox est silentium indicentis.</i> Ter. Phorm. 5, 1, 16 Quid?"
+      },
+      "line_num": 86,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0654-L067",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0654",
+      "seg_line": 67,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<i>i. antiqua, qualis apud maiores.</i> Certa segetis <i>vid.</i> N. 1. Clauda",
+        "B": "<i>i. antiqua, qualis apud maiores.</i> Certa segetis <i>vid.</i> N. I. Clauda"
+      },
+      "line_num": 67,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0076-L079",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0076",
+      "seg_line": 80,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "tinentes vel intemperantes <i>dixisset, subiicit,</i> <gr>ἀκολάστους</gr> enim, si inter-",
+      "note": null,
+      "options": {
+        "A": "tinentes vel intemperantes <i>dixisset, subiicit,</i> <gr>ἀκολάστους</gr> enim, si inter-",
+        "B": "tinentes vel intemperantes <i>dixisset, subiicit,</i> <gr>ἀκόλαστος</gr> enim, si inter-"
+      },
+      "line_num": 79,
+      "corrected_text": null
+    }
+  ]
+}
