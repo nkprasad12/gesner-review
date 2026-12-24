@@ -1,0 +1,691 @@
+{
+  "packet": "2026-12-24c",
+  "submission": "125556dd-1714-4d4c-9130-c6754772086d",
+  "exported_at": "2026-12-24T04:41:54.591Z",
+  "answered_count": 40,
+  "answered_cards": 40,
+  "total_cards": 40,
+  "total_items": 40,
+  "answers": [
+    {
+      "id": "qmark-v1c0021-L005",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0021",
+      "seg_line": 5,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "neca de vita beata, c. 26 Alius Iouem adulterum inducit et abnoctan-",
+      "note": null,
+      "options": {
+        "A": "neca de vita beata, c. 26 Alius Iouem adulterum inducit et abnoctan-",
+        "B": "neca de vita beata, c. 26 Alius Iouem adulterum inducit et abnocta[?]n-"
+      },
+      "line_num": 5,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0021-L083",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0021",
+      "seg_line": 84,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>rem tollere, delere, obliterare, ita vt ne odor quidem rei ejus relinquatur.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>rem tollere, delere, obliterare, ita vt ne odor quidem rei ejus relinquatur.</i>",
+        "B": "<i>rem tollere, delere, obliterare, ita vt ne odor quidem rei ejus relinqua[?]tur.</i>"
+      },
+      "line_num": 83,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0022-L068",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0022",
+      "seg_line": 68,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ABOMĬNOR</hw>, ari. [<gr>βδελύττομαι</gr>] <i>Rem aliquam, veluti malum</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>ABOMĬNOR</hw>, ari. [<gr>βδελύττομαι</gr>] <i>Rem aliquam, veluti malum</i>",
+        "B": "<hw>ABOMĬNOR</hw>, ari. [<gr>βδελύττομαι</gr>] <i>Rem a[?]liquam, veluti malum</i>"
+      },
+      "line_num": 68,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0047-L024",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0047",
+      "seg_line": 24,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ACCENTVS</hw>, <i>vid.</i> ACCINO.",
+      "note": null,
+      "options": {
+        "A": "<hw>ACCENTVS</hw>, <i>vid.</i> ACCINO.",
+        "B": "<hw>ACCENTVS</hw>, <i>vid.</i> ACCI[?]NO."
+      },
+      "line_num": 24,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0097-L061",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0097",
+      "seg_line": 62,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>notat, et velut consectarium eorum, quae praecessere, certe continua-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>notat, et velut consectarium eorum, quae praecessere, certe continua-</i>",
+        "B": "<i>notat, et velut consectarium eorum, quae praecesse[?]re, certe continua-</i>"
+      },
+      "line_num": 61,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0155-L018",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0155",
+      "seg_line": 18,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "(Melanippen <i>hanc an</i> Menalippen <i>vocant alii</i>) <i>nepos, Boeoti frater.</i>",
+      "note": null,
+      "options": {
+        "A": "(Melanippen <i>hanc an</i> Menalippen <i>vocant alii</i>) <i>nepos, Boeoti frater.</i>",
+        "B": "(Melanippen <i>hanc an</i> Menali[?]ppen <i>vocant alii</i>) <i>nepos, Boeoti frater.</i>"
+      },
+      "line_num": 18,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0208-L089",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0208",
+      "seg_line": 90,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>AGLAOPHŌTIS</hw>, [<gr>ἀγλαοφωτὶς</gr>] Plin. 24, 17 s. 102 Democritus",
+      "note": null,
+      "options": {
+        "A": "<hw>AGLAOPHÖTIS</hw>, [<gr>ἀγλαοφωτὶς</gr>] Plin. 24, 17 s. 102 Democritus",
+        "B": "<hw>AGLAOPHŌTIS</hw>, [<gr>ἀγλαοφωτὶς</gr>] Plin. 24, 17 s. 102 Democritus"
+      },
+      "line_num": 89,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0233-L104",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0233",
+      "seg_line": 104,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "alas vellit, et alium pro se clamare cogit. <i>In Glossis est</i> Alipila-",
+      "note": null,
+      "options": {
+        "A": "alas vellit, et alium pro se clamare cogit. <i>In Glossis est</i> Alipila-",
+        "B": "alas vellit, et alium pro se clamare cogit. <i>In Glo[?]ssis est</i> Alipila-"
+      },
+      "line_num": 104,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0270-L078",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0270",
+      "seg_line": 78,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "abies: atque altera pinum Plaustra vehunt Iuuenal. 3, 254. Altera Ro-",
+      "note": null,
+      "options": {
+        "A": "abies: atque altera pinum Plaustra vehunt Iuuenal. 3, 254. Altera Ro-",
+        "B": "a[?]bies: atque altera pinum Plaustra vehunt Iuuenal. 3, 254. Altera Ro-"
+      },
+      "line_num": 78,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0409-L040",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0409",
+      "seg_line": 41,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "et apud eum Sulpicius sederet. Sisenna Hist. 4 Dum pristinum vi-",
+      "note": null,
+      "options": {
+        "A": "et apud eum Sulpicius sederet. Sisenna Hist. 4 Dum pristinum vi-",
+        "B": "et apud eum Sulpi[?]cius sederet. Sisenna Hist. 4 Dum pristinum vi-"
+      },
+      "line_num": 40,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0416-L086",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0416",
+      "seg_line": 86,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>Calais et Zetes, quos</i> Aquilone natos <i>vocat</i> Sen. Med. 634: Aquilone",
+      "note": null,
+      "options": {
+        "A": "<i>Calais et Zetes, quos</i> Aquilone natos <i>vocat</i> Sen. Med. 634: Aquilone",
+        "B": "<i>Calais et Zetes, quos</i> Aquilone natos <i>voca[?]t</i> Sen. Med. 634: Aquilone"
+      },
+      "line_num": 86,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0476-L033",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0476",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ASCRIPTICIVS</hw>, a, um. [<gr>προσέγγραπτος</gr>] <i>Adscriptus, vel ex</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>ASCRIPTICIVS</hw>, a, um. [<gr>προσέγγραπτος</gr>] <i>Adscriptus, vel ex</i>",
+        "B": "<hw>ASCRIPTI[?]CIVS</hw>, a, um. [<gr>προσέγγραπτος</gr>] <i>Adscriptus, vel ex</i>"
+      },
+      "line_num": 33,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0487-L088",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0487",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "tes propter cupressos asserunt, quod haec inter se inimica. L. 7 §. 3 π.",
+      "note": null,
+      "options": {
+        "A": "tes propter cupressos asserunt, quod haec inter se inimica. L. 7 §. 3 π.",
+        "B": "tes propter cupressos asserunt, quod haec inter se i[?]nimica. L. 7 §. 3 π."
+      },
+      "line_num": 88,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0520-L052",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0520",
+      "seg_line": 52,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ATTOLERO</hw>, āre. <i>Laudatur</i> Atria attolerabant statuas palmaris",
+      "note": null,
+      "options": {
+        "A": "<hw>ATTOLERO</hw>, āre. <i>Laudatur</i> Atria attolerabant statuas palmaris",
+        "B": "<hw>ATTOLERO</hw>, āre. <i>Laudatur</i> A[?]tria attolerabant statuas palmaris"
+      },
+      "line_num": 52,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0590-L034",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0590",
+      "seg_line": 34,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ris genitus. <i>Hariolationes etymologicas dabit laudatus Voss. Conf.</i>",
+      "note": null,
+      "options": {
+        "A": "ris genitus. <i>Hariolationes etymologicas dabit laudatus Voss. Conf.</i>",
+        "B": "ris genitus. <i>Hariolatio[?]nes etymologicas dabit laudatus Voss. Conf.</i>"
+      },
+      "line_num": 34,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0592-L058",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0592",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>stylium superior.</i> Cic. Tusc. 5, 65 c. 23 Animaduerti columellam non",
+      "note": null,
+      "options": {
+        "A": "<i>stylium superior.</i> Cic. Tusc. 5, 65 c. 23 Animaduerti columellam non",
+        "B": "<i>styli[?]um superior.</i> Cic. Tusc. 5, 65 c. 23 Animaduerti columellam non"
+      },
+      "line_num": 58,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0592-L074",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0592",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "inscribique posset, <i>etc. Et</i> Q. Fratr. 3, 1, 2 Topiarium laudaui,",
+      "note": null,
+      "options": {
+        "A": "inscribique posset, <i>etc. Et</i> Q. Fratr. 3, 1, 2 Topiarium laudaui,",
+        "B": "inscribique posset, <i>etc. Et</i> Q. Fratr. 3, 1, 2 Topiari[?]um laudaui,"
+      },
+      "line_num": 74,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0660-L032",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0660",
+      "seg_line": 38,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>BVPALVS</hw>, <i>vid.</i> HIPPONAX. Horat. Epod. 6, 3 Qualis Ly-",
+      "note": null,
+      "options": {
+        "A": "<hw>BVPALVS</hw>, <i>vid.</i> HIPPONAX. Horat. Epod. 6, 3 Qualis Ly-",
+        "B": "<hw>BVPALVS</hw>, <i>vid.</i> HIPPON[?]AX. Horat. Epod. 6, 3 Qualis Ly-"
+      },
+      "line_num": 32,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0729-L015",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0729",
+      "seg_line": 15,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>nebo,</i> Publica haec et magnae differentiae a prioribus, aliis rubigi-",
+      "note": null,
+      "options": {
+        "A": "<i>nebo,</i> Publica haec et magnae differentiae a prioribus, aliis rubigi-",
+        "B": "<i>ne[?]bo,</i> Publica haec et magnae differentiae a prioribus, aliis rubigi-"
+      },
+      "line_num": 15,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0734-L094",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0734",
+      "seg_line": 94,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CANTVRIO</hw>, īre. Canturit, <gr>ψιθυρίζει</gr> Gloss. Cyrill. <i>Est itaque</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>CANTVRIO</hw>, īre. Canturit, <gr>ψιθυρίζει</gr> Gloss. Cyrill. <i>Est itaque</i>",
+        "B": "<hw>CANTVRIO</hw>, īre. Cantu[?]rit, <gr>ψιθυρίζει</gr> Gloss. Cyrill. <i>Est itaque</i>"
+      },
+      "line_num": 94,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0809-L003",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0809",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>notat quod</i> <gr>αὐλὸς</gr> <i>Graecorum,</i> caua, <i>canales, poros, meatus.</i> Lucret.",
+      "note": null,
+      "options": {
+        "A": "<i>notat quod</i> <gr>αὐλὸς</gr> <i>Graecorum,</i> caua, <i>canales, poros, meatus.</i> Lucret.",
+        "B": "<i>notat quod</i> <gr>αὐλὸς</gr> <i>Graecorum,</i> caua, <i>cana[?]les, poros, meatus.</i> Lucret."
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0825-L048",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0825",
+      "seg_line": 48,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "28 c. 5 Abalienatio, est eius rei, quae mancipi est, aut traditio alteri",
+      "note": null,
+      "options": {
+        "A": "28 c. 5 Abalienatio, est eius rei, quae mancipi est, aut traditio alteri",
+        "B": "28 c. 5 Aba[?]lienatio, est eius rei, quae mancipi est, aut traditio alteri"
+      },
+      "line_num": 48,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0830-L097",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0830",
+      "seg_line": 97,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "de re milit. Satis celeris sis in tempore. Caecilius in Episatomo, Si",
+      "note": null,
+      "options": {
+        "A": "de re milit. Satis celeris sis in tempore. Caecilius in Episatomo, Si",
+        "B": "de re milit. Satis celeris sis in tempore. Caecilius in Episato[?]mo, Si"
+      },
+      "line_num": 97,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0894-L098",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0894",
+      "seg_line": 98,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ceratum calida aqua, homini in cibo est, <i>i. homo vtitur eo pro cibo.</i>",
+      "note": null,
+      "options": {
+        "A": "ceratum calida aqua, homini in cibo est, <i>i. homo vtitur eo pro cibo.</i>",
+        "B": "ceratum calida aqua, homini in cibo[?] est, <i>i. homo vtitur eo pro cibo.</i>"
+      },
+      "line_num": 98,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c0968-L062",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c0968",
+      "seg_line": 65,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CLYMENĒIS</hw>, ĭdis. Patronym. [<gr>Κλυμενηΐς</gr>] Clymeneïdes, <i>vo-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>CLYMENĒIS</hw>, ĭdis. Patronym. [<gr>Κλυμενηΐς</gr>] Clymeneïdes, <i>vo-</i>",
+        "B": "<hw>CLYMENĒIS</hw>, ïdis. Patronym. [<gr>Κλυμενηΐς</gr>] Clymeneïdes, <i>vo-</i>"
+      },
+      "line_num": 62,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c1120-L085",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c1120",
+      "seg_line": 85,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "19, 8 Haec apud nos habet vocabulum et aliud, satureia dicta, in con-",
+      "note": null,
+      "options": {
+        "A": "19, 8 Haec apud nos habet vocabulum et aliud, satureia dicta, in con-",
+        "B": "19, 8 Haec apud nos habet vocabulum et aliud, saturei[?]a dicta, in con-"
+      },
+      "line_num": 85,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c1269-L076",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c1269",
+      "seg_line": 77,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>COTIONOR</hw>, āri, <i>vid.</i> COCIONOR.",
+      "note": null,
+      "options": {
+        "A": "<hw>COTIONOR</hw>, āri, <i>vid.</i> COCIONOR.",
+        "B": "<hw>COTIONOR</hw>, āri, <i>vid.</i> COCI[?]ONOR."
+      },
+      "line_num": 76,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v1c1302-L089",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v1c1302",
+      "seg_line": 89,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "quando D. si seruit. vendic. <i>Genus est vasculi curui, quod, vt arbi-</i>",
+      "note": null,
+      "options": {
+        "A": "quando D. si seruit. vendic. <i>Genus est vasculi curui, quod, vt arbi-</i>",
+        "B": "quando D. si seruit. vendic. <i>Genus est vasculi cu[?]rui, quod, vt arbi-</i>"
+      },
+      "line_num": 89,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v2c0070-L012",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v2c0070",
+      "seg_line": 12,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>DELIQVVM</hw>, i. n. [<gr>ηττον</gr>] <i>i. Minus.</i> Plaut. Cas. 2, 2, 33 Siue",
+        "B": "<hw>DELIQVVM</hw>, i. n. [<gr><sic corr=\"ἧττον\">ηττον</sic></gr>] <i>i. Minus.</i> Plaut. Cas. 2, 2, 33 Siue"
+      },
+      "line_num": 12,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v2c0698-L003",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v2c0698",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "mediis te focillare. Non. 7, 108 Focillatur, (<i>Merc.</i> Focilatur) pro",
+      "note": null,
+      "options": {
+        "A": "mediis te focillare. Non. 7, 108 Focillatur, (<i>Merc.</i> Focilatur) pro",
+        "B": "mediis te focillare. Non. 7, 108 Fo[?]cillatur, (<i>Merc.</i> Focilatur) pro"
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v2c0891-L046",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v2c0891",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>HERMVNDV̆RI</hw>, orum. m. <i>Pl.</i> [<i>Strab.</i> <gr>Ἑρμόνδοροι</gr>] <i>Sueuo-</i>",
+      "note": "we should change the oothers to also be breves",
+      "options": {
+        "A": "<hw>HERMVNDV̊RI</hw>, orum. m. <i>Pl.</i> [<i>Strab.</i> <gr>Ἑρμόνδοροι</gr>] <i>Sueuo-</i>",
+        "B": "<hw>HERMVNDV̆RI</hw>, orum. m. <i>Pl.</i> [<i>Strab.</i> <gr>Ἑρμόνδοροι</gr>] <i>Sueuo-</i>"
+      },
+      "line_num": 46,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v2c1035-L103",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v2c1035",
+      "seg_line": 103,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>INCASEATVS</hw>, a, um. Adi. <i>In morem casei coagmentatus.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>INCASEATVS</hw>, a, um. Adi. <i>In morem casei coagmentatus.</i>",
+        "B": "<hw>INCA[?]SEATVS</hw>, a, um. Adi. <i>In morem casei coagmentatus.</i>"
+      },
+      "line_num": 103,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v2c1272-L054",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v2c1272",
+      "seg_line": 61,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>KOENOSIS</hw>, is. f. Koenosis dicitur communicatio consilii cum",
+      "note": null,
+      "options": {
+        "A": "<hw>KOENOSIS</hw>, is. f. Koenosis dicitur communicatio consilii cum",
+        "B": "<hw>KOENO[?]SIS</hw>, is. f. Koenosis dicitur communicatio consilii cum"
+      },
+      "line_num": 54,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v3c0286-L043",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v3c0286",
+      "seg_line": 43,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>batur fluctibus.</i> Negligere, <i>vid.</i> NEGLIGO. Obsistere minis",
+      "note": null,
+      "options": {
+        "A": "<i>batur fluctibus.</i> Negligere, <i>vid.</i> NEGLIGO. Obsistere minis",
+        "B": "<i>batur fluctibus.</i> Negligere, <i>vid.</i> NE[?]GLIGO. Obsistere minis"
+      },
+      "line_num": 43,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v3c0321-L051",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v3c0321",
+      "seg_line": 52,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "lent. <i>Hic apertissimum est,</i> momenta <i>esse motus.</i> <i>Sic</i> Zeno Veron.",
+      "note": null,
+      "options": {
+        "A": "lent. <i>Hic apertissimum est,</i> momenta <i>esse motus.</i> <i>Sic</i> Zeno Veron.",
+        "B": "lent. <i>Hi[?]c apertissimum est,</i> momenta <i>esse motus.</i> <i>Sic</i> Zeno Veron."
+      },
+      "line_num": 51,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v3c0340-L100",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v3c0340",
+      "seg_line": 102,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>litudinem, vt ait Valla lib. 4.</i> In morem fluminis sinuoso flexu elabi",
+      "note": null,
+      "options": {
+        "A": "<i>litudinem, vt ait Valla lib. 4.</i> In morem fluminis sinuoso flexu elabi",
+        "B": "<i>litudinem, vt ait Valla lib. 4.</i> In morem fluminis sinuoso[?] flexu elabi"
+      },
+      "line_num": 100,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v3c0427-L102",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v3c0427",
+      "seg_line": 104,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>p. 369.</i> Ouid. Fast. 1, 414 Nequitia est, quae te non sinit esse senem.",
+      "note": null,
+      "options": {
+        "A": "<i>p. 369.</i> Ouid. Fast. 1, 414 Nequitia est, quae te non sinit esse senem.",
+        "B": "<i>p. 369.</i> Ouid. Fast. 1, 414 Nequi[?]tia est, quae te non sinit esse senem."
+      },
+      "line_num": 102,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v3c0469-L079",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v3c0469",
+      "seg_line": 79,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vocant, id est verbum ex verbo, veriloquium. Nos autem nouita-",
+      "note": null,
+      "options": {
+        "A": "vocant, id est verbum ex verbo, veriloquium. Nos autem nouita-",
+        "B": "vocant, id est verbum ex verbo, veriloquium. Nos autem nouita[?]-"
+      },
+      "line_num": 79,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v3c0860-L080",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v3c0860",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PEVCEDĂNVM</hw>, i. n. <i>siue</i> <hw type=\"alt\">PEVCEDĂNVS</hw>, i. m. [<gr>πευκέ-</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>PEVCEDĂNVM</hw>, i. n. <i>siue</i> <hw type=\"alt\">PEVCEDÅNVS</hw>, i. m. [<gr>πευκέ-</gr>",
+        "B": "<hw>PEVCEDĂNVM</hw>, i. n. <i>siue</i> <hw type=\"alt\">PEVCEDĂNVS</hw>, i. m. [<gr>πευκέ-</gr>"
+      },
+      "line_num": 80,
+      "corrected_text": null
+    },
+    {
+      "id": "qmark-v4c0634-L050",
+      "kind": "dispute",
+      "group": "qmark",
+      "column": "v4c0634",
+      "seg_line": 50,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SVFFŌCO</hw>, āre. [<gr>ἄγχω, πνίγω</gr>] <i>Ex</i> Sub <i>et</i> Faux <i>compositum,</i> AV",
+      "note": null,
+      "options": {
+        "A": "<hw>SVFFŌCO</hw>, āre. [<gr>ἄγχω, πνίγω</gr>] <i>Ex</i> Sub <i>et</i> Faux <i>compositum,</i> AV",
+        "B": "<hw>SVFFO[?]CO</hw>, āre. [<gr>ἄγχω, πνίγω</gr>] <i>Ex</i> Sub <i>et</i> Faux <i>compositum,</i> AV"
+      },
+      "line_num": 50,
+      "corrected_text": null
+    }
+  ]
+}
