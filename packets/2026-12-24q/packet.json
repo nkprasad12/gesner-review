@@ -1,0 +1,921 @@
+{
+  "id": "2026-12-24q",
+  "storage_key": "gesner_prod_review_2026-12-24q",
+  "attribution": "Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — https://mateo.uni-mannheim.de/camenaref/gesner.html",
+  "cards": [
+    {
+      "id": "vowel-v3c0809-L070",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0809",
+      "seg_line": 70,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>PERLĪNO</hw>, īni, īui, <i>vel</i> ēui, ĭtum, nĕre. [<gr>καταχρίω</gr>] <i>Idem.</i>",
+        "B": "<hw>PERLĬNO</hw>, īni, īui, <i>vel</i> ēui, ĭtum, nĕre. [<gr>καταχρίω</gr>] <i>Idem.</i>"
+      },
+      "line_num": 70,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "001-image.jpg",
+      "detail": "001-detail.jpg",
+      "line": 70,
+      "targetY": [
+        1815,
+        1852
+      ],
+      "context": {
+        "image": "001-context.jpg",
+        "boundsY": [
+          1740,
+          1927
+        ]
+      }
+    },
+    {
+      "id": "vowel-v4c0143-L047",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0143",
+      "seg_line": 47,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>REMISCEO</hw>, ui, ēre. [<gr>ἀναμίγνυμι</gr>] <i>Idem quod simplex</i> Misceo.",
+        "B": "<hw>REMISCEO</hw>, ui, ĕre. [<gr>ἀναμίγνυμι</gr>] <i>Idem quod simplex</i> Misceo."
+      },
+      "line_num": 47,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "002-image.jpg",
+      "detail": "002-detail.jpg",
+      "line": 47,
+      "targetY": [
+        1249,
+        1282
+      ],
+      "context": {
+        "image": "002-context.jpg",
+        "boundsY": [
+          1175,
+          1357
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c0190-L083",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0190",
+      "seg_line": 83,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>DIRVO</hw>, ui, ŭtum, ĕre. [<gr>καθαιρέω, καταβάλλω, ἐρείπω, κατα-</gr>",
+        "B": "<hw>DIRVO</hw>, ui, ūtum, ĕre. [<gr>καθαιρέω, καταβάλλω, ἐρείπω, κατα-</gr>"
+      },
+      "line_num": 83,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "003-image.jpg",
+      "detail": "003-detail.jpg",
+      "line": 83,
+      "targetY": [
+        2146,
+        2180
+      ],
+      "context": {
+        "image": "003-context.jpg",
+        "boundsY": [
+          2071,
+          2258
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c0106-L003",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0106",
+      "seg_line": 3,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>DESCISCO</hw>, īui, ītum, ĕre. [<gr>ἀφίστημι</gr>] <i>Deficere, transire ad</i>",
+        "B": "<hw>DESCISCO</hw>, ĭui, ītum, ĕre. [<gr>ἀφίστημι</gr>] <i>Deficere, transire ad</i>"
+      },
+      "line_num": 3,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "004-image.jpg",
+      "detail": "004-detail.jpg",
+      "line": 3,
+      "targetY": [
+        133,
+        167
+      ],
+      "context": {
+        "image": "004-context.jpg",
+        "boundsY": [
+          76,
+          242
+        ]
+      }
+    },
+    {
+      "id": "vowel-v3c0516-L003",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0516",
+      "seg_line": 3,
+      "tier": "S1",
+      "options": {
+        "A": "facetiae. <i>al.</i> Oblĭtae <i>ex</i> Oblino, <i>v. v.</i> Augustin. de Music. 4, 4 Suis",
+        "B": "facetiae. <i>al.</i> Oblītae <i>ex</i> Oblino, <i>v. v.</i> Augustin. de Music. 4, 4 Suis"
+      },
+      "line_num": 3,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "005-image.jpg",
+      "detail": "005-detail.jpg",
+      "line": 3,
+      "targetY": [
+        152,
+        186
+      ],
+      "context": {
+        "image": "005-context.jpg",
+        "boundsY": [
+          93,
+          257
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c0126-L065",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0126",
+      "seg_line": 65,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>DETRAHO</hw>, xi, ctum, ĕre. [<gr>καθαιρέω, ἀφαιρέω</gr>] <i>Auferre, quo-</i>",
+        "B": "<hw>DETRAHO</hw>, xi, ctum, ēre. [<gr>καθαιρέω, ἀφαιρέω</gr>] <i>Auferre, quo-</i>"
+      },
+      "line_num": 65,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "006-image.jpg",
+      "detail": "006-detail.jpg",
+      "line": 65,
+      "targetY": [
+        1686,
+        1725
+      ],
+      "context": {
+        "image": "006-context.jpg",
+        "boundsY": [
+          1612,
+          1796
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c0246-L051",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0246",
+      "seg_line": 53,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>DOCEO</hw>, ui, ctum, ēre. [<gr>διδάσκω, μαθητεύω</gr>] <i>Cognitionem dare</i>",
+        "B": "<hw>DOCEO</hw>, ui, ctum, ĕre. [<gr>διδάσκω, μαθητεύω</gr>] <i>Cognitionem dare</i>"
+      },
+      "line_num": 51,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "007-image.jpg",
+      "detail": "007-detail.jpg",
+      "line": 53,
+      "targetY": [
+        1389,
+        1432
+      ],
+      "context": {
+        "image": "007-context.jpg",
+        "boundsY": [
+          1316,
+          1507
+        ]
+      }
+    },
+    {
+      "id": "vowel-v3c0019-L045",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0019",
+      "seg_line": 45,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>LAETIFĬCOR</hw>, ări. Dep. [<gr>εὐφραίνομαι</gr>] <i>Laetus fio, sum.</i> Plaut.",
+        "B": "<hw>LAETIFĬCOR</hw>, āri. Dep. [<gr>εὐφραίνομαι</gr>] <i>Laetus fio, sum.</i> Plaut."
+      },
+      "line_num": 45,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "008-image.jpg",
+      "detail": "008-detail.jpg",
+      "line": 45,
+      "targetY": [
+        1197,
+        1236
+      ],
+      "context": {
+        "image": "008-context.jpg",
+        "boundsY": [
+          1120,
+          1310
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c1184-L099",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c1184",
+      "seg_line": 99,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>INTERLĬNO</hw>, īni, īui <i>siue</i> ēui, ĭtum, ĕre. [<gr>διαλείφω</gr>] <i>Stili</i>",
+        "B": "<hw>INTERLĬNO</hw>, īni, ĭui <i>siue</i> ēui, ĭtum, ĕre. [<gr>διαλείφω</gr>] <i>Stili</i>"
+      },
+      "line_num": 99,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "009-image.jpg",
+      "detail": "009-detail.jpg",
+      "line": 99,
+      "targetY": [
+        2559,
+        2593
+      ],
+      "context": {
+        "image": "009-context.jpg",
+        "boundsY": [
+          2482,
+          2669
+        ]
+      }
+    },
+    {
+      "id": "vowel-v1c1161-L025",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1161",
+      "seg_line": 25,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>CONNVGATOR</hw>, ōris. m. Augustin.",
+        "B": "<hw>CONNVGĀTOR</hw>, ōris. m. Augustin."
+      },
+      "line_num": 25,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "010-image.jpg",
+      "detail": "010-detail.jpg",
+      "line": 25,
+      "targetY": [
+        685,
+        725
+      ],
+      "context": {
+        "image": "010-context.jpg",
+        "boundsY": [
+          613,
+          804
+        ]
+      }
+    },
+    {
+      "id": "vowel-v3c0436-L007",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0436",
+      "seg_line": 8,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>NIDOR</hw>, ŏris. m. [<gr>κνίσσα</gr>] <i>Proprie dicitur Odor cuiuscunque rei</i>",
+        "B": "<hw>NIDOR</hw>, ōris. m. [<gr>κνίσσα</gr>] <i>Proprie dicitur Odor cuiuscunque rei</i>"
+      },
+      "line_num": 7,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "011-image.jpg",
+      "detail": "011-detail.jpg",
+      "line": 8,
+      "targetY": [
+        300,
+        337
+      ],
+      "context": {
+        "image": "011-context.jpg",
+        "boundsY": [
+          227,
+          411
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c0225-L091",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0225",
+      "seg_line": 91,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>DIVĂGOR</hw>, āri. Dep. [<gr>πλανῶμαι</gr>] <i>Oberro, huc illuc vagor.</i> La-",
+        "B": "<hw>DIVAGOR</hw>, āri. Dep. [<gr>πλανῶμαι</gr>] <i>Oberro, huc illuc vagor.</i> La-"
+      },
+      "line_num": 91,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "012-image.jpg",
+      "detail": "012-detail.jpg",
+      "line": 91,
+      "targetY": [
+        2336,
+        2376
+      ],
+      "context": {
+        "image": "012-context.jpg",
+        "boundsY": [
+          2260,
+          2451
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c0943-L059",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0943",
+      "seg_line": 59,
+      "tier": "S1",
+      "options": {
+        "A": "vinae. I. I. In Iure. II. VIR. I. D. QQ. Duumuir Iuri",
+        "B": "vinae. I. I. In Iure. ĪĪ. VIR. I. D. QQ. Duumuir Iuri"
+      },
+      "line_num": 59,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "013-image.jpg",
+      "detail": "013-detail.jpg",
+      "line": 59,
+      "targetY": [
+        1546,
+        1582
+      ],
+      "context": {
+        "image": "013-context.jpg",
+        "boundsY": [
+          1467,
+          1658
+        ]
+      }
+    },
+    {
+      "id": "vowel-v1c1118-L003",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1118",
+      "seg_line": 3,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>CONDELECTOR</hw>, āri. Condelector lege dei, <gr>συνήδομαι</gr> Vulg.",
+        "B": "<hw>CONDELECTOR</hw>, ări. Condelector lege dei, <gr>συνήδομαι</gr> Vulg."
+      },
+      "line_num": 3,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "014-image.jpg",
+      "detail": "014-detail.jpg",
+      "line": 3,
+      "targetY": [
+        147,
+        181
+      ],
+      "context": {
+        "image": "014-context.jpg",
+        "boundsY": [
+          89,
+          253
+        ]
+      }
+    },
+    {
+      "id": "vowel-v4c0391-L035",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0391",
+      "seg_line": 35,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>SENTĪSCO</hw>, ĕre. Meditatiuum. [<gr>αἰσθάνομαι</gr>] Lucret. 3, 394",
+        "B": "<hw>SENTISCO</hw>, ĕre. Meditatiuum. [<gr>αἰσθάνομαι</gr>] Lucret. 3, 394"
+      },
+      "line_num": 35,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "015-image.jpg",
+      "detail": "015-detail.jpg",
+      "line": 35,
+      "targetY": [
+        940,
+        980
+      ],
+      "context": {
+        "image": "015-context.jpg",
+        "boundsY": [
+          866,
+          1052
+        ]
+      }
+    },
+    {
+      "id": "vowel-v1c1089-L101",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1089",
+      "seg_line": 101,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>COMPRANDEO</hw>, ĕre. Saresb. Epist. 264.",
+        "B": "<hw>COMPRANDEO</hw>, ēre. Saresb. Epist. 264."
+      },
+      "line_num": 101,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "016-image.jpg",
+      "detail": "016-detail.jpg",
+      "line": 101,
+      "targetY": [
+        2596,
+        2628
+      ],
+      "context": {
+        "image": "016-context.jpg",
+        "boundsY": [
+          2521,
+          2702
+        ]
+      }
+    },
+    {
+      "id": "vowel-v3c0456-L009",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0456",
+      "seg_line": 9,
+      "tier": "S1",
+      "options": {
+        "A": "Incisum grandibus literis nomen in basi, <i>vid.</i> INCÏDO. Inclamare",
+        "B": "Incisum grandibus literis nomen in basi, <i>vid.</i> INCĪDO. Inclamare"
+      },
+      "line_num": 9,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "017-image.jpg",
+      "detail": "017-detail.jpg",
+      "line": 9,
+      "targetY": [
+        283,
+        318
+      ],
+      "context": {
+        "image": "017-context.jpg",
+        "boundsY": [
+          208,
+          391
+        ]
+      }
+    },
+    {
+      "id": "vowel-v3c0010-L045",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0010",
+      "seg_line": 45,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>LACTĬFER</hw>, a, um. Vet. Inscr. <i>Murator.</i> 70, 1 Lactifero Siluano.",
+        "B": "<hw>LACTIFER</hw>, a, um. Vet. Inscr. <i>Murator.</i> 70, 1 Lactifero Siluano."
+      },
+      "line_num": 45,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "018-image.jpg",
+      "detail": "018-detail.jpg",
+      "line": 45,
+      "targetY": [
+        1198,
+        1234
+      ],
+      "context": {
+        "image": "018-context.jpg",
+        "boundsY": [
+          1122,
+          1308
+        ]
+      }
+    },
+    {
+      "id": "vowel-v1c1124-L095",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1124",
+      "seg_line": 95,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>CONDŎCEO</hw>, ui, ctum, ēre. [<gr>συμπαιδεύω</gr>] <i>Plane et accurate</i>",
+        "B": "<hw>CONDŎCEO</hw>, ui, ctum, ĕre. [<gr>συμπαιδεύω</gr>] <i>Plane et accurate</i>"
+      },
+      "line_num": 95,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "019-image.jpg",
+      "detail": "019-detail.jpg",
+      "line": 95,
+      "targetY": [
+        2453,
+        2488
+      ],
+      "context": {
+        "image": "019-context.jpg",
+        "boundsY": [
+          2377,
+          2564
+        ]
+      }
+    },
+    {
+      "id": "vowel-v3c1095-L001",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c1095",
+      "seg_line": 1,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>PROFANĬTAS</hw>, ātis. f. Tertull. de Pall. 2 Vt autumat supe-",
+        "B": "<hw>PROFANĪTAS</hw>, ātis. f. Tertull. de Pall. 2 Vt autumat supe-"
+      },
+      "line_num": 1,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "020-image.jpg",
+      "detail": "020-detail.jpg",
+      "line": 1,
+      "targetY": [
+        72,
+        114
+      ],
+      "context": {
+        "image": "020-context.jpg",
+        "boundsY": [
+          72,
+          189
+        ]
+      }
+    },
+    {
+      "id": "vowel-v1c0530-L051",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c0530",
+      "seg_line": 53,
+      "tier": "S1",
+      "options": {
+        "A": "<i>nes index docet.</i> Quinctiliani <i>aetate obsoletum fuit</i> auēte, hauĕte vsi-",
+        "B": "<i>nes index docet.</i> Quinctiliani <i>aetate obsoletum fuit</i> auēte, hauēte vsi-"
+      },
+      "line_num": 51,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "021-image.jpg",
+      "detail": "021-detail.jpg",
+      "line": 53,
+      "targetY": [
+        1403,
+        1436
+      ],
+      "context": {
+        "image": "021-context.jpg",
+        "boundsY": [
+          1327,
+          1510
+        ]
+      }
+    },
+    {
+      "id": "vowel-v2c0039-L035",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0039",
+      "seg_line": 35,
+      "tier": "S1",
+      "options": {
+        "A": "ce deditus. Studio musarum deditus Claud. in Epithal. Palladii 46.",
+        "B": "ce deditus. Studio musarum deditus Claud. in Epîthal. Palladii 46."
+      },
+      "line_num": 35,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "022-image.jpg",
+      "detail": "022-detail.jpg",
+      "line": 35,
+      "targetY": [
+        935,
+        971
+      ],
+      "context": {
+        "image": "022-context.jpg",
+        "boundsY": [
+          860,
+          1047
+        ]
+      }
+    },
+    {
+      "id": "vowel-v3c0640-L069",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0640",
+      "seg_line": 69,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>OSTRACIAS</hw>, ae. m. <i>s.</i> <hw type=\"alt\">OSTRACĪTIS</hw>, ĭdis. f. [<gr>ὀστρα-</gr>",
+        "B": "<hw>OSTRACIAS</hw>, ae. m. <i>s.</i> <hw type=\"alt\">OSTRACĬTIS</hw>, ĭdis. f. [<gr>ὀστρα-</gr>"
+      },
+      "line_num": 69,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "023-image.jpg",
+      "detail": "023-detail.jpg",
+      "line": 69,
+      "targetY": [
+        1787,
+        1825
+      ],
+      "context": {
+        "image": "023-context.jpg",
+        "boundsY": [
+          1712,
+          1900
+        ]
+      }
+    },
+    {
+      "id": "vowel-v4c0867-L070",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0867",
+      "seg_line": 70,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>TRIQVĒTRVS</hw>, a, um. Adi. [<gr>τρίγωνος</gr>] <i>Triangularis, qualis litera</i>",
+        "B": "<hw>TRIQVĔTRVS</hw>, a, um. Adi. [<gr>τρίγωνος</gr>] <i>Triangularis, qualis litera</i>"
+      },
+      "line_num": 70,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "024-image.jpg",
+      "detail": "024-detail.jpg",
+      "line": 70,
+      "targetY": [
+        1813,
+        1851
+      ],
+      "context": {
+        "image": "024-context.jpg",
+        "boundsY": [
+          1741,
+          1925
+        ]
+      }
+    }
+  ],
+  "columns": {
+    "v3c0809": {
+      "image": "v3c0809.jpg",
+      "height": 2767
+    },
+    "v4c0143": {
+      "image": "v4c0143.jpg",
+      "height": 2767
+    },
+    "v2c0190": {
+      "image": "v2c0190.jpg",
+      "height": 2767
+    },
+    "v2c0106": {
+      "image": "v2c0106.jpg",
+      "height": 2767
+    },
+    "v3c0516": {
+      "image": "v3c0516.jpg",
+      "height": 2767
+    },
+    "v2c0126": {
+      "image": "v2c0126.jpg",
+      "height": 2767
+    },
+    "v2c0246": {
+      "image": "v2c0246.jpg",
+      "height": 2767
+    },
+    "v3c0019": {
+      "image": "v3c0019.jpg",
+      "height": 2767
+    },
+    "v2c1184": {
+      "image": "v2c1184.jpg",
+      "height": 2767
+    },
+    "v1c1161": {
+      "image": "v1c1161.jpg",
+      "height": 2767
+    },
+    "v3c0436": {
+      "image": "v3c0436.jpg",
+      "height": 2767
+    },
+    "v2c0225": {
+      "image": "v2c0225.jpg",
+      "height": 2767
+    },
+    "v2c0943": {
+      "image": "v2c0943.jpg",
+      "height": 2767
+    },
+    "v1c1118": {
+      "image": "v1c1118.jpg",
+      "height": 2767
+    },
+    "v4c0391": {
+      "image": "v4c0391.jpg",
+      "height": 2767
+    },
+    "v1c1089": {
+      "image": "v1c1089.jpg",
+      "height": 2767
+    },
+    "v3c0456": {
+      "image": "v3c0456.jpg",
+      "height": 2767
+    },
+    "v3c0010": {
+      "image": "v3c0010.jpg",
+      "height": 2767
+    },
+    "v1c1124": {
+      "image": "v1c1124.jpg",
+      "height": 2767
+    },
+    "v3c1095": {
+      "image": "v3c1095.jpg",
+      "height": 2767
+    },
+    "v1c0530": {
+      "image": "v1c0530.jpg",
+      "height": 2767
+    },
+    "v2c0039": {
+      "image": "v2c0039.jpg",
+      "height": 2767
+    },
+    "v3c0640": {
+      "image": "v3c0640.jpg",
+      "height": 2767
+    },
+    "v4c0867": {
+      "image": "v4c0867.jpg",
+      "height": 2767
+    }
+  }
+}

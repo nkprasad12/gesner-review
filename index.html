@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Review readings from Gesner’s 1749 Latin and Greek dictionary.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Gesner 1749 · Phone review</title>
+<link rel="stylesheet" href="index.css?v=49ca36ca6c">
+<link rel="manifest" href="manifest.webmanifest?v=49ca36ca6c">
+<link rel="icon" href="icon-192.png">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6ef" media="(prefers-color-scheme: light)">
+<script defer src="github.js?v=49ca36ca6c"></script>
+<script defer src="answers.js?v=49ca36ca6c"></script>
+<script defer src="reader.js?v=49ca36ca6c"></script>
+<header><h1><a href="./">Gesner 1749</a></h1><a id="home" href="./" aria-label="All review pages">‹</a><div id="landTools" aria-label="Scan tools"><button type="button" id="landZoom" aria-pressed="false" hidden>Zoom</button><button type="button" id="landContext" aria-expanded="false" aria-controls="context">Context</button><button type="button" id="landColumn" aria-haspopup="dialog">Column</button></div><button id="settings" aria-label="Settings">Settings</button></header>
+<dialog id="preferences" aria-labelledby="settingsTitle">
+<header><h2 id="settingsTitle">Settings</h2><button id="dismiss">Close</button></header>
+<section>
+<h3>Display</h3>
+<div class="setting">
+<span class="setting-label" id="themeLabel">Theme</span>
+<div id="themeControl" class="segmented" role="group" aria-labelledby="themeLabel">
+<button type="button" data-theme-choice="auto" aria-pressed="false">Auto</button>
+<button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+<button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+</div>
+</div>
+<div class="setting">
+<span class="setting-label" id="scanFilterLabel">Scans in dark mode</span>
+<div id="scanFilterControl" class="segmented" role="group" aria-labelledby="scanFilterLabel">
+<button type="button" data-scan-choice="invert" aria-pressed="false">Inverted</button>
+<button type="button" data-scan-choice="dim" aria-pressed="false">Dimmed</button>
+<button type="button" data-scan-choice="original" aria-pressed="false">Original</button>
+</div>
+</div>
+<h3>GitHub</h3>
+<p>Use a short-lived fine-grained token for <strong>nkprasad12/gesner-review</strong> only, with Contents read and write.</p>
+<label for="token">Personal access token</label>
+<input id="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="none">
+<p>Testing saves a valid token on this device. All sites on nkprasad12.github.io share this browser storage. Use only on a trusted device.</p>
+<label for="expiry">Remind me before token expiry</label>
+<input type="date" id="expiry">
+<nav><button id="test">Test token</button><button id="forget">Forget token</button></nav>
+<p id="tokenStatus" role="status"></p>
+</section>
+</dialog>
+<main>
+<p id="reminder" role="status" hidden></p>
+<section id="landing" hidden><h2>Active reviews</h2><div id="pages"></div></section>
+<p id="position" aria-live="polite">Loading review…</p>
+<section id="review" hidden>
+<progress id="progress" aria-label="Answered cards"></progress>
+<h2 id="question"></h2>
+<p id="caption"></p>
+<div id="pinned">
+<div id="detailFrame" class="scan-frame" hidden><img id="detail" hidden alt="Detail of the disputed reading"></div>
+<div id="zoom" class="scan-frame"><img id="scan" alt="Enlarged scan detail"></div>
+<div id="contextWrap" hidden>
+<div id="contextHeader" class="land-only"><span id="contextLabel"></span><span id="contextLine"></span></div>
+<div id="context" class="evidence" hidden>
+<img id="excerpt" alt="Seven lines of context with the target highlighted">
+<span class="marker"></span>
+</div>
+</div>
+<div id="tools">
+<button id="more" aria-expanded="false" aria-controls="context">More context</button>
+<button id="openColumn" aria-haspopup="dialog">Show column</button>
+</div>
+</div>
+<div id="spanBar" class="land-only" hidden>
+<div id="spanTabs" role="tablist" aria-label="Disputed spans"></div>
+<span class="span-sep" aria-hidden="true"></span>
+<div id="spanPreview"></div>
+</div>
+<p id="preview" hidden></p>
+<div id="choices"></div>
+<div id="landMeta" class="land-only"></div>
+<div id="landFooter" class="land-only">
+<div class="land-nav-group">
+<button type="button" id="landNext" disabled>Next</button>
+<button type="button" id="landBack">Back</button>
+</div>
+<span class="land-divider" aria-hidden="true"></span>
+<div id="landActions" class="land-action-group"></div>
+</div>
+<nav id="primaryNav"><button id="next" disabled>Next</button><button id="back">Back</button></nav>
+<nav id="secondaryNav"><button id="finishReview">Finish</button><button id="jump">Next unanswered</button></nav>
+<button id="draft">Save draft to public GitHub</button>
+</section>
+<section id="finish" hidden>
+<h2>Submit completed review</h2>
+<p>Submit to the public GitHub inbox. If needed, add a token in Settings.</p>
+<button id="submit">Submit answers</button>
+<nav><button id="edit">Review again</button><button id="download">Download JSON</button></nav>
+<p id="filename" role="status"></p>
+<details><summary>Manual upload fallback</summary><p><a id="upload" target="_blank" rel="noopener">Open GitHub upload page ↗</a></p></details>
+</section>
+<p id="receipt" role="status"></p>
+<p role="alert" id="error"></p>
+</main>
+<dialog id="columnView" aria-labelledby="columnTitle">
+<header><strong id="columnTitle"></strong><button id="closeColumn">Close</button></header>
+<div id="viewport">
+<div id="full" class="evidence">
+<img id="columnScan" alt="Full column with the target highlighted">
+<span class="marker"></span>
+</div>
+<div id="columnError" role="alert"></div>
+</div>
+</dialog>
+<dialog id="editorSheet" aria-labelledby="sheetTitle">
+<div class="sheet-bar">
+<button type="button" id="sheetDone">Done</button>
+<strong id="sheetTitle"></strong>
+<span id="sheetLoc"></span>
+<span class="sheet-spacer"></span>
+<button type="button" id="sheetZoom" aria-pressed="false" hidden>Zoom</button>
+<button type="button" id="sheetMode" hidden></button>
+</div>
+<div id="sheetScanFrame" class="scan-frame">
+<img id="sheetScan" alt="Scan reference">
+</div>
+<div class="sheet-input-row">
+<textarea id="sheetInput" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+<div id="sheetFrom" class="sheet-side-btns" hidden></div>
+</div>
+<p id="sheetHint"></p>
+</dialog>
+<dialog id="infoSheet" aria-labelledby="infoTitle">
+<header><button type="button" id="infoClose">Done</button><strong id="infoTitle"></strong></header>
+<div id="infoBody"></div>
+</dialog>
+<footer>Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — <a href="https://mateo.uni-mannheim.de/camenaref/gesner.html">https://mateo.uni-mannheim.de/camenaref/gesner.html</a></footer>
+</html>
