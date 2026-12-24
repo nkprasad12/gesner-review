@@ -1,0 +1,436 @@
+{
+  "packet": "2026-12-24l",
+  "submission": "765b264d-c020-447c-be1f-aa55e08d5cc5",
+  "exported_at": "2026-12-24T15:49:44.101Z",
+  "answered_count": 25,
+  "answered_cards": 25,
+  "total_cards": 25,
+  "total_items": 25,
+  "answers": [
+    {
+      "id": "unseen-v1c0187-L078",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0187",
+      "seg_line": 78,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Cluent. Simplex in iudicium causa, certa res, verum crimen allatum",
+      "note": null,
+      "options": {
+        "A": "Cluent. Simplex in iudicium causa, certa res, verum crimen allatum",
+        "B": "Cluent. Simplex in iudicium caussa, certa res, verum crimen allatum"
+      },
+      "line_num": 78,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0340-L103",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0340",
+      "seg_line": 103,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>ab</i> Horatio <i>dicitur</i> Carm. 2, 11, 21 <gr>κατάκλειστος</gr>. <i>Sic Salm. ad</i> Tertull.",
+      "note": null,
+      "options": {
+        "A": "<i>ab</i> Horatio <i>dicitur</i> Carm. 2, 11, 21 <gr>κατάκλειστος</gr>. <i>Sic Salm. ad</i> Tertull.",
+        "B": "<i>ab</i> Horatio <i>dicitur</i> Carm. 2, 11, 21 <gr>κατάκλεισος</gr>. <i>Sic</i> Salm. <i>ad</i> Tertull."
+      },
+      "line_num": 103,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c1112-L052",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c1112",
+      "seg_line": 53,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>VRNA</hw>, ae. f. [<gr>κάλπη, στάμνος</gr>] <i>Vas aquarium.</i> Dicta <i>Secundum</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>VRNA</hw>, ae. f. [<gr>κάλπη, σάμνος</gr>] <i>Vas aquarium.</i> Dicta <i>Secundum</i>",
+        "B": "<hw>VRNA</hw>, ae. f. [<gr>κάλπη, στάμνος</gr>] <i>Vas aquarium.</i> Dicta <i>Secundum</i>"
+      },
+      "line_num": 52,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0718-L080",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0718",
+      "seg_line": 80,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "excessit, XVIII Cal. Ianuar. tantum quod exoriente sole, paene vt ra-",
+      "note": null,
+      "options": {
+        "A": "excessit, XVIII Cal. Ianuar. tantum quod exoriente sole, paene vt ra-",
+        "B": "excessit, X III Cal. Ianuar. tantum quod exoriente sole, paene vt ra-"
+      },
+      "line_num": 80,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c1024-L082",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c1024",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vt graciles sient. Praecordia vincta ferro, <i>vid.</i> PRAECORDIA.",
+      "note": "Low conf",
+      "options": {
+        "A": "vt graciles sient. Praecordia vincta ferro, <i>vid.</i> PRAECORDIA.",
+        "B": "vt graciles fient. Praecordia vincta ferro, <i>vid.</i> PRAECORDIA."
+      },
+      "line_num": 82,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1015-L090",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1015",
+      "seg_line": 90,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>COLLVGEO</hw>, <i>vel</i> <hw type=\"alt\">CONLVGEO</hw>, ēre. <i>Vna lugere.</i> Cael. Au-",
+      "note": "Low conf on breve",
+      "options": {
+        "A": "<hw>COLLVGEO</hw>, <i>vel</i> <hw type=\"alt\">CONLVGEO</hw>, ēre. <i>Vna lugere.</i> Cael. Au-",
+        "B": "<hw>COLLVGEO</hw>, <i>vel</i> <hw>CONLVGEO</hw>, ĕre. <i>Vna lugere.</i> Cael. Au-"
+      },
+      "line_num": 90,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0207-L060",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0207",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<gr>μοι παίδων ἀδόλου χροὸς, ἤρεσε γύψου Χρίσματα</gr>, <i>etc. Mihi, Gesnero, haud</i>",
+      "note": null,
+      "options": {
+        "A": "<gr>μοι παίδων ἀδόλου χροὸς, ἤρεσε γύψου Χρίσματα</gr>, <i>etc. Mihi, Gesnero, haud</i>",
+        "B": "<gr>μοι παίδων ἀδόλῳ χροὸς, ἤρεσε γύψου Χρίσματα</gr>, <i>etc. Mihi, Gesnero, haud</i>"
+      },
+      "line_num": 60,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c1018-L044",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c1018",
+      "seg_line": 44,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "quam si in bonis duxero, fortioremque in patiendo dolore, si eum",
+      "note": null,
+      "options": {
+        "A": "quam si in bonis duxero, fortioremque in patiendo dolore, si eum",
+        "B": "quam si in bonis duxero, fortioremque in patiundo dolore, si eum"
+      },
+      "line_num": 44,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0055-L071",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0055",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "R. 1, 13, 4 <i>interpretatur Scaliger, vtpote cum melius sit,</i> <gr>ἅτε δὴ κρεῖττον</gr>",
+      "note": null,
+      "options": {
+        "A": "R. 1, 13, 4 <i>interpretatur Scaliger, vtpote cum melius sit,</i> <gr>ἅτε δὴ κρᾶττον</gr>",
+        "B": "R. 1, 13, 4 <i>interpretatur Scaliger, vtpote cum melius sit,</i> <gr>ἅτε δὴ κρεῖττον</gr>"
+      },
+      "line_num": 71,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0576-L073",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0576",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OLYMPIĂCVS</hw>, a, um. Adi. [<gr>Ὀλυμπιακὸς</gr>] Olympiacum cer-",
+      "note": null,
+      "options": {
+        "A": "<hw>OLYMPIĂCVS</hw>, a, um. Adi. [<gr>Ὀλυμπιακὸς</gr>] Olympiacum cer-",
+        "B": "<hw>OLYMPI[?]ĂCVS</hw>, a, um. Adi. [<gr>Ὀλυμπιακὸς</gr>] Olympiacum cer-"
+      },
+      "line_num": 73,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0354-L008",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0354",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SEBVM</hw>, i. n. [<gr>στέαρ</gr>] <i>vid.</i> SEVVM. <i>Vnde,</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SEBVM</hw>, i. n. [<gr>στέαρ</gr>] <i>vid.</i> SEVVM. <i>Vnde,</i>",
+        "B": "<hw>SEBVM</hw>, i. n. [<gr>σέαρ</gr>] <i>vid.</i> SEVVM. <i>Vnde,</i>"
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0471-L100",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0471",
+      "seg_line": 100,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Caes. Bell. Gall. 7, 73 Simul confirmandi et stabiliendi causa singuli",
+      "note": null,
+      "options": {
+        "A": "Caes. Bell. Gall. 7, 73 Simul confirmandi et stabiliendi causa singuli",
+        "B": "Caes. Bell. Gall. 7, 73 Simul confirmandi et stabiliendi caussa singuli"
+      },
+      "line_num": 100,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c1198-L087",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c1198",
+      "seg_line": 87,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "testatus. Intestati proprie appellantur, Qui quum possent testamen-",
+      "note": null,
+      "options": {
+        "A": "testatus. Intestati proprie appelluntur, Qui quum possent testamen-",
+        "B": "testatus. Intestati proprie appellantur, Qui quum possent testamen-"
+      },
+      "line_num": 87,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0440-L023",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0440",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>NILIS</hw>, ĭdis. f. [<gr>Νειλὶς</gr>] Lacus est inferioris Mauritaniae, non",
+      "note": null,
+      "options": {
+        "A": "<hw>NILIS</hw>, ĭdis. f. [<gr>Νειλὶς</gr>] Lacus est inferioris Mauritaniae, non",
+        "B": "<hw>NILIS</hw>, ĭdis. f. [<gr>Νεῖλις</gr>] Lacus est inferioris Mauritaniae, non"
+      },
+      "line_num": 23,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0914-L035",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0914",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>in prouincias aduenientibus honoris causa dabatur, non tanquam debitum</i>",
+      "note": null,
+      "options": {
+        "A": "<i>in prouincias aduenientibus honoris causa dabatur, non tanquam debitum</i>",
+        "B": "<i>in prouincias aduenientibus honoris caussa dabatur, non tanquam debitum</i>"
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0958-L058",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0958",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "erunt. <i>Sed maior, vt videtur, auctoritas ibi tuetur</i> profecta.",
+        "B": "erunt. <i>Sed maior, vt videtur, auctoritas ibi tuetur</i> prosecta."
+      },
+      "line_num": 58,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0464-L060",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0464",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "audire possumus? <i>Et mox</i> Quanto artificio esset sensus nostros men-",
+      "note": null,
+      "options": {
+        "A": "audire possimus? <i>Et mox</i> Quanto artificio esset sensus nostros men-",
+        "B": "audire possumus? <i>Et mox</i> Quanto artificio esset sensus nostros men-"
+      },
+      "line_num": 60,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1016-L056",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1016",
+      "seg_line": 56,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Inserere colla laqueis, <i>Strangulare</i> Sen. Theb. 148. Intendere vin-",
+      "note": null,
+      "options": {
+        "A": "Inferere colla laqueis, <i>Strangulare</i> Sen. Theb. 148. Intendere vin-",
+        "B": "Inserere colla laqueis, <i>Strangulare</i> Sen. Theb. 148. Intendere vin-"
+      },
+      "line_num": 56,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0381-L062",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0381",
+      "seg_line": 62,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SEMĪPEDĀNEVS</hw>, a, um. <i>Idem.</i> Columel. 4, 1 Abunde est,",
+      "note": null,
+      "options": {
+        "A": "<hw>SEMĬPEDĀNEVS</hw>, a, um. <i>Idem.</i> Columel. 4, 1 Abunde est,",
+        "B": "<hw>SEMĪPEDĀNEVS</hw>, a, um. <i>Idem.</i> Columel. 4, 1 Abunde est,"
+      },
+      "line_num": 62,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0182-L009",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0182",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DIMŎVEO</hw>, ōui, ōtum, ēre. [<gr>διακινέω, ἀποκινέω</gr>] <i>Idem signi-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DIMŎVEO</hw>, ōui, ōtum, ēre. [<gr>διακινέω, ἀποκινέω</gr>] <i>Idem signi-</i>",
+        "B": "<hw>DIMŎVEO</hw>, ŏui, ŏtum, ēre. [<gr>διακινέω, ἀποκινέω</gr>] <i>Idem signi-</i>"
+      },
+      "line_num": 9,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1225-L035",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1225",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vel Vasis contusis, vel qua alia ex causa Vlp. l. 1 in princip. D. de peric.",
+      "note": null,
+      "options": {
+        "A": "vel Vasis contusis, vel qua alia ex causa Vlp. l. 1 in princip. D. de peric.",
+        "B": "vel Vasis contusis, vel qua alia ex caussa Vlp. l. 1 in princip. D. de peric."
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c1261-L007",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c1261",
+      "seg_line": 7,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "62 <i>pr.</i> Cic. pro Cluent. 91 Multam petiuit, qua lege? quod in le-",
+      "note": null,
+      "options": {
+        "A": "62 <i>pr.</i> Cic. pro Cluent. 91 Multam petiuit, qua lege? quod in le-",
+        "B": "62 <i>pr.</i> Cic. pro Cluent. 91 Multam petiit, qua lege? quod in le-"
+      },
+      "line_num": 7,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0622-L054",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0622",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SVBVERSVS</hw>, a, um. Partic. [<gr>κατεστραμμένος</gr>] <i>Vt,</i> Maiestas soliorum",
+      "note": null,
+      "options": {
+        "A": "<hw>SVBVERSVS</hw>, a, um. Partic. [<gr>κατεστραμμένος</gr>] <i>Vt,</i> Maiestas foliorum",
+        "B": "<hw>SVBVERSVS</hw>, a, um. Partic. [<gr>κατεστραμμένος</gr>] <i>Vt,</i> Maiestas soliorum"
+      },
+      "line_num": 54,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1149-L079",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1149",
+      "seg_line": 79,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "c. 40 Compatimur, vti et conglorificemur, <i>etc.</i>",
+      "note": null,
+      "options": {
+        "A": "c. 40 Compatimus, vti et conglorificemur, <i>etc.</i>",
+        "B": "c. 40 Compatimur, vti et conglorificemur, <i>etc.</i>"
+      },
+      "line_num": 79,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0906-L051",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0906",
+      "seg_line": 51,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>HISTORĬCVS</hw>, i. m. [<gr>ἱστοριογράφος, ἱστορικὸς</gr>] <i>Historiarum scri-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>HISTORĬCVS</hw>, i. m. [<gr>ἱστοριογράφος, ἱστορικὸς</gr>] <i>Historiarum scri-</i>",
+        "B": "<hw>HISTORÏCVS</hw>, i. m. [<gr>ἱστοριογράφος, ἱστορικὸς</gr>] <i>Historiarum scri-</i>"
+      },
+      "line_num": 51,
+      "corrected_text": null
+    }
+  ]
+}
