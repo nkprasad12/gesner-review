@@ -1,0 +1,436 @@
+{
+  "packet": "2026-12-24n",
+  "submission": "39cfccad-a6c7-4065-ac3b-655288a1d5b7",
+  "exported_at": "2026-12-24T21:14:15.087Z",
+  "answered_count": 25,
+  "answered_cards": 25,
+  "total_cards": 25,
+  "total_items": 25,
+  "answers": [
+    {
+      "id": "vowel-v3c0509-L072",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0509",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>OBGANNIO</hw>, <i>vel</i> <hw type=\"alt\">OGGANNIO</hw>, īui, ĭtum, īre. [<gr>ἐπικνυζάω</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>OBGANNIO</hw>, <i>vel</i> <hw type=\"alt\">OGGANNIO</hw>, ĭui, ĭtum, īre. [<gr>ἐπικνυζάω</gr>]",
+        "B": "<hw>OBGANNIO</hw>, <i>vel</i> <hw type=\"alt\">OGGANNIO</hw>, īui, ĭtum, īre. [<gr>ἐπικνυζάω</gr>]"
+      },
+      "line_num": 72,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0981-L045",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0981",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>IMBRICITOR</hw>, ōris. m. <i>Pluuiosus, forte quasi imbres ciens, aut</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>IMBRICITOR</hw>, ōris. m. <i>Pluuiosus, forte quasi imbres ciens, aut</i>",
+        "B": "<hw>IMBRICITOR</hw>, ŏris. m. <i>Pluuiosus, forte quasi imbres ciens, aut</i>"
+      },
+      "line_num": 45,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0383-L014",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0383",
+      "seg_line": 14,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>EPISTĂTES</hw>, ae. m. [<gr>ἐπιστάτης</gr>] <i>Dicitur Procurator ac prae-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>EPISTĀTES</hw>, ae. m. [<gr>ἐπιστάτης</gr>] <i>Dicitur Procurator ac prae-</i>",
+        "B": "<hw>EPISTĂTES</hw>, ae. m. [<gr>ἐπιστάτης</gr>] <i>Dicitur Procurator ac prae-</i>"
+      },
+      "line_num": 14,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0937-L009",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0937",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>VEHICVLATIO</hw>, ōnis. f. Vet. numus <i>apud Spanhem. Diss.</i> 13",
+      "note": null,
+      "options": {
+        "A": "<hw>VEHICVLATIO</hw>, õnis. f. Vet. numus <i>apud Spanhem. Diss.</i> 13",
+        "B": "<hw>VEHICVLATIO</hw>, ōnis. f. Vet. numus <i>apud Spanhem. Diss.</i> 13"
+      },
+      "line_num": 9,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c1005-L029",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1005",
+      "seg_line": 29,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "collapsi dicuntur, <i>quum est ŏmnino exstinctus ignis</i> Virg. Aen. 6, 226",
+      "note": null,
+      "options": {
+        "A": "collapsi dicuntur, <i>quum est ŏmnino exstinctus ignis</i> Virg. Aen. 6, 226",
+        "B": "collapsi dicuntur, <i>quum est ōmnino exstinctus ignis</i> Virg. Aen. 6, 226"
+      },
+      "line_num": 29,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c0200-L076",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c0200",
+      "seg_line": 81,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>AGĔSIS</hw>, <i>Idem:</i> SIS <i>illud enim ex</i> Si vis <i>contractum, de quo s. l.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>AGĔSIS</hw>, <i>Idem:</i> SIS <i>illud enim ex</i> Si vis <i>contractum, de quo s. l.</i>",
+        "B": "<hw>AGĒSIS</hw>, <i>Idem:</i> SIS <i>illud enim ex</i> Si vis <i>contractum, de quo s. l.</i>"
+      },
+      "line_num": 76,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0114-L071",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0114",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DESORBEO</hw>, ēre. Vortex eius ad inferos desorbet Tertull. de",
+      "note": null,
+      "options": {
+        "A": "<hw>DESORBEO</hw>, ĕre. Vortex eius ad inferos desorbet Tertull. de",
+        "B": "<hw>DESORBEO</hw>, ēre. Vortex eius ad inferos desorbet Tertull. de"
+      },
+      "line_num": 71,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c0230-L075",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c0230",
+      "seg_line": 77,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>AHĒNIPES</hw>, siue <hw type=\"alt\">AĒNĬPES</hw>, ĕdis. <i>Duras vngulas habens.</i> vt,",
+      "note": null,
+      "options": {
+        "A": "<hw>AHĒNIPES</hw>, siue <hw type=\"alt\">AĒNĬPES</hw>, ĕdis. <i>Duras vngulas habens.</i> vt,",
+        "B": "<hw>AHĒNĬPES</hw>, siue <hw type=\"alt\">AĒNĬPES</hw>, ĕdis. <i>Duras vngulas habens.</i> vt,"
+      },
+      "line_num": 75,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0880-L072",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0880",
+      "seg_line": 72,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PIETATICVLTRIX</hw>, īcis. f. <i>Quae pia est erga parentes.</i> Pe-",
+      "note": null,
+      "options": {
+        "A": "<hw>PIETATICVLTRIX</hw>, ĭcis. f. <i>Quae pia est erga parentes.</i> Pe-",
+        "B": "<hw>PIETATICVLTRIX</hw>, īcis. f. <i>Quae pia est erga parentes.</i> Pe-"
+      },
+      "line_num": 72,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c1255-L042",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1255",
+      "seg_line": 42,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CORONĀTOR</hw>, ōris. m. Augustin.",
+      "note": null,
+      "options": {
+        "A": "<hw>CORONĀTOR</hw>, ōris. m. Augustin.",
+        "B": "<hw>CORONÁTOR</hw>, ōris. m. Augustin."
+      },
+      "line_num": 42,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c0499-L023",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c0499",
+      "seg_line": 23,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>ASTITVO</hw>, s. <hw type=\"alt\">ADSTITVO</hw>, ui, ūtum, ĕre. <i>Ex</i> Ad <i>et</i> Statuo,",
+      "note": null,
+      "options": {
+        "A": "<hw>ASTITVO</hw>, s. <hw type=\"alt\">ADSTITVO</hw>, ui, ŭtum, ĕre. <i>Ex</i> Ad <i>et</i> Statuo,",
+        "B": "<hw>ASTITVO</hw>, s. <hw type=\"alt\">ADSTITVO</hw>, ui, ūtum, ĕre. <i>Ex</i> Ad <i>et</i> Statuo,"
+      },
+      "line_num": 23,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c0126-L047",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c0126",
+      "seg_line": 53,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ADRAMYTTĒON</hw>, <i>vel</i> <hw type=\"alt\">ADRAMYTTIVM</hw>, [<gr>Ἀδραμύττειον</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>ADRAMYTTĒON</hw>, <i>vel</i> <hw type=\"alt\">ADRAMYTTIVM</hw>, [<gr>Ἀδραμύττειον</gr>]",
+        "B": "<hw>ADRAMYTTĒON</hw>, <i>vel</i> <hw type=\"alt\">ADRAMYTTĪVM</hw>, [<gr>Ἀδραμύττειον</gr>]"
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0397-L023",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0397",
+      "seg_line": 23,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SEPIO</hw>, sepīui, sepītum, vel sepsi, septum, īre. [<gr>φράττω, περιοικοδο-</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>SEPIO</hw>, sepīui, sepītum, vel sepsi, septum, īre. [<gr>φράττω, περιοικοδο-</gr>",
+        "B": "<hw>SEPIO</hw>, sepĩui, sepītum, vel sepsi, septum, īre. [<gr>φράττω, περιοικοδο-</gr>"
+      },
+      "line_num": 23,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0374-L044",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0374",
+      "seg_line": 44,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SELĬGO</hw>, ēgi, ectum, ĕre. [<gr>ἀποκρίνω</gr>] <i>Seorsum legere, secernere.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SELĬGO</hw>, ēgi, ectum, ĕre. [<gr>ἀποκρίνω</gr>] <i>Seorsum legere, secernere.</i>",
+        "B": "<hw>SELĬGO</hw>, ĕgi, ectum, ĕre. [<gr>ἀποκρίνω</gr>] <i>Seorsum legere, secernere.</i>"
+      },
+      "line_num": 44,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c0874-L021",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c0874",
+      "seg_line": 21,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CHAMAETRACHĒA</hw>, ae. f. <i>Cancer.</i> Plin. 32, 11. <i>Sed Har-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>CHAMAETRACHÉA</hw>, ae. f. <i>Cancer.</i> Plin. 32, 11. <i>Sed Har-</i>",
+        "B": "<hw>CHAMAETRACHĒA</hw>, ae. f. <i>Cancer.</i> Plin. 32, 11. <i>Sed Har-</i>"
+      },
+      "line_num": 21,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0680-L082",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0680",
+      "seg_line": 82,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PĀPĬLIO</hw>, ōnis. m. <i>Inter Vermiculos alatos numeratur, quo nul-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PĀPĬLIO</hw>, ŏnis. m. <i>Inter Vermiculos alatos numeratur, quo nul-</i>",
+        "B": "<hw>PĀPĬLIO</hw>, ōnis. m. <i>Inter Vermiculos alatos numeratur, quo nul-</i>"
+      },
+      "line_num": 82,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0678-L047",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0678",
+      "seg_line": 47,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PANTHĔA</hw>, <i>quasi dicas</i> <gr>πανθέατος</gr>, <i>Omnium visu digna. Hoc</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PANTHĒA</hw>, <i>quasi dicas</i> <gr>πανθέατος</gr>, <i>Omnium visu digna. Hoc</i>",
+        "B": "<hw>PANTHĔA</hw>, <i>quasi dicas</i> <gr>πανθέατος</gr>, <i>Omnium visu digna. Hoc</i>"
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0207-L039",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0207",
+      "seg_line": 39,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>RHETOR</hw>, ŏris. m. <i>Accus.</i> Rhetorem <i>vel</i> Rhetora. [<gr>ῥήτωρ</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>RHETOR</hw>, ōris. m. <i>Accus.</i> Rhetorem <i>vel</i> Rhetora. [<gr>ῥήτωρ</gr>]",
+        "B": "<hw>RHETOR</hw>, ŏris. m. <i>Accus.</i> Rhetorem <i>vel</i> Rhetora. [<gr>ῥήτωρ</gr>]"
+      },
+      "line_num": 39,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0610-L016",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0610",
+      "seg_line": 16,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SVBRECTIO</hw>, ōnis. f. Cael. Aurel. Acut. 3, 2 Subrectio infle-",
+      "note": null,
+      "options": {
+        "A": "<hw>SVBRECTIO</hw>, ōnis. f. Cael. Aurel. Acut. 3, 2 Subrectio infle-",
+        "B": "<hw>SVBRECTIO</hw>, õnis. f. Cael. Aurel. Acut. 3, 2 Subrectio infle-"
+      },
+      "line_num": 16,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0519-L030",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0519",
+      "seg_line": 32,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OBŎLEO</hw>, <i>et</i> <hw type=\"alt\">OBOLESCO</hw>, ui <i>et</i> ĕui, ĕre, escere. [<gr>ἀπόζω</gr>]",
+      "note": "Low conf",
+      "options": {
+        "A": "<hw>OBŎLEO</hw>, <i>et</i> <hw type=\"alt\">OBOLESCO</hw>, ui <i>et</i> ĕui, ĕre, escere. [<gr>ἀπόζω</gr>]",
+        "B": "<hw>OBŎLEO</hw>, <i>et</i> <hw type=\"alt\">OBOLESCO</hw>, ui <i>et</i> ēui, ēre, escere. [<gr>ἀπόζω</gr>]"
+      },
+      "line_num": 30,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0451-L103",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0451",
+      "seg_line": 105,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>NOCEO</hw>, ui, ĭtum, ĕre. [<gr>βλάπτω</gr>] <i>Damnum vel malum quodcunque</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>NOCEO</hw>, ui, ĭtum, ēre. [<gr>βλάπτω</gr>] <i>Damnum vel malum quodcunque</i>",
+        "B": "<hw>NOCEO</hw>, ui, ĭtum, ĕre. [<gr>βλάπτω</gr>] <i>Damnum vel malum quodcunque</i>"
+      },
+      "line_num": 103,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0440-L035",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0440",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Georg. 3, 29. Iocosus Ouid. Trist. 1, 2, 80. Lagaeus Lucan. 1,",
+      "note": null,
+      "options": {
+        "A": "Georg. 3, 29. Iocosus Ouid. Trist. 1, 2, 80. Lagâeus Lucan. 1,",
+        "B": "Georg. 3, 29. Iocosus Ouid. Trist. 1, 2, 80. Lagaeus Lucan. 1,"
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0609-L071",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0609",
+      "seg_line": 71,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SVBREPO</hw>, <i>vel</i> <hw type=\"alt\">SVRREPO</hw>, psi, ptum, ĕre. [<gr>ὑφέρπω, ὑφερπύζω</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>SVBRËPO</hw>, <i>vel</i> <hw type=\"alt\">SVRREPO</hw>, psi, ptum, ĕre. [<gr>ὑφέρπω, ὑφερπύζω</gr>]",
+        "B": "<hw>SVBREPO</hw>, <i>vel</i> <hw type=\"alt\">SVRREPO</hw>, psi, ptum, ĕre. [<gr>ὑφέρπω, ὑφερπύζω</gr>]"
+      },
+      "line_num": 71,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0655-L020",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0655",
+      "seg_line": 20,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SVPERDO</hw>, dĕdi, dătum, ăre. [<gr>ἐπιτίθημι</gr>] Cels. 7, 2 Purgatio-",
+      "note": null,
+      "options": {
+        "A": "<hw>SVPERDO</hw>, dĕdi, dătum, āre. [<gr>ἐπιτίθημι</gr>] Cels. 7, 2 Purgatio-",
+        "B": "<hw>SVPERDO</hw>, dĕdi, dătum, ăre. [<gr>ἐπιτίθημι</gr>] Cels. 7, 2 Purgatio-"
+      },
+      "line_num": 20,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0750-L090",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0750",
+      "seg_line": 90,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>TENOR</hw>, ōris. m. <i>Ordo, forma, continuatio, aequabilis et con-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>TENOR</hw>, õris. m. <i>Ordo, forma, continuatio, aequabilis et con-</i>",
+        "B": "<hw>TENOR</hw>, ōris. m. <i>Ordo, forma, continuatio, aequabilis et con-</i>"
+      },
+      "line_num": 90,
+      "corrected_text": null
+    }
+  ]
+}
