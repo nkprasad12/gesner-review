@@ -1,0 +1,487 @@
+{
+  "packet": "2026-12-24f",
+  "submission": "5ec6d272-7b1e-4371-a53f-6cd409c29d66",
+  "exported_at": "2026-12-24T04:46:47.027Z",
+  "answered_count": 28,
+  "answered_cards": 28,
+  "total_cards": 28,
+  "total_items": 28,
+  "answers": [
+    {
+      "id": "uv-v1c0001-L079",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0001",
+      "seg_line": 82,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>uata, adiungitur ad</i> I <i>personam</i> II <i>locum</i> III <i>tempus</i> IV <i>rem, siue</i>",
+      "note": null,
+      "options": {
+        "A": "<i>uata, adiungitur ad</i> I <i>personam</i> II <i>locum</i> III <i>tempus</i> IV <i>rem, siue</i>",
+        "B": "<i>vata, adiungitur ad</i> I <i>personam</i> II <i>locum</i> III <i>tempus</i> IV <i>rem, siue</i>"
+      },
+      "line_num": 79,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0003-L059",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0003",
+      "seg_line": 59,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uibus ibat A Tenedo. Tac. A. 2, 60 Orsus oppido a Canopo. <i>Quid</i>",
+      "note": null,
+      "options": {
+        "A": "uibus ibat A Tenedo. Tac. A. 2, 60 Orsus oppido a Canopo. <i>Quid</i>",
+        "B": "vibus ibat A Tenedo. Tac. A. 2, 60 Orsus oppido a Canopo. <i>Quid</i>"
+      },
+      "line_num": 59,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0006-L046",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0006",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>uorumque praesertim, significandis adhibetur. Horum Catalogum texemus,</i>",
+      "note": null,
+      "options": {
+        "A": "<i>uorumque praesertim, significandis adhibetur. Horum Catalogum texemus,</i>",
+        "B": "<i>vorumque praesertim, significandis adhibetur. Horum Catalogum texemus,</i>"
+      },
+      "line_num": 46,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0008-L070",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0008",
+      "seg_line": 70,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uit, <i>eiecit familia, alere non amplius vult.</i> ¶ 2 <i>Frequenter ad ani-</i>",
+      "note": null,
+      "options": {
+        "A": "uit, <i>eiecit familia, alere non amplius vult.</i> ¶ 2 <i>Frequenter ad ani-</i>",
+        "B": "vit, <i>eiecit familia, alere non amplius vult.</i> ¶ 2 <i>Frequenter ad ani-</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0010-L089",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0010",
+      "seg_line": 89,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uin. 1, 31 c. 17 Cumque in quatuor partes vineam diuisisset, treisque par-",
+      "note": null,
+      "options": {
+        "A": "uin. 1, 31 c. 17 Cumque in quatuor partes vineam diuisisset, treisque par-",
+        "B": "vin. 1, 31 c. 17 Cumque in quatuor partes vineam diuisisset, treisque par-"
+      },
+      "line_num": 89,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0016-L047",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0016",
+      "seg_line": 47,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uerberat abiete pectus. <i>i.</i> hasta abietali. Seru. <i>Imitatus</i> Statius Theb.",
+      "note": null,
+      "options": {
+        "A": "uerberat abiete pectus. <i>i.</i> hasta abietali. Seru. <i>Imitatus</i> Statius Theb.",
+        "B": "verberat abiete pectus. <i>i.</i> hasta abietali. Seru. <i>Imitatus</i> Statius Theb."
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0534-L042",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0534",
+      "seg_line": 43,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "versitas. <i>Tollere,</i> est Leuare et erigere: <i>Auferre,</i> Leuatum transferre.",
+      "note": null,
+      "options": {
+        "A": "versitas. <i>Tollere,</i> est Leuare et erigere: <i>Auferre,</i> Leuatum transferre.",
+        "B": "uersitas. <i>Tollere,</i> est Leuare et erigere: <i>Auferre,</i> Leuatum transferre."
+      },
+      "line_num": 42,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0556-L049",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0556",
+      "seg_line": 49,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ueat aure Pers. Sat. 1, 126. <i>i. purgata, quasi fomentis curata mihi fer-</i>",
+      "note": null,
+      "options": {
+        "A": "ueat aure Pers. Sat. 1, 126. <i>i. purgata, quasi fomentis curata mihi fer-</i>",
+        "B": "veat aure Pers. Sat. 1, 126. <i>i. purgata, quasi fomentis curata mihi fer-</i>"
+      },
+      "line_num": 49,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0598-L065",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0598",
+      "seg_line": 65,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uocati, bello excesserant. <i>Plura ad h. l. Cortius. Sic</i> Varro de L. L.",
+      "note": null,
+      "options": {
+        "A": "uocati, bello excesserant. <i>Plura ad h. l. Cortius. Sic</i> Varro de L. L.",
+        "B": "vocati, bello excesserant. <i>Plura ad h. l. Cortius. Sic</i> Varro de L. L."
+      },
+      "line_num": 65,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0598-L077",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0598",
+      "seg_line": 77,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>uerbii.</i> Cic. Off. 2 c. 24 Praeterea quibuscunque rebus vel domi vel",
+      "note": null,
+      "options": {
+        "A": "<i>uerbii.</i> Cic. Off. 2 c. 24 Praeterea quibuscunque rebus vel domi vel",
+        "B": "<i>verbii.</i> Cic. Off. 2 c. 24 Praeterea quibuscunque rebus vel domi vel"
+      },
+      "line_num": 77,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0605-L017",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0605",
+      "seg_line": 17,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ua. <i>Non bene.</i>",
+      "note": null,
+      "options": {
+        "A": "ua. <i>Non bene.</i>",
+        "B": "va. <i>Non bene.</i>"
+      },
+      "line_num": 17,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0624-L034",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0624",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uin. 1, . . . Bono animo te iussisse esse, <i>etc.</i> Habere de aliquo bo-",
+      "note": null,
+      "options": {
+        "A": "uin. 1, . . . Bono animo te iussisse esse, <i>etc.</i> Habere de aliquo bo-",
+        "B": "vin. 1, . . . Bono animo te iussisse esse, <i>etc.</i> Habere de aliquo bo-"
+      },
+      "line_num": 34,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0876-L038",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0876",
+      "seg_line": 38,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vari, quae iure praesidium solent erogari, vt puta charisticum qui-",
+      "note": null,
+      "options": {
+        "A": "vari, quae iure praesidium solent erogari, vt puta charisticum qui-",
+        "B": "uari, quae iure praesidium solent erogari, vt puta charisticum qui-"
+      },
+      "line_num": 38,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0988-L076",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0988",
+      "seg_line": 76,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "venum aemulantium studia coetus Habuisse constat, <i>i. Scholam.</i> Cic.",
+      "note": null,
+      "options": {
+        "A": "venum aemulantium studia coetus Habuisse constat, <i>i. Scholam.</i> Cic.",
+        "B": "uenum aemulantium studia coetus Habuisse constat, <i>i. Scholam.</i> Cic."
+      },
+      "line_num": 76,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c0999-L094",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c0999",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "versorum inter se finium mortis et vitae cohaerentia Gell. 6, 13. Re-",
+      "note": null,
+      "options": {
+        "A": "versorum inter se finium mortis et vitae cohaerentia Gell. 6, 13. Re-",
+        "B": "uersorum inter se finium mortis et vitae cohaerentia Gell. 6, 13. Re-"
+      },
+      "line_num": 94,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c1042-L073",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c1042",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>ventus legitimi vel eligendorum magistratuum, vel iudiciorum publicorum,</i>",
+      "note": null,
+      "options": {
+        "A": "<i>ventus legitimi vel eligendorum magistratuum, vel iudiciorum publicorum,</i>",
+        "B": "<i>uentus legitimi vel eligendorum magistratuum, vel iudiciorum publicorum,</i>"
+      },
+      "line_num": 73,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c1166-L046",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c1166",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "versarium, quum ad eum ventum sit, erubuisse, expalluisse, titubasse,",
+      "note": null,
+      "options": {
+        "A": "versarium, quum ad eum ventum sit, erubuisse, expalluisse, titubasse,",
+        "B": "uersarium, quum ad eum ventum sit, erubuisse, expalluisse, titubasse,"
+      },
+      "line_num": 46,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v1c1231-L079",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v1c1231",
+      "seg_line": 79,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vertant se Amicitiae, cauendum Cic. de Amicit. 80 c. 21. Conuersa",
+      "note": null,
+      "options": {
+        "A": "vertant se Amicitiae, cauendum Cic. de Amicit. 80 c. 21. Conuersa",
+        "B": "uertant se Amicitiae, cauendum Cic. de Amicit. 80 c. 21. Conuersa"
+      },
+      "line_num": 79,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v2c0005-L050",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v2c0005",
+      "seg_line": 50,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vius Ouid. Met. 7, 552. Leue Idem Met. 14, 197. Reparabile",
+      "note": null,
+      "options": {
+        "A": "vius Ouid. Met. 7, 552. Leue Idem Met. 14, 197. Reparabile",
+        "B": "uius Ouid. Met. 7, 552. Leue Idem Met. 14, 197. Reparabile"
+      },
+      "line_num": 50,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v2c0737-L019",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v2c0737",
+      "seg_line": 19,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>viens.</i> Cic. Tusc. 2, 22. <i>Ex antiquo Poëta.</i> Copia farris vti fren-",
+      "note": null,
+      "options": {
+        "A": "<i>viens.</i> Cic. Tusc. 2, 22. <i>Ex antiquo Poëta.</i> Copia farris vti fren-",
+        "B": "<i>uiens.</i> Cic. Tusc. 2, 22. <i>Ex antiquo Poëta.</i> Copia farris vti fren-"
+      },
+      "line_num": 19,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v3c0232-L051",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v3c0232",
+      "seg_line": 51,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uen. 1, 1 Saepe hoc mecum cogito.",
+      "note": null,
+      "options": {
+        "A": "uen. 1, 1 Saepe hoc mecum cogito.",
+        "B": "ven. 1, 1 Saepe hoc mecum cogito."
+      },
+      "line_num": 51,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v3c0540-L063",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v3c0540",
+      "seg_line": 63,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vius. Obumbrare, <i>Obscurare.</i> Quinctil. prooem. 8, 23 Nec grati-",
+      "note": null,
+      "options": {
+        "A": "vius. Obumbrare, <i>Obscurare.</i> Quinctil. prooem. 8, 23 Nec grati-",
+        "B": "uius. Obumbrare, <i>Obscurare.</i> Quinctil. prooem. 8, 23 Nec grati-"
+      },
+      "line_num": 63,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v3c1066-L011",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v3c1066",
+      "seg_line": 11,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vissimo principatu patris fortissimoque testatur. Imperii maritimi",
+      "note": null,
+      "options": {
+        "A": "vissimo principatu patris fortissimoque testatur. Imperii maritimi",
+        "B": "uissimo principatu patris fortissimoque testatur. Imperii maritimi"
+      },
+      "line_num": 11,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v3c1149-L081",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v3c1149",
+      "seg_line": 81,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vebuntur Id. Attic. 10, 18 (16). Consulere omnibus, mederi",
+      "note": null,
+      "options": {
+        "A": "vebuntur Id. Attic. 10, 18 (16). Consulere omnibus, mederi",
+        "B": "uebuntur Id. Attic. 10, 18 (16). Consulere omnibus, mederi"
+      },
+      "line_num": 81,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v4c0084-L083",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v4c0084",
+      "seg_line": 84,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vius. Laqueata templa citharis reboant Lucret. 2, 28. Tympana",
+      "note": null,
+      "options": {
+        "A": "vius. Laqueata templa citharis reboant Lucret. 2, 28. Tympana",
+        "B": "uius. Laqueata templa citharis reboant Lucret. 2, 28. Tympana"
+      },
+      "line_num": 83,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v4c0088-L092",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v4c0088",
+      "seg_line": 93,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "versa conditio recidiua est. <i>Et de eadem re</i> adu. Marcion. 1, 13 Osi-",
+      "note": null,
+      "options": {
+        "A": "versa conditio recidiua est. <i>Et de eadem re</i> adu. Marcion. 1, 13 Osi-",
+        "B": "uersa conditio recidiua est. <i>Et de eadem re</i> adu. Marcion. 1, 13 Osi-"
+      },
+      "line_num": 92,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v4c0386-L034",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v4c0386",
+      "seg_line": 34,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ventum senatorum esse venturum. <i>Et</i> de Legib. 3, 18 Nam ita se",
+      "note": null,
+      "options": {
+        "A": "ventum senatorum esse venturum. <i>Et</i> de Legib. 3, 18 Nam ita se",
+        "B": "uentum senatorum esse venturum. <i>Et</i> de Legib. 3, 18 Nam ita se"
+      },
+      "line_num": 34,
+      "corrected_text": null
+    },
+    {
+      "id": "uv-v4c0858-L087",
+      "kind": "dispute",
+      "group": "uv",
+      "column": "v4c0858",
+      "seg_line": 87,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "uere tributa Tacit. Ann. 1, 59. Ferre tributa alicui Ouid. de",
+      "note": null,
+      "options": {
+        "A": "uere tributa Tacit. Ann. 1, 59. Ferre tributa alicui Ouid. de",
+        "B": "vere tributa Tacit. Ann. 1, 59. Ferre tributa alicui Ouid. de"
+      },
+      "line_num": 87,
+      "corrected_text": null
+    }
+  ]
+}
