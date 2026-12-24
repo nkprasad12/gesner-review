@@ -667,6 +667,16 @@ body.reviewing.has-detail #sheetScanFrame { cursor: pointer; touch-action: manip
     padding: 0 2px;
   }
 
+  /* Explanations stay small and give up space before the answer options do. */
+  body.reviewing.has-note-caption #caption {
+    font: 13px/1.35 system-ui, sans-serif;
+    color: var(--text-muted);
+    padding: 0 2px;
+    flex-shrink: 100;
+    min-height: 1.35em;
+    overflow-y: auto;
+  }
+
   /* Multi-span stepper + assembled preview */
   body.reviewing #spanBar {
     order: 3;
@@ -1063,6 +1073,20 @@ body.reviewing.has-detail #sheetScanFrame { cursor: pointer; touch-action: manip
   body.reviewing.land-context #landBack { flex: 1; min-width: 0; padding: 7px 10px; }
   body.reviewing.land-context #landActions button { padding: 6px 6px; font-size: 12.5px; }
 
+  /* In the context split, explanations sit under the scan, beside the bottom buttons. */
+  body.reviewing.land-context.has-note-caption #pinned { grid-row: 1 / 5; height: 0; min-height: 100%; box-sizing: border-box; }
+  body.reviewing.land-context.has-note-caption #caption {
+    grid-column: 1;
+    grid-row: 5;
+    align-self: stretch;
+    max-height: 76px;
+    margin: 0;
+    padding: 6px 8px 0 2px;
+    box-sizing: border-box;
+    border-right: 1px solid var(--border);
+  }
+  body.reviewing.land-context.has-note-caption #review { grid-template-rows: auto auto minmax(0, auto) minmax(min-content, 1fr) auto; }
+
   /* Floating compact status messages so zero-scroll never breaks during review. */
   body.reviewing:not(.on-finish) #receipt:empty,
   body.reviewing:not(.on-finish) #error:empty { display: none; }
@@ -1084,4 +1108,17 @@ body.reviewing.has-detail #sheetScanFrame { cursor: pointer; touch-action: manip
   }
 
   #preferences { width: min(92%, 34rem); }
+}
+
+/* Short landscape screens: make room for the explanation and every option. */
+@media (orientation: landscape) and (max-height: 360px) {
+  body.reviewing.has-note-caption:not(.on-finish) #review { gap: 5px; padding: 5px 8px 6px; }
+  body.reviewing.has-note-caption #choices .main-choices > button,
+  body.reviewing.has-note-caption.land-zoom #choices .main-choices > button { min-height: 46px; padding: 6px 11px; }
+  body.reviewing.has-note-caption.land-zoom #pinned #detail { max-height: 104px; }
+  body.reviewing.has-note-caption.land-context #choices .main-choices,
+  body.reviewing.has-note-caption.land-context #choices .minor.has-primary { gap: 5px; }
+  body.reviewing.has-note-caption.land-context #choices .main-choices > button { min-height: 40px; padding: 4px 9px; }
+  body.reviewing.has-note-caption.land-context #choices .minor.has-primary button { min-height: 40px; padding: 4px 9px; font-size: 13.5px; }
+  body.reviewing.has-note-caption.land-context #choices .minor.has-primary button small { font-size: 11px; line-height: 1.2; margin-top: 1px; }
 }

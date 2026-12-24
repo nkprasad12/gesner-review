@@ -1499,6 +1499,7 @@ async function start() {
     document.body.classList.toggle('on-finish', !card);
     document.body.classList.toggle('has-detail', !!card?.detail);
     document.body.dataset.cardKind = card ? card.kind : '';
+    document.body.classList.toggle('has-note-caption', !!card?.caption && card.kind !== 'agreed');
     $('review').hidden = !card;
     $('finish').hidden = !!card;
     $('filename').textContent = '';
