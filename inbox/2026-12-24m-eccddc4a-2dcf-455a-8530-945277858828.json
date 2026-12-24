@@ -1,0 +1,249 @@
+{
+  "packet": "2026-12-24m",
+  "submission": "eccddc4a-2dcf-455a-8530-945277858828",
+  "exported_at": "2026-12-24T18:20:17.296Z",
+  "answered_count": 14,
+  "answered_cards": 14,
+  "total_cards": 14,
+  "total_items": 14,
+  "answers": [
+    {
+      "id": "blot-v1c0123-L078",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0123",
+      "seg_line": 78,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "optaret, idemtidem diuulgauit, neminem vnquam per adoptionem",
+      "note": null,
+      "options": {
+        "A": "optaret, idemtidem diuulgauit, neminem vnquam per adoptionem",
+        "B": "optaret, identidem diuulgauit, neminem vnquam per adoptionem"
+      },
+      "line_num": 78,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0264-L093",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0264",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "eum non sa<supplied source=\"ONB\">tis</supplied> aleret, ludimagister fuit. Cic. de Nat. Deor. 1, 73 <i>de</i>",
+      "note": null,
+      "options": {
+        "A": "eum non sa<supplied source=\"ONB\">tis</supplied> aleret, ludimagister fuit. Cic. de Nat. Deor. 1, 73 <i>de</i>",
+        "B": "eum non sat aleret, ludimagister fuit. Cic. de Nat. Deor. 1, 73 <i>de</i>"
+      },
+      "line_num": 93,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0286-L031",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0286",
+      "seg_line": 31,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "163 <i>de Maeandro fluuio Phrygiae.</i> Claud. Eutrop. 1, 462 Eunuchi <supplied source=\"ONB\">ve-</supplied>",
+      "note": null,
+      "options": {
+        "A": "163 <i>de Maeandro fluuio Phrygiae.</i> Claud. Eutrop. 1, 462 Eunuchi <supplied source=\"ONB\">ve-</supplied>",
+        "B": "163 <i>de Maeandro fluuio Phrygiae.</i> Claud. Eutrop. 1, 462 Eunuchi no-"
+      },
+      "line_num": 31,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0302-L031",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0302",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>AMO</hw>, āre. [<gr>φιλέω, ἐράω, ἀγαπῶ, στέργω</gr>] Amare <i>dicuntur (q<supplied source=\"ONB\">uid-</supplied></i>",
+      "note": null,
+      "options": {
+        "A": "<hw>AMO</hw>, āre. [<gr>φιλέω, ἐράω, ἀγαπῶ, στέργω</gr>] Amare <i>dicuntur (q<supplied source=\"ONB\">uid-</supplied></i>",
+        "B": "<hw>AMO</hw>, āre. [<gr>φιλέω, ἐράω, ἀγαπῶ, στέργω</gr>] Amare <i>dicuntur (quic-</i>"
+      },
+      "line_num": 31,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0306-L033",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0306",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "mali foliis simile, nec rugosis, colore rufo. Secunda bonitas pa<supplied source=\"ONB\">llido.</supplied>",
+      "note": null,
+      "options": {
+        "A": "mali foliis simile, nec rugosis, colore rufo. Secunda bonitas pa<supplied source=\"ONB\">llido.</supplied>",
+        "B": "mali foliis simile, nec rugosis, colore rufo. Secunda bonitas pallidi."
+      },
+      "line_num": 33,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0578-L047",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0578",
+      "seg_line": 47,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "vmbra gaudens Bacchus Hor. Epist. 2, 2, 78. A<supplied source=\"ONB\">gi</supplied> Bacchi furiis Ouid.",
+      "note": null,
+      "options": {
+        "A": "vmbra gaudens Bacchus Hor. Epist. 2, 2, 78. A<supplied source=\"ONB\">gi</supplied> Bacchi furiis Ouid.",
+        "B": "vmbra gaudens Bacchus Hor. Epist. 2, 2, 78. Acti Bacchi furiis Ouid."
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0598-L066",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0598",
+      "seg_line": 66,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "6, 3 p. 75, 27 Rorarii dicti a rore, qui bellum committebant a<supplied source=\"ONB\">nte:</supplied>",
+      "note": null,
+      "options": {
+        "A": "6, 3 p. 75, 27 Rorarii dicti a rore, qui bellum committebant a<supplied source=\"ONB\">nte:</supplied>",
+        "B": "6, 3 p. 75, 27 Rorarii dicti a rore, qui bellum committebant ante,"
+      },
+      "line_num": 66,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0768-L037",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0768",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Carinae primum, ac statumina ex leui materia fieba<supplied source=\"ONB\">nt:</supplied> reliquum cor-",
+      "note": null,
+      "options": {
+        "A": "Carinae primum, ac statumina ex leui materia fieba<supplied source=\"ONB\">nt:</supplied> reliquum cor-",
+        "B": "Carinae primum, ac statumina ex leui materia fiebant; reliquum cor-"
+      },
+      "line_num": 37,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v1c0800-L031",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v1c0800",
+      "seg_line": 31,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Isid. 20, 6 Catinus vas fictile, quod melius neutro genere dicitu<supplied source=\"ONB\">r,</supplied>",
+      "note": null,
+      "options": {
+        "A": "Isid. 20, 6 Catinus vas fictile, quod melius neutro genere dicitu<supplied source=\"ONB\">r,</supplied>",
+        "B": "Isid. 20, 6 Catinus vas fictile, quod melius neutro genere dicitur"
+      },
+      "line_num": 31,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v2c0306-L046",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v2c0306",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>EDENDVS</hw>, a, um. Partic. [<gr><sic corr=\"ἐδεστέος\">ἐδέστεος</sic></gr>] Cic. de Amicit. 69 Mul-",
+      "note": null,
+      "options": {
+        "A": "<hw>EDENDVS</hw>, a, um. Partic. [<gr><sic corr=\"ἐδεστέος\">ἐδέστεος</sic></gr>] Cic. de Amicit. 69 Mul-",
+        "B": "<hw>EDENDVS</hw>, a, um. Partic. [<gr>ἐδεστέος</gr>] Cic. de Amicit. 69 Mul-"
+      },
+      "line_num": 46,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v2c0699-L087",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v2c0699",
+      "seg_line": 87,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>fossa cingi solebant.</i> Capitol. in Gordian. c. 28 Castra omnia fos-",
+      "note": null,
+      "options": {
+        "A": "<i>fossa cingi solebant.</i> Capitol. in Gordian. c. 28 Castra omnia fos-",
+        "B": "<i>fossa cingi solebant.,</i> Capitol. in Gordian. c. 28 Castra omnia fos-"
+      },
+      "line_num": 87,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v3c1080-L025",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v3c1080",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "bare, ac statu mouere volumus<supplied source=\"ONB\">,</supplied> Tacit. Hist. 3, 53, 3. Cir-",
+      "note": null,
+      "options": {
+        "A": "bare, ac statu mouere volumus<supplied source=\"ONB\">,</supplied> Tacit. Hist. 3, 53, 3. Cir-",
+        "B": "bare, ac statu mouere volumus. Tacit. Hist. 3, 53, 3. Cir-"
+      },
+      "line_num": 25,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v3c1132-L096",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v3c1132",
+      "seg_line": 96,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Liu. 29, 9. E manibus alicuius proripere sese Liu. 22, . . Cic.",
+      "note": null,
+      "options": {
+        "A": "Liu. 29, 9. E manibus alicuius proripere sese Liu. 22, . . Cic.",
+        "B": "Liu. 29. 9. E manibus alicuius proripere sese Liu. 22, . . Cic."
+      },
+      "line_num": 96,
+      "corrected_text": null
+    },
+    {
+      "id": "blot-v4c0367-L100",
+      "kind": "dispute",
+      "group": "blot",
+      "column": "v4c0367",
+      "seg_line": 100,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "sessione Sediculum<supplied source=\"ONB\">:</supplied> non est.",
+      "note": null,
+      "options": {
+        "A": "sessione Sediculum<supplied source=\"ONB\">:</supplied> non est.",
+        "B": "sessione Sediculum non est."
+      },
+      "line_num": 100,
+      "corrected_text": null
+    }
+  ]
+}
