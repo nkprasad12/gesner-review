@@ -1,0 +1,79 @@
+{
+  "packet": "2026-12-24d",
+  "submission": "da64f0a9-5d42-4f3f-8b45-f294382ed4ed",
+  "exported_at": "2026-12-24T04:43:53.136Z",
+  "answered_count": 4,
+  "answered_cards": 4,
+  "total_cards": 4,
+  "total_items": 4,
+  "answers": [
+    {
+      "id": "backup-v2c0051-L077",
+      "kind": "dispute",
+      "group": "backup",
+      "column": "v2c0051",
+      "seg_line": 77,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DEFLOCCATI</hw> Senes, [<gr>ἀνανθισθέντες</gr>] <i>apud</i> Plaut. in Epid.",
+      "note": null,
+      "options": {
+        "A": "<hw>DEFLOCCATI</hw> Senes, [<gr>ἀνανθιθέντες</gr>] <i>apud</i> Plaut. in Epid.",
+        "B": "<hw>DEFLOCCATI</hw> Senes, [<gr>ἀνανθισθέντες</gr>] <i>apud</i> Plaut. in Epid."
+      },
+      "line_num": 77,
+      "corrected_text": null
+    },
+    {
+      "id": "backup-v3c0284-L090",
+      "kind": "dispute",
+      "group": "backup",
+      "column": "v3c0284",
+      "seg_line": 92,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>MIMALION</hw>, <i>al.</i> <hw type=\"alt\">MILANION</hw>. [<gr>Μειναλίων</gr>] <i>Adolescens, qui</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>MIMALION</hw>, <i>al.</i> <hw type=\"alt\">MILANION</hw>. [<gr>Μειναλίων</gr>] <i>Adolescens, qui</i>",
+        "B": "<hw>MIMALION</hw>, <i>al.</i> <hw type=\"alt\">MILANION</hw>. [<gr>Μειλανίων</gr>] <i>Adolescens, qui</i>"
+      },
+      "line_num": 90,
+      "corrected_text": null
+    },
+    {
+      "id": "backup-v3c0534-L054",
+      "kind": "dispute",
+      "group": "backup",
+      "column": "v3c0534",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ostentatio speciosa perhibetur. <i>Vid. leg.</i> praehibetur: Terror <i>co<supplied source=\"editorial\">m</supplied>pa-</i>",
+      "note": null,
+      "options": {
+        "A": "ostentatio speciosa perhibetur. <i>Vid. leg.</i> praehibetur: Terror <i>co<supplied source=\"editorial\">m</supplied>pa-</i>",
+        "B": "ostentatio speciosa perhibetur. <i>Vid. leg.</i> praehibetur: Terror <i>vt pa-</i>"
+      },
+      "line_num": 54,
+      "corrected_text": null
+    },
+    {
+      "id": "backup-v4c0707-L060",
+      "kind": "dispute",
+      "group": "backup",
+      "column": "v4c0707",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "rendarum vinculum Val. Max. 2, 2, <supplied source=\"ONB\">2</supplied>. Inuida taciturnitas Hor.",
+      "note": null,
+      "options": {
+        "A": "rendarum vinculum Val. Max. 2, 2, <supplied source=\"ONB\">2</supplied>. Inuida taciturnitas Hor.",
+        "B": "rendarum vinculum Val. Max. 2, 2, 1. Inuida taciturnitas Hor."
+      },
+      "line_num": 60,
+      "corrected_text": null
+    }
+  ]
+}
