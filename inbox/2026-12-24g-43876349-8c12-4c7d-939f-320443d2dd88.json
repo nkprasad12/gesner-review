@@ -1,0 +1,674 @@
+{
+  "packet": "2026-12-24g",
+  "submission": "43876349-8c12-4c7d-939f-320443d2dd88",
+  "exported_at": "2026-12-24T06:14:58.223Z",
+  "answered_count": 39,
+  "answered_cards": 39,
+  "total_cards": 39,
+  "total_items": 39,
+  "answers": [
+    {
+      "id": "accent-v1c0062-L008",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c0062",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ĂCENTĒTA</hw>, [<gr>ἀκέντητα</gr>] <i>Sine Punctis aut Centris. Sic appellan-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>ĂCENTĒTA</hw>, [<gr>ἀκέντητα</gr>] <i>Sine Punctis aut Centris. Sic appellan-</i>",
+        "B": "<hw>ĂCENTÈTA</hw>, [<gr>ἀκέντητα</gr>] <i>Sine Punctis aut Centris. Sic appellan-</i>"
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v1c0328-L061",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c0328",
+      "seg_line": 61,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ANASCĒVE</hw>, es. f. [<gr>ἀνασκευὴ</gr>] <i>Destructio rei propositae, cui op-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>ANASCĒVE</hw>, es. f. [<gr>ἀνασκευὴ</gr>] <i>Destructio rei propositae, cui op-</i>",
+        "B": "<hw>ANASCÉVE</hw>, es. f. [<gr>ἀνασκευὴ</gr>] <i>Destructio rei propositae, cui op-</i>"
+      },
+      "line_num": 61,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0969-L008",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0969",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ILIŌSVS</hw>, i. m. <i>Qui morbo ilium laborat.</i> Plin. 20, 4 Praxago-",
+      "note": null,
+      "options": {
+        "A": "<hw>ILIŌSVS</hw>, i. m. <i>Qui morbo ilium laborat.</i> Plin. 20, 4 Praxago-",
+        "B": "<hw>ILIÓSVS</hw>, i. m. <i>Qui morbo ilium laborat.</i> Plin. 20, 4 Praxago-"
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0146-L086",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0146",
+      "seg_line": 91,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>LVSCĪNIA</hw>, ae. f. [<gr>ἀηδὼν</gr> Gloss. Lat. Gr.] <i>Auis, dicta quod</i> lu-",
+      "note": null,
+      "options": {
+        "A": "<hw>LVSCĪNIA</hw>, ae. f. [<gr>ἀηδὼν</gr> Gloss. Lat. Gr.] <i>Auis, dicta quod</i> lu-",
+        "B": "<hw>LVSCĬNÍA</hw>, ae. f. [<gr>ἀηδὼν</gr> Gloss. Lat. Gr.] <i>Auis, dicta quod</i> lu-"
+      },
+      "line_num": 86,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0687-L020",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0687",
+      "seg_line": 20,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PARANĒTE</hw>, es. f. [<gr>παρανήτη</gr>] Chorda proxima vltimae.",
+      "note": null,
+      "options": {
+        "A": "<hw>PARANĒTE</hw>, es. f. [<gr>παρανήτη</gr>] Chorda proxima vltimae.",
+        "B": "<hw>PARANÈTE</hw>, es. f. [<gr>παρανήτη</gr>] Chorda proxima vltimae."
+      },
+      "line_num": 20,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0977-L069",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0977",
+      "seg_line": 69,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ILLVTIBĬLIS</hw>, e. Adi. [<gr>ἀνέκπλυτος</gr>] <i>Quod elui non potest, et</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>ILLVTIBĬLIS</hw>, e. Adi. [<gr>ἀνέκπλυτος</gr>] <i>Quod elui non potest, et</i>",
+        "B": "<hw>ILLVTIBÍLIS</hw>, e. Adi. [<gr>ἀνέκπλυτος</gr>] <i>Quod elui non potest, et</i>"
+      },
+      "line_num": 69,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c1106-L086",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c1106",
+      "seg_line": 86,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>VOCABĬLIS</hw>, e. Adi. <i>Compar.</i> Gell. 13, 19 (20) Sonus vocabilior est",
+      "note": null,
+      "options": {
+        "A": "<hw>VOCABĬLIS</hw>, e. Adi. <i>Compar.</i> Gell. 13, 19 (20) Sonus vocabilior est",
+        "B": "<hw>VOCABÍLIS</hw>, e. Adi. <i>Compar.</i> Gell. 13, 19 (20) Sonus vocabilior est"
+      },
+      "line_num": 86,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c0178-L044",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c0178",
+      "seg_line": 44,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>RESĔRO</hw>, sēui, sătum, ĕre. [<gr>ἀναφυτεύω</gr>] <i>Rursus serere, seu rursus</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>RESĔRO</hw>, sēui, sătum, ĕre. [<gr>ἀναφυτεύω</gr>] <i>Rursus serere, seu rursus</i>",
+        "B": "<hw>RESĔRO</hw>, sēui, sátúm, ĕre. [<gr>ἀναφυτεύω</gr>] <i>Rursus serere, seu rursus</i>"
+      },
+      "line_num": 44,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c0269-L084",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c0269",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SALSITVDO</hw>, ĭnis. f. <i>Conditio, natura salsi corporis.</i> Plin. 20, 14",
+      "note": null,
+      "options": {
+        "A": "<hw>SALSITVDO</hw>, ĭnis. f. <i>Conditio, natura salsi corporis.</i> Plin. 20, 14",
+        "B": "<hw>SALSITVDO</hw>, ínis. f. <i>Conditio, natura salsi corporis.</i> Plin. 20, 14"
+      },
+      "line_num": 84,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c0773-L080",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c0773",
+      "seg_line": 80,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>TESTV̄DO</hw>, ĭnis. f. [<gr>χελώνη</gr>] <i>Animal amphibium tardigradum,</i> sic",
+      "note": null,
+      "options": {
+        "A": "<hw>TESTV̄DO</hw>, ĭnis. f. [<gr>χελώνη</gr>] <i>Animal amphibium tardigradum,</i> sic",
+        "B": "<hw>TESTV̄DO</hw>, ínis. f. [<gr>χελώνη</gr>] <i>Animal amphibium tardigradum,</i> sic"
+      },
+      "line_num": 80,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c0837-L095",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c0837",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>TRANSDO</hw>, dĭdi, dĭtum, ĕre. [<gr>μεταδίδωμι</gr>] Veteres dixerunt so-",
+      "note": null,
+      "options": {
+        "A": "<hw>TRANSDO</hw>, dĭdi, dĭtum, ĕre. [<gr>μεταδίδωμι</gr>] Veteres dixerunt so-",
+        "B": "<hw>TRANSDO</hw>, dïdi, dítum, ĕre. [<gr>μεταδίδωμι</gr>] Veteres dixerunt so-"
+      },
+      "line_num": 95,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0776-L050",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0776",
+      "seg_line": 50,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>PERBĬBO</hw>, bibi, bĭbĭtum, ĕre. [<gr>ἀποπίνω</gr>] <i>Auget significatio-</i>",
+        "B": "<hw>PERBĬBO</hw>, bíbi, bĭbĭtum, ĕre. [<gr>ἀποπίνω</gr>] <i>Auget significatio-</i>"
+      },
+      "line_num": 50,
+      "corrected_text": "i believe there's a breve"
+    },
+    {
+      "id": "accent-v3c0517-L068",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0517",
+      "seg_line": 70,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OBNĪTOR</hw>, ĕris, īsus <i>vel</i> ixus sum, nīti. [<gr>ἀντερείδω, ἀντιτείνω,</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>OBNĪTOR</hw>, ĕris, īsus <i>vel</i> ixus sum, nīti. [<gr>ἀντερείδω, ἀντιτείνω,</gr>",
+        "B": "<hw>OBNĪTOR</hw>, ĕris, īsus <i>vel</i> ìxus sum, nīti. [<gr>ἀντερείδω, ἀντιτείνω,</gr>"
+      },
+      "line_num": 68,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c0191-L052",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c0191",
+      "seg_line": 52,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>RETIS</hw>, is. f. <i>Idem.</i> Plaut. in Rud. 4, 3, 45 Vbi demisi retem atque",
+      "note": null,
+      "options": {
+        "A": "<hw>RETIS</hw>, is. f. <i>Idem.</i> Plaut. in Rud. 4, 3, 45 Vbi demisi retem atque",
+        "B": "<hw>RETIS</hw>, ìs. f. <i>Idem.</i> Plaut. in Rud. 4, 3, 45 Vbi demisi retem atque"
+      },
+      "line_num": 52,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v1c0405-L104",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c0405",
+      "seg_line": 104,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "hard to tell, can we try the third scan here?",
+      "options": {
+        "A": "<hw>APPROBE</hw>. Adu. [<gr>προσδοκίμως</gr>] <i>pro Valde probe.</i> Gell. 7, 7. <i>Sic</i>",
+        "B": "<hw>APPRÒBE</hw>. Adu. [<gr>προσδοκίμως</gr>] <i>pro Valde probe.</i> Gell. 7, 7. <i>Sic</i>"
+      },
+      "line_num": 104,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v1c0488-L056",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c0488",
+      "seg_line": 56,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>gentea aetate coeperunt</i> Adserere <i>dicere pro confirmare, affirmare, asse-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>gentea aetate coeperunt</i> Adserere <i>dicere pro confirmare, affirmare, asse-</i>",
+        "B": "<i>gentea aetate coeperunt</i> Adserere <i>dicere pro confirmare, affirmare, assè-</i>"
+      },
+      "line_num": 56,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v1c0320-L045",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c0320",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>AMVSIA</hw>, ae. Si quis melodiis DIS est <gr>ὄνος λύρας</gr>, Praesepibus se",
+      "note": null,
+      "options": {
+        "A": "<hw>AMVSIA</hw>, ae. Si quis melodiis DIS est <gr>ὄνος λύρας</gr>, Praesepibus se",
+        "B": "<hw>AMVSIA</hw>, aé. Si quis melodiis DIS est <gr>ὄνος λύρας</gr>, Praesepibus se"
+      },
+      "line_num": 45,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v1c0607-L068",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c0607",
+      "seg_line": 68,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>BIBO</hw>, ōnis. <i>Idem quod</i> Bibax. Firmic. 5, 4 <i>sub fin.</i> Vitiosi erunt,",
+      "note": null,
+      "options": {
+        "A": "<hw>BIBO</hw>, ōnis. <i>Idem quod</i> Bibax. Firmic. 5, 4 <i>sub fin.</i> Vitiosi erunt,",
+        "B": "<hw>BÍBO</hw>, ōnis. <i>Idem quod</i> Bibax. Firmic. 5, 4 <i>sub fin.</i> Vitiosi erunt,"
+      },
+      "line_num": 68,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v1c0725-L066",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c0725",
+      "seg_line": 66,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CANDIDVLE</hw>. Adu. <i>Idem.</i> Arnob. 2 p. 50 Qui sermonem can-",
+      "note": null,
+      "options": {
+        "A": "<hw>CANDIDVLE</hw>. Adu. <i>Idem.</i> Arnob. 2 p. 50 Qui sermonem can-",
+        "B": "<hw>CANDIDVLÈ</hw>. Adu. <i>Idem.</i> Arnob. 2 p. 50 Qui sermonem can-"
+      },
+      "line_num": 66,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v1c1305-L101",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v1c1305",
+      "seg_line": 101,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ZOTHECAM, CVLINAM PECVNIA SVA A SOLO",
+      "note": null,
+      "options": {
+        "A": "ZOTHECAM, CVLINAM PECVNIA SVA A SOLO",
+        "B": "ZOTHÈCAM, CVLINAM PECVNIA SVA A SOLO"
+      },
+      "line_num": 101,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0146-L022",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0146",
+      "seg_line": 22,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DICISIO</hw>, ōnis. f. <i>Decisio est.</i> Pacti dicisionisue causa inter se",
+      "note": null,
+      "options": {
+        "A": "<hw>DICISIO</hw>, ōnis. f. <i>Decisio est.</i> Pacti dicisionisue causa inter se",
+        "B": "<hw>DÍCISIO</hw>, ōnis. f. <i>Decisio est.</i> Pacti dicisionisue causa inter se"
+      },
+      "line_num": 22,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0414-L013",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0414",
+      "seg_line": 13,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ESCO</hw>, āre. <i>an</i> Escor, escari? <i>cibum petere.</i> Solin. c. 53 <i>extr.</i> (<i>al.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>ESCO</hw>, āre. <i>an</i> Escor, escari? <i>cibum petere.</i> Solin. c. 53 <i>extr.</i> (<i>al.</i>",
+        "B": "<hw>ÉSCO</hw>, āre. <i>an</i> Escor, escari? <i>cibum petere.</i> Solin. c. 53 <i>extr.</i> (<i>al.</i>"
+      },
+      "line_num": 13,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0507-L099",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0507",
+      "seg_line": 99,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>EXOMOLOGĒSIS</hw>, is. f. [<gr>ἐξομολόγησις</gr>] <i>Confessio. Verbo mere</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>EXOMOLOGĒSIS</hw>, is. f. [<gr>ἐξομολόγησις</gr>] <i>Confessio. Verbo mere</i>",
+        "B": "<hw>ÈXOMOLOGĒSIS</hw>, is. f. [<gr>ἐξομολόγησις</gr>] <i>Confessio. Verbo mere</i>"
+      },
+      "line_num": 99,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0524-L010",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0524",
+      "seg_line": 10,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>EXPIABILIS</hw>, <hw type=\"alt\">EXPIAMENTVM</hw>, <hw type=\"alt\">EXPIATIO</hw>, <i>vid.</i> EXPIO.",
+      "note": null,
+      "options": {
+        "A": "<hw>EXPIABILIS</hw>, <hw type=\"alt\">EXPIAMENTVM</hw>, <hw type=\"alt\">EXPIATIO</hw>, <i>vid.</i> EXPIO.",
+        "B": "<hw>EXPIABILIS</hw>, <hw type=\"alt\">EXPIAMENTVM</hw>, <hw type=\"alt\">EXPIÁTIO</hw>, <i>vid.</i> EXPIO."
+      },
+      "line_num": 10,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0699-L025",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0699",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>FOSSVS</hw>, a, um. Partic. Terra fossa et subacta Pallad. Nou. t. 6.",
+      "note": null,
+      "options": {
+        "A": "<hw>FOSSVS</hw>, a, um. Partic. Terra fossa et subacta Pallad. Nou. t. 6.",
+        "B": "<hw>FOSSVS</hw>, à, um. Partic. Terra fossa et subacta Pallad. Nou. t. 6."
+      },
+      "line_num": 25,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0939-L057",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0939",
+      "seg_line": 57,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>HYPERBOLE</hw>, es. <i>s.</i> <hw type=\"alt\">HYPERBOLA</hw>, ae. f. [<gr>ὑπερβολὴ</gr>] Iu-",
+      "note": null,
+      "options": {
+        "A": "<hw>HYPERBOLE</hw>, es. <i>s.</i> <hw type=\"alt\">HYPERBOLA</hw>, ae. f. [<gr>ὑπερβολὴ</gr>] Iu-",
+        "B": "<hw>HYPÉRBOLE</hw>, es. <i>s.</i> <hw type=\"alt\">HYPERBOLA</hw>, ae. f. [<gr>ὑπερβολὴ</gr>] Iu-"
+      },
+      "line_num": 57,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c0989-L075",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c0989",
+      "seg_line": 75,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>IMMOLANS</hw>, antis. Partic. Cum immolanti aufugisset hostia",
+      "note": null,
+      "options": {
+        "A": "<hw>IMMOLANS</hw>, antis. Partic. Cum immolanti aufugisset hostia",
+        "B": "<hw>IMMOLANS</hw>, ántis. Partic. Cum immolanti aufugisset hostia"
+      },
+      "line_num": 75,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v2c1002-L046",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v2c1002",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>IMPERTERRĬTVS</hw>, a, um. Adi. [<gr>ἄτρεστος</gr>] <i>Qui nulla re ter-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>IMPERTERRĬTVS</hw>, a, um. Adi. [<gr>ἄτρεστος</gr>] <i>Qui nulla re ter-</i>",
+        "B": "<hw>IMPÉRTERRĬTVS</hw>, a, um. Adi. [<gr>ἄτρεστος</gr>] <i>Qui nulla re ter-</i>"
+      },
+      "line_num": 46,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0030-L010",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0030",
+      "seg_line": 10,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>LAPITHONIVS</hw>, a, um. <i>Idem.</i> Lapithonia Nympha Stat.",
+      "note": null,
+      "options": {
+        "A": "<hw>LAPITHONIVS</hw>, a, um. <i>Idem.</i> Lapithonia Nympha Stat.",
+        "B": "<hw>LAPITHONIVS</hw>, à, um. <i>Idem.</i> Lapithonia Nympha Stat."
+      },
+      "line_num": 10,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0167-L014",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0167",
+      "seg_line": 14,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>MACRONOSIA</hw>. [<gr>μακρονοσία</gr>] <i>Longa aegrotatio esse dicitur</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>MACRONOSIA</hw>. [<gr>μακρονοσία</gr>] <i>Longa aegrotatio esse dicitur</i>",
+        "B": "<hw>MACRONÓSIA</hw>. [<gr>μακρονοσία</gr>] <i>Longa aegrotatio esse dicitur</i>"
+      },
+      "line_num": 14,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0273-L003",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0273",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>METHODICI</hw>, <i>Secta medica, de qua</i> Cels. Praef. Et quidam Me-",
+      "note": null,
+      "options": {
+        "A": "<hw>METHODICI</hw>, <i>Secta medica, de qua</i> Cels. Praef. Et quidam Me-",
+        "B": "<hw>MÉTHODICI</hw>, <i>Secta medica, de qua</i> Cels. Praef. Et quidam Me-"
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0518-L095",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0518",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OBNV̄BO</hw>, psi, ptum, ĕre. [<gr>ἐπικαλύπτω</gr>] <i>Abscondere, tegere.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>OBNV̄BO</hw>, psi, ptum, ĕre. [<gr>ἐπικαλύπτω</gr>] <i>Abscondere, tegere.</i>",
+        "B": "<hw>OBNV̄BO</hw>, psi, ptùm, ĕre. [<gr>ἐπικαλύπτω</gr>] <i>Abscondere, tegere.</i>"
+      },
+      "line_num": 95,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0538-L073",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0538",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OBTVRBĀTVS</hw>, a, um. Partic. Plin. 8, 18 Aqua obturbata.",
+      "note": null,
+      "options": {
+        "A": "<hw>OBTVRBĀTVS</hw>, a, um. Partic. Plin. 8, 18 Aqua obturbata.",
+        "B": "<hw>OBTVRBĀTVS</hw>, à, um. Partic. Plin. 8, 18 Aqua obturbata."
+      },
+      "line_num": 73,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0775-L079",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0775",
+      "seg_line": 79,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PERARDVVS</hw>, a, um. Adi. [<gr>πολυχαλεπὸς</gr>] Cic. Verr. 3, 166",
+      "note": null,
+      "options": {
+        "A": "<hw>PERARDVVS</hw>, a, um. Adi. [<gr>πολυχαλεπὸς</gr>] Cic. Verr. 3, 166",
+        "B": "<hw>PÉRARDVVS</hw>, a, um. Adi. [<gr>πολυχαλεπὸς</gr>] Cic. Verr. 3, 166"
+      },
+      "line_num": 79,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c0940-L029",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c0940",
+      "seg_line": 29,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>POMPABILIS</hw>, e. Adi. <i>Pompae aptus, dignus qui in pompa du-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>POMPABILIS</hw>, e. Adi. <i>Pompae aptus, dignus qui in pompa du-</i>",
+        "B": "<hw>POMPÀBILIS</hw>, e. Adi. <i>Pompae aptus, dignus qui in pompa du-</i>"
+      },
+      "line_num": 29,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c1028-L047",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c1028",
+      "seg_line": 47,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Cic. de Sen. c. 12.) <i>sed a verbo</i> STINGVO, <i>vnde est</i> Exstinguo, <i>et a</i>",
+      "note": null,
+      "options": {
+        "A": "Cic. de Sen. c. 12.) <i>sed a verbo</i> STINGVO, <i>vnde est</i> Exstinguo, <i>et a</i>",
+        "B": "Cic. de Sen. c. 12.) <i>sed a verbo</i> STIŃGVO, <i>vnde est</i> Exstinguo, <i>et a</i>"
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v3c1068-L088",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v3c1068",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PRISCIĀNVS</hw>, i. m. [<gr>Πρισκιανὸς</gr>] <i>Nobilis Grammaticus, cuius</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRISCIĀNVS</hw>, i. m. [<gr>Πρισκιανὸς</gr>] <i>Nobilis Grammaticus, cuius</i>",
+        "B": "<hw>PRÍSCIĀNVS</hw>, i. m. [<gr>Πρισκιανὸς</gr>] <i>Nobilis Grammaticus, cuius</i>"
+      },
+      "line_num": 88,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c0646-L008",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c0646",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SVMMARIVM</hw>, i. n. <i>Epitome, seu breuiarium.</i> Sen. Epist. 39 <i>pr.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SVMMARIVM</hw>, i. n. <i>Epitome, seu breuiarium.</i> Sen. Epist. 39 <i>pr.</i>",
+        "B": "<hw>SVMMÀRIVM</hw>, i. n. <i>Epitome, seu breuiarium.</i> Sen. Epist. 39 <i>pr.</i>"
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "accent-v4c1017-L001",
+      "kind": "dispute",
+      "group": "accent",
+      "column": "v4c1017",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>VISENDVS</hw>, a, um. Partic. [<gr>ἐπισκεπτέος</gr>] Cic. pro Lege Manil.",
+      "note": null,
+      "options": {
+        "A": "<hw>VISENDVS</hw>, a, um. Partic. [<gr>ἐπισκεπτέος</gr>] Cic. pro Lege Manil.",
+        "B": "<hw>VISÉNDVS</hw>, a, um. Partic. [<gr>ἐπισκεπτέος</gr>] Cic. pro Lege Manil."
+      },
+      "line_num": 1,
+      "corrected_text": null
+    }
+  ]
+}
