@@ -1,0 +1,742 @@
+{
+  "packet": "2026-12-24h",
+  "submission": "0410205b-e7d6-419e-acb7-7832af4037c7",
+  "exported_at": "2026-12-24T07:18:38.087Z",
+  "answered_count": 43,
+  "answered_cards": 43,
+  "total_cards": 43,
+  "total_items": 43,
+  "answers": [
+    {
+      "id": "dots2-v1c0008-L086",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0008",
+      "seg_line": 86,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "abalienemur? ¶ 3 <i>Ad mentem s. intellectum pertinet</i> Scribo.",
+      "note": null,
+      "options": {
+        "A": "abalienemur? ¶ 3 <i>Ad mentem s. intellectum pertinet</i> Scribo.",
+        "B": "abalïenemur? ¶ 3 <i>Ad mentem s. intellectum pertinet</i> Scribo."
+      },
+      "line_num": 86,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0048-L035",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0048",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "acerbius Cic. de Or. 2, 200 c. 49. Aegritudo accidit alicui Tacit.",
+      "note": null,
+      "options": {
+        "A": "acerbius Cic. de Or. 2, 200 c. 49. Aegritudo accidit alicui Tacit.",
+        "B": "acerbius Cic. de Or. 2, 200 c. 49. Aegrïtudo accidit alicui Tacit."
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0178-L054",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0178",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>ac subinde arenarum cumulos mutantes.</i> Animal aestuosissimum Columel.",
+      "note": null,
+      "options": {
+        "A": "<i>ac subinde arenarum cumulos mutantes.</i> Animal aestuosissimum Columel.",
+        "B": "<i>ac subïnde arenarum cumulos mutantes.</i> Animal aestuosissimum Columel."
+      },
+      "line_num": 54,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0224-L045",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0224",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "nem <i>pro</i> Auctione <i>dixerint ICti veteres, viderint, qui illos libros accu-</i>",
+      "note": null,
+      "options": {
+        "A": "nem <i>pro</i> Auctione <i>dixerint ICti veteres, viderint, qui illos libros accu-</i>",
+        "B": "nem <i>pro</i> Auctïone <i>dixerint ICti veteres, viderint, qui illos libros accu-</i>"
+      },
+      "line_num": 45,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0336-L025",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0336",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>bem circumibat. Sic</i> Anfractus litorum flexuosus Plin. 3, 1. Valer.",
+      "note": null,
+      "options": {
+        "A": "<i>bem circumibat. Sic</i> Anfractus litorum flexuosus Plin. 3, 1. Valer.",
+        "B": "<i>bem circumïbat. Sic</i> Anfractus litorum flexuosus Plin. 3, 1. Valer."
+      },
+      "line_num": 25,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0722-L101",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0722",
+      "seg_line": 101,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>facturus videatur. Potest autem quemque id docere Index Plinianus.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>facturus videatur. Potest autem quemque id docere Index Plinianus.</i>",
+        "B": "<i>facturus videatur. Potest autem quemque ïd docere Index Plinianus.</i>"
+      },
+      "line_num": 101,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0738-L083",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0738",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Idem 3, 602 Diu tuto superûm contemtor, et aequi Impatiens, lar-",
+      "note": null,
+      "options": {
+        "A": "Idem 3, 602 Diu tuto superûm contemtor, et aequi Impatiens, lar-",
+        "B": "Idem 3, 602 Diu tuto superûm contemtor, et aequi Impatïens, lar-"
+      },
+      "line_num": 83,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0882-L031",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0882",
+      "seg_line": 31,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "nigra es : non es, et es Chione. ¶ 2 Chïone <i>Aquilonis</i>",
+      "note": "or breve?",
+      "options": {
+        "A": "nigra es : non es, et es Chione. ¶ 2 Chione <i>Aquilonis</i>",
+        "B": "nigra es : non es, et es Chione. ¶ 2 Chïone <i>Aquilonis</i>"
+      },
+      "line_num": 31,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0888-L040",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0888",
+      "seg_line": 40,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "choro sustulisti. Phoebi chorus, <i>Musae dicuntur</i> Virgil. Ecl. 6, 66.",
+      "note": null,
+      "options": {
+        "A": "choro sustulisti. Phoebi chorus, <i>Musae dicuntur</i> Virgil. Ecl. 6, 66.",
+        "B": "choro sustulisti. Phoebi chorus, <i>Musae dïcuntur</i> Virgil. Ecl. 6, 66."
+      },
+      "line_num": 40,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0945-L004",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0945",
+      "seg_line": 4,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "saque. <i>Sed</i> Martial. 12, 26 Nec venit ablatis clamator verna lacernis, <i>etc.</i>",
+      "note": null,
+      "options": {
+        "A": "saque. <i>Sed</i> Martial. 12, 26 Nec venit ablatis clamator verna lacernis, <i>etc.</i>",
+        "B": "saque. <i>Sed</i> Martïal. 12, 26 Nec venit ablatis clamator verna lacernis, <i>etc.</i>"
+      },
+      "line_num": 4,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0113-L040",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0113",
+      "seg_line": 40,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "bellum Sil. 12, . . . Desinïtur, [<gr>παύεται</gr>] <i>impers.</i> Ouid. de Arte",
+      "note": "maybe breve",
+      "options": {
+        "A": "bellum Sil. 12, . . . Desinitur, [<gr>παύεται</gr>] <i>impers.</i> Ouid. de Arte",
+        "B": "bellum Sil. 12, . . . Desinïtur, [<gr>παύεται</gr>] <i>impers.</i> Ouid. de Arte"
+      },
+      "line_num": 40,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0285-L073",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0285",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Andr. 5, 3, 31. Dum tamen <i>eandem ratïonem habet:</i> Columel.",
+      "note": "breve?",
+      "options": {
+        "A": "Andr. 5, 3, 31. Dum tamen <i>eandem rationem habet:</i> Columel.",
+        "B": "Andr. 5, 3, 31. Dum tamen <i>eandem ratïonem habet:</i> Columel."
+      },
+      "line_num": 73,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0479-L057",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0479",
+      "seg_line": 57,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "officii remanent. ¶ 6 <i>In disciplinis, et quoties aliquid</i>",
+      "note": null,
+      "options": {
+        "A": "officii remanent. ¶ 6 <i>In disciplinis, et quoties aliquid</i>",
+        "B": "officii remanent. ¶ 6 <i>In disciplinis, et quotïes aliquid</i>"
+      },
+      "line_num": 57,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0503-L099",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0503",
+      "seg_line": 99,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "infamia, turpitudo, verba sunt atque ineptiae. Id. pro Deiot. c. 9",
+      "note": null,
+      "options": {
+        "A": "infamia, turpitudo, verba sunt atque ineptiae. Id. pro Deiot. c. 9",
+        "B": "infamïa, turpitudo, verba sunt atque ineptiae. Id. pro Deiot. c. 9"
+      },
+      "line_num": 99,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0810-L091",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0810",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>GLABREO</hw>, ēre. [<gr>ψιλοῦμαι</gr>] <i>Pro eo quod est Glabrum fieri vtïtur</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>GLABREO</hw>, ēre. [<gr>ψιλοῦμαι</gr>] <i>Pro eo quod est Glabrum fieri vtitur</i>",
+        "B": "<hw>GLABREO</hw>, ēre. [<gr>ψιλοῦμαι</gr>] <i>Pro eo quod est Glabrum fieri vtïtur</i>"
+      },
+      "line_num": 91,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v3c0293-L031",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v3c0293",
+      "seg_line": 31,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "2, 3, 48. Te ad me nihil scribere Pomp. ad Domit. sub Cic. Att. 8,",
+      "note": null,
+      "options": {
+        "A": "2, 3, 48. Te ad me nihil scribere Pomp. ad Domit. sub Cic. Att. 8,",
+        "B": "2, 3, 48. Te ad me nihil scribere Pomp. ad Domït. sub Cic. Att. 8,"
+      },
+      "line_num": 31,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v3c0346-L094",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v3c0346",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "scedo parumper a somniis, atque mox reuertar Cic. de Diuin.",
+      "note": null,
+      "options": {
+        "A": "scedo parumper a somniis, atque mox reuertar Cic. de Diuin.",
+        "B": "scedo parumper a somnïis, atque mox reuertar Cic. de Diuin."
+      },
+      "line_num": 94,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v3c0614-L010",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v3c0614",
+      "seg_line": 10,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "cini <i>autem</i> liberti <i>apud ICtos s.</i> Horcini (<i>nam ita etiam scribitur</i>) <i>qui</i>",
+      "note": null,
+      "options": {
+        "A": "cini <i>autem</i> liberti <i>apud ICtos s.</i> Horcini (<i>nam ita etiam scribitur</i>) <i>qui</i>",
+        "B": "cini <i>autem</i> liberti <i>apud ICtos s.</i> Horcini (<i>nam ita etiam scribïtur</i>) <i>qui</i>"
+      },
+      "line_num": 10,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v3c0881-L009",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v3c0881",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "324. ¶ 4 <i>Superl.</i> Piissimus. Cic. Philipp. 13, 43 c. 19 <i>M.</i>",
+        "B": "324. ¶ 4 <i>Superl.</i> Piissïmus. Cic. Philipp. 13, 43 c. 19 <i>M.</i>"
+      },
+      "line_num": 9,
+      "corrected_text": "breve"
+    },
+    {
+      "id": "dots2-v3c1094-L031",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v3c1094",
+      "seg_line": 31,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "c. 20. Vetus auctor, Amorem Firmat vt accepto produce totus eat.",
+      "note": null,
+      "options": {
+        "A": "c. 20. Vetus auctor, Amorem Firmat vt accepto produce totus eat.",
+        "B": "c. 20. Vetus auctor, Amorem Fïrmat vt accepto produce totus eat."
+      },
+      "line_num": 31,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0115-L003",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0115",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "13, 99 Vt habeamus aliquam Rempub. cuius consiliis magni referebat",
+      "note": null,
+      "options": {
+        "A": "13, 99 Vt habeamus aliquam Rempub. cuius consiliis magni referebat",
+        "B": "13, 99 Vt habeamus aliquam Rempub. cuius consiliis magnï referebat"
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0240-L093",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0240",
+      "seg_line": 93,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "pro Deiot. 25 c. 9 At eo, inquit, tempore ipso Niceam Ephesumque",
+      "note": null,
+      "options": {
+        "A": "pro Deiot. 25 c. 9 At eo, inquit, tempore ipso Niceam Ephesumque",
+        "B": "pro Deiot. 25 c. 9 At eo, inquit, tempore ipso Nïceam Ephesumque"
+      },
+      "line_num": 93,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0290-L003",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0290",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Aen. 5, 395. Incitatur sanguis ex ea parte Scribonius Largus 84.",
+      "note": null,
+      "options": {
+        "A": "Aen. 5, 395. Incitatur sanguis ex ea parte Scribonius Largus 84.",
+        "B": "Aen. 5, 395. Incitatur sanguis ex ea parte Scribonïus Largus 84."
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0392-L038",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0392",
+      "seg_line": 38,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "mi sensus Quinctil. 2, 4, 28 <i>Sententiae vulgares. Sed ad ingeniose</i>",
+      "note": null,
+      "options": {
+        "A": "mi sensus Quinctil. 2, 4, 28 <i>Sententiae vulgares. Sed ad ingeniose</i>",
+        "B": "mi sensus Quinctil. 2, 4, 28 <i>Sententïae vulgares. Sed ad ingeniose</i>"
+      },
+      "line_num": 38,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0394-L038",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0394",
+      "seg_line": 38,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "dicatae in prin. D. de excep. rei iud. Nec in seruitutem videtur peti post",
+      "note": null,
+      "options": {
+        "A": "dicatae in prin. D. de excep. rei iud. Nec in seruitutem videtur peti post",
+        "B": "dicatae in prïn. D. de excep. rei iud. Nec in seruitutem videtur peti post"
+      },
+      "line_num": 38,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0762-L035",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0762",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>TERMINATIO</hw>, ōnis. f. <i>Finitio.</i> Cic. de Fin. 5 Exposita igitur, <i>in-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>TERMINATIO</hw>, ōnis. f. <i>Finitio.</i> Cic. de Fin. 5 Exposita igitur, <i>in-</i>",
+        "B": "<hw>TERMINATIO</hw>, ōnis. f. <i>Finïtio.</i> Cic. de Fin. 5 Exposita igitur, <i>in-</i>"
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0028-L074",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0028",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ABSĬLIO</hw>, ĭre. [<gr>ἀποπηδάω</gr>] <i>Ex</i> ab <i>et</i> salio, saltu alicunde re-",
+      "note": null,
+      "options": {
+        "A": "<hw>ABSĬLIO</hw>, ĭre. [<gr>ἀποπηδάω</gr>] <i>Ex</i> ab <i>et</i> salio, saltu alicunde re-",
+        "B": "<hw>ABSĬLIO</hw>, ïre. [<gr>ἀποπηδάω</gr>] <i>Ex</i> ab <i>et</i> salio, saltu alicunde re-"
+      },
+      "line_num": 74,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c1238-L034",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c1238",
+      "seg_line": 34,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>COORIOR</hw>, coorīris <i>vel</i> coorĕris, coortus sum, ĭri. [<gr>ἐκφύομαι</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>COORIOR</hw>, coorīris <i>vel</i> coorĕris, coortus sum, ĭri. [<gr>ἐκφύομαι</gr>]",
+        "B": "<hw>COORIOR</hw>, coorīris <i>vel</i> coorĕris, coortus sum, ïri. [<gr>ἐκφύομαι</gr>]"
+      },
+      "line_num": 34,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0054-L060",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0054",
+      "seg_line": 60,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DEFRAVDATRIX</hw>, ĭcis. f. Tertull. de Ieiun. c. 16.",
+      "note": null,
+      "options": {
+        "A": "<hw>DEFRAVDATRIX</hw>, ĭcis. f. Tertull. de Ieiun. c. 16.",
+        "B": "<hw>DEFRAVDATRIX</hw>, ïcis. f. Tertull. de Ieiun. c. 16."
+      },
+      "line_num": 60,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c0977-L080",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c0977",
+      "seg_line": 82,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CODEX</hw>, ĭcis. m. [<gr>κόρμος</gr>] <i>Idem qui Caudex, truncus arboris.</i> Co-",
+      "note": null,
+      "options": {
+        "A": "<hw>CODEX</hw>, ĭcis. m. [<gr>κόρμος</gr>] <i>Idem qui Caudex, truncus arboris.</i> Co-",
+        "B": "<hw>CODEX</hw>, ïcis. m. [<gr>κόρμος</gr>] <i>Idem qui Caudex, truncus arboris.</i> Co-"
+      },
+      "line_num": 80,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v1c1344-L062",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v1c1344",
+      "seg_line": 62,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CYPRIS</hw>, ĭdos. [<gr>κύπρις</gr>] <i>Veneris Patronymicum.</i> Auson. Epigr.",
+      "note": null,
+      "options": {
+        "A": "<hw>CYPRIS</hw>, ĭdos. [<gr>κύπρις</gr>] <i>Veneris Patronymicum.</i> Auson. Epigr.",
+        "B": "<hw>CYPRIS</hw>, ïdos. [<gr>κύπρις</gr>] <i>Veneris Patronymicum.</i> Auson. Epigr."
+      },
+      "line_num": 62,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0021-L052",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0021",
+      "seg_line": 52,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DECEMPLEX</hw>, ĭcis. Adi. Nep. 1, 5, 5 Tanto plus virtute va-",
+      "note": null,
+      "options": {
+        "A": "<hw>DECEMPLEX</hw>, ĭcis. Adi. Nep. 1, 5, 5 Tanto plus virtute va-",
+        "B": "<hw>DECEMPLEX</hw>, ïcis. Adi. Nep. 1, 5, 5 Tanto plus virtute va-"
+      },
+      "line_num": 52,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0038-L051",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0038",
+      "seg_line": 51,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DEDISCO</hw>, ĭci, ĕre. [<gr>ἀπομανθάνω</gr>] <i>Quod didicimus delere ex</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DEDISCO</hw>, ĭci, ĕre. [<gr>ἀπομανθάνω</gr>] <i>Quod didicimus delere ex</i>",
+        "B": "<hw>DEDISCO</hw>, ïci, ĕre. [<gr>ἀπομανθάνω</gr>] <i>Quod didicimus delere ex</i>"
+      },
+      "line_num": 51,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0038-L065",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0038",
+      "seg_line": 65,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DĒDO</hw>, ĭdi, ïtum, ĕre. [<gr>ἐκδίδωμι</gr>] <i>Est Addicere, permittere,</i>",
+      "note": "itum is also breve",
+      "options": {
+        "A": "<hw>DĒDO</hw>, ĭdi, ïtum, ĕre. [<gr>ἐκδίδωμι</gr>] <i>Est Addicere, permittere,</i>",
+        "B": "<hw>DĒDO</hw>, ïdi, ïtum, ĕre. [<gr>ἐκδίδωμι</gr>] <i>Est Addicere, permittere,</i>"
+      },
+      "line_num": 65,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0061-L009",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0061",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DEINCEPS</hw>, ĭpis. m. Festus, Deinceps, Qui deinde cepit, vt",
+      "note": null,
+      "options": {
+        "A": "<hw>DEINCEPS</hw>, ĭpis. m. Festus, Deinceps, Qui deinde cepit, vt",
+        "B": "<hw>DEINCEPS</hw>, ïpis. m. Festus, Deinceps, Qui deinde cepit, vt"
+      },
+      "line_num": 9,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0557-L028",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0557",
+      "seg_line": 28,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>EXSVLTAMEN</hw>, ĭnis. n. Tertull.",
+      "note": null,
+      "options": {
+        "A": "<hw>EXSVLTAMEN</hw>, ĭnis. n. Tertull.",
+        "B": "<hw>EXSVLTAMEN</hw>, ïnis. n. Tertull."
+      },
+      "line_num": 28,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v2c0643-L014",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v2c0643",
+      "seg_line": 14,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>FERRV̄GO</hw>, ĭnis. f. [<gr>ἰὸς σιδήρου</gr>] <i>Rubigo ferri.</i> Plin. 23, 8 Su-",
+      "note": null,
+      "options": {
+        "A": "<hw>FERRV̄GO</hw>, ĭnis. f. [<gr>ἰὸς σιδήρου</gr>] <i>Rubigo ferri.</i> Plin. 23, 8 Su-",
+        "B": "<hw>FERRV̄GO</hw>, ïnis. f. [<gr>ἰὸς σιδήρου</gr>] <i>Rubigo ferri.</i> Plin. 23, 8 Su-"
+      },
+      "line_num": 14,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v3c0759-L053",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v3c0759",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PENĀTES</hw>, ĭum. m. [<gr>πατρῷοι θεοὶ</gr>, Gloss. Lat. Gr. <gr>ἐφέστιοι θεοὶ</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>PENĀTES</hw>, ĭum. m. [<gr>πατρῷοι θεοὶ</gr>, Gloss. Lat. Gr. <gr>ἐφέστιοι θεοὶ</gr>]",
+        "B": "<hw>PENĀTES</hw>, ïum. m. [<gr>πατρῷοι θεοὶ</gr>, Gloss. Lat. Gr. <gr>ἐφέστιοι θεοὶ</gr>]"
+      },
+      "line_num": 53,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v3c0813-L075",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v3c0813",
+      "seg_line": 75,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PERMŎLO</hw>, ui, ĭtum, ĕre. <i>Valde molere vel agitare.</i> Horat.",
+      "note": null,
+      "options": {
+        "A": "<hw>PERMŎLO</hw>, ui, ĭtum, ĕre. <i>Valde molere vel agitare.</i> Horat.",
+        "B": "<hw>PERMŎLO</hw>, ui, ïtum, ĕre. <i>Valde molere vel agitare.</i> Horat."
+      },
+      "line_num": 75,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0432-L077",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0432",
+      "seg_line": 77,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SICCĀMEN</hw>, ĭnis. n. <i>Idem.</i> Isidor.",
+      "note": null,
+      "options": {
+        "A": "<hw>SICCĀMEN</hw>, ĭnis. n. <i>Idem.</i> Isidor.",
+        "B": "<hw>SICCĀMEN</hw>, ïnis. n. <i>Idem.</i> Isidor."
+      },
+      "line_num": 77,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0619-L042",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0619",
+      "seg_line": 42,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SVBTERFV̆GIO</hw>, fūgi, fugĭtum, ĕre. [<gr>ὑποφεύγω</gr>] <i>Clam fugere.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SVBTERFV̆GIO</hw>, fūgi, fugĭtum, ĕre. [<gr>ὑποφεύγω</gr>] <i>Clam fugere.</i>",
+        "B": "<hw>SVBTERFV̆GIO</hw>, fūgi, fugïtum, ĕre. [<gr>ὑποφεύγω</gr>] <i>Clam fugere.</i>"
+      },
+      "line_num": 42,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c0671-L058",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c0671",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SVPPŌNO</hw>, sui, sĭtum, ĕre. [<gr>ὑποτίθημι, ὑποβάλλω, ὑφίημι</gr>] <i>Subii-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SVPPŌNO</hw>, sui, sĭtum, ĕre. [<gr>ὑποτίθημι, ὑποβάλλω, ὑφίημι</gr>] <i>Subii-</i>",
+        "B": "<hw>SVPPŌNO</hw>, sui, sïtum, ĕre. [<gr>ὑποτίθημι, ὑποβάλλω, ὑφίημι</gr>] <i>Subii-</i>"
+      },
+      "line_num": 58,
+      "corrected_text": null
+    },
+    {
+      "id": "dots2-v4c1041-L064",
+      "kind": "dispute",
+      "group": "dots2",
+      "column": "v4c1041",
+      "seg_line": 64,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>VIRGO</hw>, ĭnis. f. [<gr>παρθένος, κόρη, παρθενικὴ</gr>] <i>Nomen ordinarie</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>VIRGO</hw>, ĭnis. f. [<gr>παρθένος, κόρη, παρθενικὴ</gr>] <i>Nomen ordinarie</i>",
+        "B": "<hw>VIRGO</hw>, ïnis. f. [<gr>παρθένος, κόρη, παρθενικὴ</gr>] <i>Nomen ordinarie</i>"
+      },
+      "line_num": 64,
+      "corrected_text": null
+    }
+  ]
+}
