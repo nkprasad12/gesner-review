@@ -1,0 +1,436 @@
+{
+  "packet": "2026-12-24k",
+  "submission": "477028d5-2310-4775-ad30-4cf3d890f6c7",
+  "exported_at": "2026-12-24T15:47:25.974Z",
+  "answered_count": 25,
+  "answered_cards": 25,
+  "total_cards": 25,
+  "total_items": 25,
+  "answers": [
+    {
+      "id": "unseen-v2c0399-L105",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0399",
+      "seg_line": 105,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Phoebe Senec. Hippol. s. 6. ¶ 3 <i>Obs.</i> Cic. Acad. 4, 127",
+      "note": null,
+      "options": {
+        "A": "Phoebe Senec. Hippol. f. 6. ¶ 3 <i>Obs.</i> Cic. Acad. 4, 127",
+        "B": "Phoebe Senec. Hippol. s. 6. ¶ 3 <i>Obs.</i> Cic. Acad. 4, 127"
+      },
+      "line_num": 105,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0845-L038",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0845",
+      "seg_line": 38,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CENTVPLICĀTVS</hw>, a, um. [<gr>ἑκατομπλασίως</gr>] Plin. 6, 23 s. 26",
+      "note": null,
+      "options": {
+        "A": "<hw>CENTVPLICĀTVS</hw>, a, um. [<gr>ἑκατομπλασίως</gr>] Plin. 6, 23 s. 26",
+        "B": "<hw>CENTVPLICÀTVS</hw>, a, um. [<gr>ἑκατομπλασίως</gr>] Plin. 6, 23 f. 26"
+      },
+      "line_num": 38,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0723-L040",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0723",
+      "seg_line": 40,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "nec. Med. s. 12. Cic. Fam. 15, 2 Iter eos per Cappadociam, quod ea",
+      "note": null,
+      "options": {
+        "A": "nec. Med. s. 12. Cic. Fam. 15, 2 Iter eos per Cappadociam, quod ea",
+        "B": "nec. Med. f. 12. Cic. Fam. 15, 2 Iter eos per Cappadociam, quod ea"
+      },
+      "line_num": 40,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0864-L081",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0864",
+      "seg_line": 81,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "certum, ne noua moliretur, nisi prioribus firmatis. Dissidii Tacit.",
+      "note": "Low conf",
+      "options": {
+        "A": "certum, ne noua moliretur, nisi prioribus firmatis. Diffidii Tacit.",
+        "B": "certum, ne noua moliretur, nisi prioribus firmatis. Dissidii Tacit."
+      },
+      "line_num": 81,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0924-L092",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0924",
+      "seg_line": 92,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "504. Capitalis Cic. in Catil. 2, 3. Conserti Claud. de Cons. Mal.",
+      "note": null,
+      "options": {
+        "A": "504. Capitalis Cic. in Catil. 2, 3. Conserti Claud. de Cons. Mal.",
+        "B": "504. Capitalis Cic. in Catil. 2, 3. Conferti Claud. de Cons. Mal."
+      },
+      "line_num": 92,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0608-L020",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0608",
+      "seg_line": 20,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Nunquam hoc vno die efficiatur opus, quin opus semper siet.",
+      "note": null,
+      "options": {
+        "A": "Nunquam hoc vno die efficiatur opus, quin opus semper siet.",
+        "B": "Nunquam hoc vno die efficiatur opus, quin opus semper fiet."
+      },
+      "line_num": 20,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c1269-L035",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c1269",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "sorte praerogatiua erat Liu. 27, 6. Iuniores cerui Plin. 8, 32.",
+      "note": "Low conf",
+      "options": {
+        "A": "sorte praerogatiua erat Liu. 27, 6. Iuniores cerui Plin. 8, 32.",
+        "B": "forte praerogatiua erat Liu. 27, 6. Iuniores cerui Plin. 8, 32."
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0531-L008",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0531",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "silium obstinatum tenet necis Senec. Hippol. s. 7. Fides Tacit.",
+      "note": null,
+      "options": {
+        "A": "silium obstinatum tenet necis Senec. Hippol. f. 7. Fides Tacit.",
+        "B": "silium obstinatum tenet necis Senec. Hippol. s. 7. Fides Tacit."
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0128-L035",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0128",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>esse, vtrum per</i> d, <i>scribamus,</i> Adfui, <i>et</i> Adfuturus, <i>an geminato</i> ff, Af-",
+      "note": null,
+      "options": {
+        "A": "<i>esse, vtrum per</i> d, <i>scribamus,</i> Adfui, <i>et</i> Adfuturus, <i>an geminato</i> ss, Af-",
+        "B": "<i>esse, vtrum per</i> d, <i>scribamus,</i> Adfui, <i>et</i> Adfuturus, <i>an geminato</i> ff, Af-"
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0910-L093",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0910",
+      "seg_line": 94,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "flexa <i>(i. rotunda)</i> aut coneata (<i>f.</i> cuneata) aut triangularis, <i>etc.</i>",
+      "note": null,
+      "options": {
+        "A": "flexa <i>(i. rotunda)</i> aut coneata <i>(s. cuneata)</i> aut triangularis, <i>etc.</i>",
+        "B": "flexa <i>(i. rotunda)</i> aut coneata (<i>f.</i> cuneata) aut triangularis, <i>etc.</i>"
+      },
+      "line_num": 93,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0695-L102",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0695",
+      "seg_line": 102,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>FLVĬTANS</hw>, antis. Partic. [<gr>ἐπιπολάζων</gr>] Cic. pro Sext. 46 c. 20",
+      "note": null,
+      "options": {
+        "A": "<hw>FLVÏTANS</hw>, antis. Partic. [<gr>ἐπιπολάζων</gr>] Cic. pro Sext. 46 c. 20",
+        "B": "<hw>FLVĬTANS</hw>, antis. Partic. [<gr>ἐπιπολάζων</gr>] Cic. pro Sext. 46 c. 20"
+      },
+      "line_num": 102,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0454-L001",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0454",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>NOĔGAEVM</hw>, i. n. [<gr>νοηγαῖον</gr>] Quidam amiculi genus praetex-",
+      "note": null,
+      "options": {
+        "A": "<hw>NOĔGAEVM</hw>, i. n. [<gr>νοηγαῖον</gr>] Quidam amiculi genus praetex-",
+        "B": "<hw>NOËGAEVM</hw>, i. n. [<gr>νοηγαῖον</gr>] Quidam amiculi genus praetex-"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0297-L004",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0297",
+      "seg_line": 4,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>AMĪCO</hw>, āre. [<gr>φιλόω</gr>] <i>Conciliare.</i> Stat. Theb. 3, 470 Ac prior Aecli-",
+      "note": null,
+      "options": {
+        "A": "<hw>AMICO</hw>, āre. [<gr>φιλόω</gr>] <i>Conciliare.</i> Stat. Theb. 3, 470 Ac prior Aecli-",
+        "B": "<hw>AMĪCO</hw>, āre. [<gr>φιλόω</gr>] <i>Conciliare.</i> Stat. Theb. 3, 470 Ac prior Aecli-"
+      },
+      "line_num": 4,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0310-L042",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0310",
+      "seg_line": 42,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>EDONIVS</hw>, <i>vel potius</i> <hw type=\"alt\">EDŌNVS</hw>, a, um. Adi. [<gr>Ἤδωνος</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>EDONIVS</hw>, <i>vel potius</i> <hw type=\"alt\">EDŎNVS</hw>, a, um. Adi. [<gr>Ἤδωνος</gr>]",
+        "B": "<hw>EDONIVS</hw>, <i>vel potius</i> <hw type=\"alt\">EDŌNVS</hw>, a, um. Adi. [<gr>Ἤδωνος</gr>]"
+      },
+      "line_num": 42,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1338-L087",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1338",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CYBĬCVS</hw>, a, um. Adi. <i>Quadratus,</i> vt, Cybica soliditas Mart. Capella",
+      "note": null,
+      "options": {
+        "A": "<hw>CYBÍCVS</hw>, a, um. Adi. <i>Quadratus, vt,</i> Cybica soliditas Mart. Capella",
+        "B": "<hw>CYBĬCVS</hw>, a, um. Adi. <i>Quadratus,</i> vt, Cybica soliditas Mart. Capella"
+      },
+      "line_num": 87,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v4c0377-L070",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v4c0377",
+      "seg_line": 70,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SEMENTICA</hw> frumenta, <i>quae afferuntur ex</i> Plin. 18, 17 <i>nihili esse</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SEMENTICA</hw> frumenta, <i>quae afferuntur ex</i> Plin. 18, 17 <i>nihili esse</i>",
+        "B": "<hw>SEMENTĬCA</hw> frumenta, <i>quae afferuntur ex</i> Plin. 18, 17 <i>nihili esse</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v3c0809-L067",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v3c0809",
+      "seg_line": 67,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PERLĬNIO</hw>, īui, ītum, īre. [<gr>ἐπιχρίω</gr>] <i>Valde et perfecte ac</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PERLĪNIO</hw>, īui, ītum, īre. [<gr>ἐπιχρίω</gr>] <i>Valde et perfecte ac</i>",
+        "B": "<hw>PERLĬNIO</hw>, īui, ītum, īre. [<gr>ἐπιχρίω</gr>] <i>Valde et perfecte ac</i>"
+      },
+      "line_num": 67,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0728-L102",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0728",
+      "seg_line": 103,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>FRACEO</hw>, ēre; <i>siue</i> <hw type=\"alt\">FRACESCO</hw>, fracui, ĕre. [<gr>στεμφυλοῦμαι,</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>FRACEO</hw>, ĕre; <i>siue</i> <hw type=\"alt\">FRACESCO</hw>, fracui, ĕre. [<gr>στεμφυλοῦμαι,</gr>",
+        "B": "<hw>FRACEO</hw>, ēre; <i>siue</i> <hw type=\"alt\">FRACESCO</hw>, fracui, ĕre. [<gr>στεμφυλοῦμαι,</gr>"
+      },
+      "line_num": 102,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0950-L098",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0950",
+      "seg_line": 100,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "ctum quod per eum <i>(sic editur, pro</i> id<i>)</i> Populus Rom. transierit in",
+      "note": null,
+      "options": {
+        "A": "ctum quod per ĕum <i>(sic editur, pro</i> id<i>)</i> Populus Rom. transierit in",
+        "B": "ctum quod per eum <i>(sic editur, pro</i> id<i>)</i> Populus Rom. transierit in"
+      },
+      "line_num": 98,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0774-L083",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0774",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CARPĂTHOS</hw>, i. n. <i>siue</i> <hw>CARPĂTHVS</hw>, i. m. [<gr>Κάρπαθος</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>CARPĂTHOS</hw>, i. n. <i>siue</i> <hw>CARPĂTHVS</hw>, i. m. [<gr>Κάρπαθος</gr>]",
+        "B": "<hw>CARPĂTHOS</hw>, i. n. <i>siue</i> <hw type=\"alt\">CARPATHVS</hw>, i. m. [<gr>Κάρπαθος</gr>]"
+      },
+      "line_num": 83,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0209-L017",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0209",
+      "seg_line": 17,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DISPLĬCO</hw>, ui <i>et</i> āui, ïtum <i>et</i> ātum, āre. [<gr>διασκεδάζω</gr>] <i>Ab</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DISPLĬCO</hw>, ui <i>et</i> ãui, ïtum <i>et</i> ātum, āre. [<gr>διασκεδάζω</gr>] <i>Ab</i>",
+        "B": "<hw>DISPLĬCO</hw>, ui <i>et</i> āui, ïtum <i>et</i> ātum, āre. [<gr>διασκεδάζω</gr>] <i>Ab</i>"
+      },
+      "line_num": 17,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c1100-L044",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c1100",
+      "seg_line": 44,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CONCIEO</hw>, īui, ĭtum, ēre. [<gr>συγκινέω, συγκαλέω</gr>] <i>vel</i> <hw type=\"alt\">CONCIO</hw>,",
+      "note": null,
+      "options": {
+        "A": "<hw>CONCIEO</hw>, īui, ītum, ēre. [<gr>συγκινέω, συγκαλέω</gr>] <i>vel</i> <hw>CONCIO</hw>,",
+        "B": "<hw>CONCIEO</hw>, īui, ĭtum, ēre. [<gr>συγκινέω, συγκαλέω</gr>] <i>vel</i> <hw type=\"alt\">CONCIO</hw>,"
+      },
+      "line_num": 44,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c0187-L011",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c0187",
+      "seg_line": 11,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DIRIBEO</hw>, ēre. <i>Distribuere.</i> Plin. 36, 15 En hic est ille terrarum",
+      "note": null,
+      "options": {
+        "A": "<hw>DIRIBĔO</hw>, ēre. <i>Distribuere.</i> Plin. 36, 15 En hic est ille terrarum",
+        "B": "<hw>DIRIBEO</hw>, ēre. <i>Distribuere.</i> Plin. 36, 15 En hic est ille terrarum"
+      },
+      "line_num": 11,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v1c0958-L086",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v1c0958",
+      "seg_line": 86,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CLAXENDIX</hw>, ĭcis. f. Significat Concham, qua signum tegitur.",
+      "note": null,
+      "options": {
+        "A": "<hw>CLAXENDIX</hw>, īcis. f. Significat Concham, qua signum tegitur.",
+        "B": "<hw>CLAXENDIX</hw>, ĭcis. f. Significat Concham, qua signum tegitur."
+      },
+      "line_num": 86,
+      "corrected_text": null
+    },
+    {
+      "id": "unseen-v2c1063-L016",
+      "kind": "dispute",
+      "group": "unseen",
+      "column": "v2c1063",
+      "seg_line": 16,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>INCVRVESCO</hw>, ĕre. [<gr>κυρτοῦμαι</gr>] <i>Curuari.</i> Cic. Tusc. 1, 69 c. 28",
+      "note": null,
+      "options": {
+        "A": "<hw>INCVRVESCO</hw>, ĕre. [<gr>κυρτοῦμαι</gr>] <i>Curuari.</i> Cic. Tusc. 1, 69 c. 28",
+        "B": "<hw>INCVRVESCO</hw>, êre. [<gr>κυρτοῦμαι</gr>] <i>Curuari.</i> Cic. Tusc. 1, 69 c. 28"
+      },
+      "line_num": 16,
+      "corrected_text": null
+    }
+  ]
+}
