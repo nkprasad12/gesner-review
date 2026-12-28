@@ -1,0 +1,419 @@
+{
+  "packet": "2026-12-24q",
+  "submission": "273b841b-eb4f-45c3-8179-1f1ae4bb2918",
+  "exported_at": "2026-12-28T18:56:14.276Z",
+  "answered_count": 24,
+  "answered_cards": 24,
+  "total_cards": 24,
+  "total_items": 24,
+  "answers": [
+    {
+      "id": "vowel-v3c0809-L070",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0809",
+      "seg_line": 70,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PERLĬNO</hw>, īni, īui, <i>vel</i> ēui, ĭtum, nĕre. [<gr>καταχρίω</gr>] <i>Idem.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PERLĪNO</hw>, īni, īui, <i>vel</i> ēui, ĭtum, nĕre. [<gr>καταχρίω</gr>] <i>Idem.</i>",
+        "B": "<hw>PERLĬNO</hw>, īni, īui, <i>vel</i> ēui, ĭtum, nĕre. [<gr>καταχρίω</gr>] <i>Idem.</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0143-L047",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0143",
+      "seg_line": 47,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>REMISCEO</hw>, ui, ĕre. [<gr>ἀναμίγνυμι</gr>] <i>Idem quod simplex</i> Misceo.",
+      "note": "low conf",
+      "options": {
+        "A": "<hw>REMISCEO</hw>, ui, ēre. [<gr>ἀναμίγνυμι</gr>] <i>Idem quod simplex</i> Misceo.",
+        "B": "<hw>REMISCEO</hw>, ui, ĕre. [<gr>ἀναμίγνυμι</gr>] <i>Idem quod simplex</i> Misceo."
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0190-L083",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0190",
+      "seg_line": 83,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DIRVO</hw>, ui, ŭtum, ĕre. [<gr>καθαιρέω, καταβάλλω, ἐρείπω, κατα-</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>DIRVO</hw>, ui, ŭtum, ĕre. [<gr>καθαιρέω, καταβάλλω, ἐρείπω, κατα-</gr>",
+        "B": "<hw>DIRVO</hw>, ui, ūtum, ĕre. [<gr>καθαιρέω, καταβάλλω, ἐρείπω, κατα-</gr>"
+      },
+      "line_num": 83,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0106-L003",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0106",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DESCISCO</hw>, īui, ītum, ĕre. [<gr>ἀφίστημι</gr>] <i>Deficere, transire ad</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DESCISCO</hw>, īui, ītum, ĕre. [<gr>ἀφίστημι</gr>] <i>Deficere, transire ad</i>",
+        "B": "<hw>DESCISCO</hw>, ĭui, ītum, ĕre. [<gr>ἀφίστημι</gr>] <i>Deficere, transire ad</i>"
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0516-L003",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0516",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "facetiae. <i>al.</i> Oblĭtae <i>ex</i> Oblino, <i>v. v.</i> Augustin. de Music. 4, 4 Suis",
+      "note": null,
+      "options": {
+        "A": "facetiae. <i>al.</i> Oblĭtae <i>ex</i> Oblino, <i>v. v.</i> Augustin. de Music. 4, 4 Suis",
+        "B": "facetiae. <i>al.</i> Oblītae <i>ex</i> Oblino, <i>v. v.</i> Augustin. de Music. 4, 4 Suis"
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0126-L065",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0126",
+      "seg_line": 65,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>DETRAHO</hw>, xi, ctum, ĕre. [<gr>καθαιρέω, ἀφαιρέω</gr>] <i>Auferre, quo-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DETRAHO</hw>, xi, ctum, ĕre. [<gr>καθαιρέω, ἀφαιρέω</gr>] <i>Auferre, quo-</i>",
+        "B": "<hw>DETRAHO</hw>, xi, ctum, ēre. [<gr>καθαιρέω, ἀφαιρέω</gr>] <i>Auferre, quo-</i>"
+      },
+      "line_num": 65,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0246-L051",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0246",
+      "seg_line": 53,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DOCEO</hw>, ui, ctum, ĕre. [<gr>διδάσκω, μαθητεύω</gr>] <i>Cognitionem dare</i>",
+      "note": "low conf",
+      "options": {
+        "A": "<hw>DOCEO</hw>, ui, ctum, ēre. [<gr>διδάσκω, μαθητεύω</gr>] <i>Cognitionem dare</i>",
+        "B": "<hw>DOCEO</hw>, ui, ctum, ĕre. [<gr>διδάσκω, μαθητεύω</gr>] <i>Cognitionem dare</i>"
+      },
+      "line_num": 51,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0019-L045",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0019",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>LAETIFĬCOR</hw>, ări. Dep. [<gr>εὐφραίνομαι</gr>] <i>Laetus fio, sum.</i> Plaut.",
+      "note": null,
+      "options": {
+        "A": "<hw>LAETIFĬCOR</hw>, ări. Dep. [<gr>εὐφραίνομαι</gr>] <i>Laetus fio, sum.</i> Plaut.",
+        "B": "<hw>LAETIFĬCOR</hw>, āri. Dep. [<gr>εὐφραίνομαι</gr>] <i>Laetus fio, sum.</i> Plaut."
+      },
+      "line_num": 45,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c1184-L099",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c1184",
+      "seg_line": 99,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>INTERLĬNO</hw>, īni, īui <i>siue</i> ēui, ĭtum, ĕre. [<gr>διαλείφω</gr>] <i>Stili</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>INTERLĬNO</hw>, īni, īui <i>siue</i> ēui, ĭtum, ĕre. [<gr>διαλείφω</gr>] <i>Stili</i>",
+        "B": "<hw>INTERLĬNO</hw>, īni, ĭui <i>siue</i> ēui, ĭtum, ĕre. [<gr>διαλείφω</gr>] <i>Stili</i>"
+      },
+      "line_num": 99,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c1161-L025",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1161",
+      "seg_line": 25,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CONNVGATOR</hw>, ōris. m. Augustin.",
+      "note": null,
+      "options": {
+        "A": "<hw>CONNVGATOR</hw>, ōris. m. Augustin.",
+        "B": "<hw>CONNVGĀTOR</hw>, ōris. m. Augustin."
+      },
+      "line_num": 25,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0436-L007",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0436",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>NIDOR</hw>, ŏris. m. [<gr>κνίσσα</gr>] <i>Proprie dicitur Odor cuiuscunque rei</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>NIDOR</hw>, ŏris. m. [<gr>κνίσσα</gr>] <i>Proprie dicitur Odor cuiuscunque rei</i>",
+        "B": "<hw>NIDOR</hw>, ōris. m. [<gr>κνίσσα</gr>] <i>Proprie dicitur Odor cuiuscunque rei</i>"
+      },
+      "line_num": 7,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0225-L091",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0225",
+      "seg_line": 91,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "this is unlike anything ive deen",
+      "options": {
+        "A": "<hw>DIVĂGOR</hw>, āri. Dep. [<gr>πλανῶμαι</gr>] <i>Oberro, huc illuc vagor.</i> La-",
+        "B": "<hw>DIVAGOR</hw>, āri. Dep. [<gr>πλανῶμαι</gr>] <i>Oberro, huc illuc vagor.</i> La-"
+      },
+      "line_num": 91,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0943-L059",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0943",
+      "seg_line": 59,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "vinae. I. I. In Iure. ĪĪ. VIR. I. D. QQ. Duumuir Iuri",
+      "note": null,
+      "options": {
+        "A": "vinae. I. I. In Iure. II. VIR. I. D. QQ. Duumuir Iuri",
+        "B": "vinae. I. I. In Iure. ĪĪ. VIR. I. D. QQ. Duumuir Iuri"
+      },
+      "line_num": 59,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c1118-L003",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1118",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CONDELECTOR</hw>, āri. Condelector lege dei, <gr>συνήδομαι</gr> Vulg.",
+      "note": null,
+      "options": {
+        "A": "<hw>CONDELECTOR</hw>, āri. Condelector lege dei, <gr>συνήδομαι</gr> Vulg.",
+        "B": "<hw>CONDELECTOR</hw>, ări. Condelector lege dei, <gr>συνήδομαι</gr> Vulg."
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0391-L035",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0391",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SENTISCO</hw>, ĕre. Meditatiuum. [<gr>αἰσθάνομαι</gr>] Lucret. 3, 394",
+      "note": null,
+      "options": {
+        "A": "<hw>SENTĪSCO</hw>, ĕre. Meditatiuum. [<gr>αἰσθάνομαι</gr>] Lucret. 3, 394",
+        "B": "<hw>SENTISCO</hw>, ĕre. Meditatiuum. [<gr>αἰσθάνομαι</gr>] Lucret. 3, 394"
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c1089-L101",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1089",
+      "seg_line": 101,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>COMPRANDEO</hw>, ēre. Saresb. Epist. 264.",
+      "note": "low conf",
+      "options": {
+        "A": "<hw>COMPRANDEO</hw>, ĕre. Saresb. Epist. 264.",
+        "B": "<hw>COMPRANDEO</hw>, ēre. Saresb. Epist. 264."
+      },
+      "line_num": 101,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0456-L009",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0456",
+      "seg_line": 9,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "Incisum grandibus literis nomen in basi, <i>vid.</i> INCĪDO. Inclamare",
+      "note": null,
+      "options": {
+        "A": "Incisum grandibus literis nomen in basi, <i>vid.</i> INCÏDO. Inclamare",
+        "B": "Incisum grandibus literis nomen in basi, <i>vid.</i> INCĪDO. Inclamare"
+      },
+      "line_num": 9,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0010-L045",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0010",
+      "seg_line": 45,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>LACTIFER</hw>, a, um. Vet. Inscr. <i>Murator.</i> 70, 1 Lactifero Siluano.",
+      "note": null,
+      "options": {
+        "A": "<hw>LACTĬFER</hw>, a, um. Vet. Inscr. <i>Murator.</i> 70, 1 Lactifero Siluano.",
+        "B": "<hw>LACTIFER</hw>, a, um. Vet. Inscr. <i>Murator.</i> 70, 1 Lactifero Siluano."
+      },
+      "line_num": 45,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c1124-L095",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c1124",
+      "seg_line": 95,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CONDŎCEO</hw>, ui, ctum, ēre. [<gr>συμπαιδεύω</gr>] <i>Plane et accurate</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>CONDŎCEO</hw>, ui, ctum, ēre. [<gr>συμπαιδεύω</gr>] <i>Plane et accurate</i>",
+        "B": "<hw>CONDŎCEO</hw>, ui, ctum, ĕre. [<gr>συμπαιδεύω</gr>] <i>Plane et accurate</i>"
+      },
+      "line_num": 95,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c1095-L001",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c1095",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PROFANĬTAS</hw>, ātis. f. Tertull. de Pall. 2 Vt autumat supe-",
+      "note": null,
+      "options": {
+        "A": "<hw>PROFANĬTAS</hw>, ātis. f. Tertull. de Pall. 2 Vt autumat supe-",
+        "B": "<hw>PROFANĪTAS</hw>, ātis. f. Tertull. de Pall. 2 Vt autumat supe-"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v1c0530-L051",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v1c0530",
+      "seg_line": 53,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>nes index docet.</i> Quinctiliani <i>aetate obsoletum fuit</i> auēte, hauĕte vsi-",
+      "note": null,
+      "options": {
+        "A": "<i>nes index docet.</i> Quinctiliani <i>aetate obsoletum fuit</i> auēte, hauĕte vsi-",
+        "B": "<i>nes index docet.</i> Quinctiliani <i>aetate obsoletum fuit</i> auēte, hauēte vsi-"
+      },
+      "line_num": 51,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v2c0039-L035",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v2c0039",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "ce deditus. Studio musarum deditus Claud. in Epithal. Palladii 46.",
+      "note": null,
+      "options": {
+        "A": "ce deditus. Studio musarum deditus Claud. in Epithal. Palladii 46.",
+        "B": "ce deditus. Studio musarum deditus Claud. in Epîthal. Palladii 46."
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v3c0640-L069",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v3c0640",
+      "seg_line": 69,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OSTRACIAS</hw>, ae. m. <i>s.</i> <hw type=\"alt\">OSTRACĪTIS</hw>, ĭdis. f. [<gr>ὀστρα-</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>OSTRACIAS</hw>, ae. m. <i>s.</i> <hw type=\"alt\">OSTRACĪTIS</hw>, ĭdis. f. [<gr>ὀστρα-</gr>",
+        "B": "<hw>OSTRACIAS</hw>, ae. m. <i>s.</i> <hw type=\"alt\">OSTRACĬTIS</hw>, ĭdis. f. [<gr>ὀστρα-</gr>"
+      },
+      "line_num": 69,
+      "corrected_text": null
+    },
+    {
+      "id": "vowel-v4c0867-L070",
+      "kind": "dispute",
+      "group": "vowel",
+      "column": "v4c0867",
+      "seg_line": 70,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>TRIQVĒTRVS</hw>, a, um. Adi. [<gr>τρίγωνος</gr>] <i>Triangularis, qualis litera</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>TRIQVĒTRVS</hw>, a, um. Adi. [<gr>τρίγωνος</gr>] <i>Triangularis, qualis litera</i>",
+        "B": "<hw>TRIQVĔTRVS</hw>, a, um. Adi. [<gr>τρίγωνος</gr>] <i>Triangularis, qualis litera</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null
+    }
+  ]
+}
