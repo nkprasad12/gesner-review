@@ -1,0 +1,402 @@
+{
+  "packet": "2026-12-24t",
+  "submission": "498f226b-414a-43fe-8cda-3f57a1a93fdd",
+  "exported_at": "2026-12-29T01:42:41.303Z",
+  "answered_count": 23,
+  "answered_cards": 23,
+  "total_cards": 23,
+  "total_items": 23,
+  "answers": [
+    {
+      "id": "circ-v1c0172-L001",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v1c0172",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>AESAR</hw>, ăris. [<gr>Αἴσαρ</gr>] <i>Fluuius in Calabria apud Crotonem. Memi-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>AESAR</hw>, âris. [<gr>Αἴσαρ</gr>] <i>Fluuius in Calabria apud Crotonem. Memi-</i>",
+        "B": "<hw>AESAR</hw>, ăris. [<gr>Αἴσαρ</gr>] <i>Fluuius in Calabria apud Crotonem. Memi-</i>"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v1c0270-L024",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v1c0270",
+      "seg_line": 24,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>ALTERAS</hw>, Antiqui dicebant pro Aliâs. Festus.",
+      "note": null,
+      "options": {
+        "A": "<hw>ALTERAS</hw>, Antiqui dicebant pro Aliâs. Festus.",
+        "B": "<hw>ALTERAS</hw>, Antiqui dicebant pro Alias. Festus."
+      },
+      "line_num": 24,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v1c0657-L042",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v1c0657",
+      "seg_line": 42,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>BV̄CĔRAS</hw>, ătis. n. <i>Herba, de qua sic</i> Plin. 24, 19 Nec foeno",
+      "note": null,
+      "options": {
+        "A": "<hw>BV̄CĔRAS</hw>, âtis. n. <i>Herba, de qua sic</i> Plin. 24, 19 Nec foeno",
+        "B": "<hw>BV̄CĔRAS</hw>, ătis. n. <i>Herba, de qua sic</i> Plin. 24, 19 Nec foeno"
+      },
+      "line_num": 42,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v1c0967-L033",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v1c0967",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CLVDO</hw>, <i>vel</i> <hw type=\"alt\">CLVDEN</hw>, ĭnis. n. <i>Gladius, quo scenici vte-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>CLVDO</hw>, <i>vel</i> <hw type=\"alt\">CLVDEN</hw>, înis. n. <i>Gladius, quo scenici vte-</i>",
+        "B": "<hw>CLVDO</hw>, <i>vel</i> <hw type=\"alt\">CLVDEN</hw>, ĭnis. n. <i>Gladius, quo scenici vte-</i>"
+      },
+      "line_num": 33,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v1c1204-L072",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v1c1204",
+      "seg_line": 72,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CONTEMTVS</hw>, <i>s.</i> <hw type=\"alt\">CONTEMPTVS</hw>, ûs. m. [<gr>ὀλιγωρία, ἐξου-</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>CONTEMTVS</hw>, <i>s.</i> <hw type=\"alt\">CONTEMPTVS</hw>, ûs. m. [<gr>ὀλιγωρία, ἐξου-</gr>",
+        "B": "<hw>CONTEMTVS</hw>, <i>s.</i> <hw type=\"alt\">CONTEMPTVS</hw>, us. m. [<gr>ὀλιγωρία, ἐξου-</gr>"
+      },
+      "line_num": 72,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v1c1317-L097",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v1c1317",
+      "seg_line": 97,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CVPĪDO</hw>, ĭnis. m. [<gr>Ἔρως</gr>] <i>Deus amoris Venerei praeses, qui filius</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>CVPĪDO</hw>, ĭnis. m. [<gr>Ἔρως</gr>] <i>Deus amoris Venerei praeses, qui filius</i>",
+        "B": "<hw>CVPĪDO</hw>, înis. m. [<gr>Ἔρως</gr>] <i>Deus amoris Venerei praeses, qui filius</i>"
+      },
+      "line_num": 97,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v2c0091-L037",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v2c0091",
+      "seg_line": 37,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>DEPENDEO</hw>, di, sum, ēre. [<gr>κατακρέμαμαι</gr>] <i>Deorsum pendêre.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>DEPENDEO</hw>, di, sum, ēre. [<gr>κατακρέμαμαι</gr>] <i>Deorsum pendere.</i>",
+        "B": "<hw>DEPENDEO</hw>, di, sum, ēre. [<gr>κατακρέμαμαι</gr>] <i>Deorsum pendêre.</i>"
+      },
+      "line_num": 37,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v2c0374-L065",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v2c0374",
+      "seg_line": 65,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>IENS</hw>, euntis. Partic. [<gr>ὁδευόμενος</gr>] Plaut. Mil. 3, 1, 81 Deûm vir-",
+      "note": null,
+      "options": {
+        "A": "<hw>IENS</hw>, euntis. Partic. [<gr>ὁδευόμενος</gr>] Plaut. Mil. 3, 1, 81 Deum vir-",
+        "B": "<hw>IENS</hw>, euntis. Partic. [<gr>ὁδευόμενος</gr>] Plaut. Mil. 3, 1, 81 Deûm vir-"
+      },
+      "line_num": 65,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v2c0451-L001",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v2c0451",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>EXĀMEN</hw>, înis. n. [<gr>ἑσμὸς</gr>] <i>Noua apum soboles, quam parentes</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>EXĀMEN</hw>, înis. n. [<gr>ἑσμὸς</gr>] <i>Noua apum soboles, quam parentes</i>",
+        "B": "<hw>EXĀMEN</hw>, ĭnis. n. [<gr>ἑσμὸς</gr>] <i>Noua apum soboles, quam parentes</i>"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v2c0813-L044",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v2c0813",
+      "seg_line": 44,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>GLANDO</hw>, ĭnis. f. <i>Idem.</i> Glandine, <gr>βαλάνῳ</gr> Vet. Gloss. Cibus",
+      "note": null,
+      "options": {
+        "A": "<hw>GLANDO</hw>, înis. f. <i>Idem.</i> Glandine, <gr>βαλάνῳ</gr> Vet. Gloss. Cibus",
+        "B": "<hw>GLANDO</hw>, ĭnis. f. <i>Idem.</i> Glandine, <gr>βαλάνῳ</gr> Vet. Gloss. Cibus"
+      },
+      "line_num": 44,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v2c0924-L064",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v2c0924",
+      "seg_line": 64,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>HOSTIS</hw>, is. c. [<gr>πολέμιος</gr>] <i>Is, quîcum nobis bellum est, perduel-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>HOSTIS</hw>, is. c. [<gr>πολέμιος</gr>] <i>Is, quîcum nobis bellum est, perduel-</i>",
+        "B": "<hw>HOSTIS</hw>, is. c. [<gr>πολέμιος</gr>] <i>Is, quicum nobis bellum est, perduel-</i>"
+      },
+      "line_num": 64,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v2c1033-L046",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v2c1033",
+      "seg_line": 46,
+      "tier": "S1",
+      "choice": "neither",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>INARTIFICIALĪTER</hw>. Adu. Quinctil. 2, 17, 42 Sed nec illa",
+        "B": "<hw>INARTIFICIALÎTER</hw>. Adu. Quinctil. 2, 17, 42 Sed nec illa"
+      },
+      "line_num": 46,
+      "corrected_text": "breve"
+    },
+    {
+      "id": "circ-v2c1149-L088",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v2c1149",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>INSPERSVS</hw>, a, um. Part. Naeui inspersi egregio corpore",
+      "note": null,
+      "options": {
+        "A": "<hw>INSPERSVS</hw>, a, um. Part. Naeui inspersi egregio corpore",
+        "B": "<hw>INSPERSVS</hw>, a, um. Part. Naeuî inspersi egregio corpore"
+      },
+      "line_num": 88,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v3c0157-L054",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v3c0157",
+      "seg_line": 54,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>LYCOPSIS</hw>, ĭdis. f. [<gr>λυκῶψις</gr>] <i>Herba. Vid.</i> Plin. 27, 11.",
+      "note": null,
+      "options": {
+        "A": "<hw>LYCOPSIS</hw>, îdis. f. [<gr>λυκῶψις</gr>] <i>Herba. Vid.</i> Plin. 27, 11.",
+        "B": "<hw>LYCOPSIS</hw>, ĭdis. f. [<gr>λυκῶψις</gr>] <i>Herba. Vid.</i> Plin. 27, 11."
+      },
+      "line_num": 54,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v3c0315-L033",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v3c0315",
+      "seg_line": 33,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>MOLETRĪNA</hw>, ae. f. [<gr>μύλον, μύλων</gr>] <i>A</i> Molendo, <i>Pistrinum olim</i>",
+      "note": "low conf",
+      "options": {
+        "A": "<hw>MOLETRĪNA</hw>, ae. f. [<gr>μύλον, μύλων</gr>] <i>A</i> Molendo, <i>Pistrinum olim</i>",
+        "B": "<hw>MOLETRÎNA</hw>, ae. f. [<gr>μύλον, μύλων</gr>] <i>A</i> Molendo, <i>Pistrinum olim</i>"
+      },
+      "line_num": 33,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v3c0682-L021",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v3c0682",
+      "seg_line": 21,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "<hw>PAR</hw>, pâris. n. [<gr>ζεῦγος</gr>] <i>Duo similes et iuncti.</i> Cic. de Amicit.",
+        "B": "<hw>PAR</hw>, păris. n. [<gr>ζεῦγος</gr>] <i>Duo similes et iuncti.</i> Cic. de Amicit."
+      },
+      "line_num": 21,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v3c0859-L075",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v3c0859",
+      "seg_line": 75,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PETRŌNES</hw>, um. m. [<gr>πετρῶνες</gr>] Rustici (<i>inquit</i> Festus) fere",
+      "note": null,
+      "options": {
+        "A": "<hw>PETRÔNES</hw>, um. m. [<gr>πετρῶνες</gr>] Rustici (<i>inquit</i> Festus) fere",
+        "B": "<hw>PETRŌNES</hw>, um. m. [<gr>πετρῶνες</gr>] Rustici (<i>inquit</i> Festus) fere"
+      },
+      "line_num": 75,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v3c1124-L035",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v3c1124",
+      "seg_line": 35,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PROPERATIO</hw>, ōnis. f. [<gr>ἔπειξις</gr>] Qu. Cic. Fam. 16, 27 Nam",
+      "note": null,
+      "options": {
+        "A": "<hw>PROPERATIO</hw>, õnis. f. [<gr>ἔπειξις</gr>] Qu. Cic. Fam. 16, 27 Nam",
+        "B": "<hw>PROPERATIO</hw>, ōnis. f. [<gr>ἔπειξις</gr>] Qu. Cic. Fam. 16, 27 Nam"
+      },
+      "line_num": 35,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v3c1167-L058",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v3c1167",
+      "seg_line": 58,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PV̆GIL</hw>, ĭlis. c. [<gr>πύκτης, πύγμαχος, ἀγωνιστὴς</gr>] a Pugna dicitur,",
+      "note": null,
+      "options": {
+        "A": "<hw>PV̆GIL</hw>, ĭlis. c. [<gr>πύκτης, πύγμαχος, ἀγωνιστὴς</gr>] a Pugna dicitur,",
+        "B": "<hw>PV̆GIL</hw>, îlis. c. [<gr>πύκτης, πύγμαχος, ἀγωνιστὴς</gr>] a Pugna dicitur,"
+      },
+      "line_num": 58,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v4c0423-L003",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v4c0423",
+      "seg_line": 3,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SESTIAS</hw>, ădis. <i>Patronym.</i> Stat. Theb. 6, 547 Contra autem",
+      "note": null,
+      "options": {
+        "A": "<hw>SESTIAS</hw>, ădis. <i>Patronym.</i> Stat. Theb. 6, 547 Contra autem",
+        "B": "<hw>SESTIAS</hw>, âdis. <i>Patronym.</i> Stat. Theb. 6, 547 Contra autem"
+      },
+      "line_num": 3,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v4c0552-L008",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v4c0552",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": "may be stray mark",
+      "options": {
+        "A": "<hw>STERNVO</hw>, ui, ūtum, ĕre. [<gr>πτάρω, πτάρνυμι</gr>] <i>Flatum e pe-</i>",
+        "B": "<hw>STERNVO</hw>, ui, ûtum, ĕre. [<gr>πτάρω, πτάρνυμι</gr>] <i>Flatum e pe-</i>"
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v4c0671-L099",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v4c0671",
+      "seg_line": 99,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>SVPPOSĬTVS</hw>, <i>et</i> <hw type=\"alt\">SVPPÔSTVS</hw>, a, um. Partic. [<gr>ὑποβεβλημένος</gr>]",
+      "note": null,
+      "options": {
+        "A": "<hw>SVPPOSĬTVS</hw>, <i>et</i> <hw type=\"alt\">SVPPŌSTVS</hw>, a, um. Partic. [<gr>ὑποβεβλημένος</gr>]",
+        "B": "<hw>SVPPOSĬTVS</hw>, <i>et</i> <hw type=\"alt\">SVPPÔSTVS</hw>, a, um. Partic. [<gr>ὑποβεβλημένος</gr>]"
+      },
+      "line_num": 99,
+      "corrected_text": null
+    },
+    {
+      "id": "circ-v4c0925-L061",
+      "kind": "dispute",
+      "group": "circ",
+      "column": "v4c0925",
+      "seg_line": 62,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>VAS</hw>, vădis, <i>vid.</i> VADIS.",
+      "note": null,
+      "options": {
+        "A": "<hw>VAS</hw>, vâdis, <i>vid.</i> VADIS.",
+        "B": "<hw>VAS</hw>, vădis, <i>vid.</i> VADIS."
+      },
+      "line_num": 61,
+      "corrected_text": null
+    }
+  ]
+}
