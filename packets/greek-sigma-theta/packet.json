@@ -1,0 +1,651 @@
+{
+  "id": "greek-sigma-theta",
+  "storage_key": "gesner_prod_review_greek-sigma-theta",
+  "attribution": "Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — https://mateo.uni-mannheim.de/camenaref/gesner.html",
+  "cards": [
+    {
+      "id": "sth-v1c0118-L103",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v1c0118",
+      "seg_line": 103,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>ADMŌTVS</hw>, ûs. [<gr>πρόθεσις</gr>] Plin. 24, 11 Ciet menstrua ad-",
+        "B": "<hw>ADMŌTVS</hw>, ûs. [<gr>πρόσθεσις</gr>] Plin. 24, 11 Ciet menstrua ad-"
+      },
+      "line_num": 103,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "001-image.jpg",
+      "detail": "001-detail.jpg",
+      "line": 103,
+      "targetY": [
+        2664,
+        2699
+      ],
+      "context": {
+        "image": "001-context.jpg",
+        "boundsY": [
+          2588,
+          2757
+        ]
+      }
+    },
+    {
+      "id": "sth-v1c0669-L018",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v1c0669",
+      "seg_line": 18,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>CACVMINĀTVS</hw>, a, um. Adi. [<gr>αἰπιθεὶς</gr>] Plin. 10, 52 Aquati-",
+        "B": "<hw>CACVMINĀTVS</hw>, a, um. Adi. [<gr>αἰπισθεὶς</gr>] Plin. 10, 52 Aquati-"
+      },
+      "line_num": 18,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "002-image.jpg",
+      "detail": "002-detail.jpg",
+      "line": 18,
+      "targetY": [
+        519,
+        553
+      ],
+      "context": {
+        "image": "002-context.jpg",
+        "boundsY": [
+          444,
+          629
+        ]
+      }
+    },
+    {
+      "id": "sth-v2c0402-L072",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v2c0402",
+      "seg_line": 72,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>EREPTVS</hw>, a, um. Partic. [<gr>ἐξαρπαθεὶς</gr>] Cic. pro Rosc. Amer.",
+        "B": "<hw>EREPTVS</hw>, a, um. Partic. [<gr>ἐξαρπασθεὶς</gr>] Cic. pro Rosc. Amer."
+      },
+      "line_num": 72,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "003-image.jpg",
+      "detail": "003-detail.jpg",
+      "line": 72,
+      "targetY": [
+        1864,
+        1897
+      ],
+      "context": {
+        "image": "003-context.jpg",
+        "boundsY": [
+          1788,
+          1972
+        ]
+      }
+    },
+    {
+      "id": "sth-v2c0966-L072",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v2c0966",
+      "seg_line": 72,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>IGNOMINIĀTVS</hw>, a, um. Adi. [<gr>ἀτιμασθεὶς</gr>] <i>Pro Ignominia</i>",
+        "B": "<hw>IGNOMINIĀTVS</hw>, a, um. Adi. [<gr>ἀτιμαθεὶς</gr>] <i>Pro Ignominia</i>"
+      },
+      "line_num": 72,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "004-image.jpg",
+      "detail": "004-detail.jpg",
+      "line": 72,
+      "targetY": [
+        1867,
+        1908
+      ],
+      "context": {
+        "image": "004-context.jpg",
+        "boundsY": [
+          1790,
+          1983
+        ]
+      }
+    },
+    {
+      "id": "sth-v3c0541-L011",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c0541",
+      "seg_line": 11,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>OBVRO</hw>, <i>vnde</i> <hw type=\"alt\">OBVSTVS</hw>, a, um. [<gr>περικαυσθεὶς</gr>] <i>Circumu-</i>",
+        "B": "<hw>OBVRO</hw>, <i>vnde</i> <hw type=\"alt\">OBVSTVS</hw>, a, um. [<gr>περικαυθεὶς</gr>] <i>Circumu-</i>"
+      },
+      "line_num": 11,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "005-image.jpg",
+      "detail": "005-detail.jpg",
+      "line": 11,
+      "targetY": [
+        343,
+        384
+      ],
+      "context": {
+        "image": "005-context.jpg",
+        "boundsY": [
+          269,
+          489
+        ]
+      }
+    },
+    {
+      "id": "sth-v3c0852-L070",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c0852",
+      "seg_line": 70,
+      "tier": "S1",
+      "options": {
+        "A": "<i>vellere, naturalibus mulierum apponuntur, Graece</i> <gr>πρόθετα</gr> <i>dicuntur.</i>",
+        "B": "<i>vellere, naturalibus mulierum apponuntur, Graece</i> <gr>πρόσθετα</gr> <i>dicuntur.</i>"
+      },
+      "line_num": 70,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "006-image.jpg",
+      "detail": "006-detail.jpg",
+      "line": 70,
+      "targetY": [
+        1822,
+        1860
+      ],
+      "context": {
+        "image": "006-context.jpg",
+        "boundsY": [
+          1742,
+          1932
+        ]
+      }
+    },
+    {
+      "id": "sth-v3c0994-L053",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c0994",
+      "seg_line": 53,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>PRAECLV̄SVS</hw>, a, um. Partic. [<gr>διακλειθεὶς</gr>] Fores praeclusae",
+        "B": "<hw>PRAECLV̄SVS</hw>, a, um. Partic. [<gr>διακλεισθεὶς</gr>] Fores praeclusae"
+      },
+      "line_num": 53,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "007-image.jpg",
+      "detail": "007-detail.jpg",
+      "line": 53,
+      "targetY": [
+        1383,
+        1416
+      ],
+      "context": {
+        "image": "007-context.jpg",
+        "boundsY": [
+          1307,
+          1492
+        ]
+      }
+    },
+    {
+      "id": "sth-v3c1019-L070",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1019",
+      "seg_line": 70,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>PRAEPVTIVM</hw>, i. n. [<gr>ἀκροβυστία, πόσθη</gr>] <i>Pellis, quae glandem,</i>",
+        "B": "<hw>PRAEPVTIVM</hw>, i. n. [<gr>ἀκροβυστία, πόθη</gr>] <i>Pellis, quae glandem,</i>"
+      },
+      "line_num": 70,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "008-image.jpg",
+      "detail": "008-detail.jpg",
+      "line": 70,
+      "targetY": [
+        1826,
+        1860
+      ],
+      "context": {
+        "image": "008-context.jpg",
+        "boundsY": [
+          1749,
+          1936
+        ]
+      }
+    },
+    {
+      "id": "sth-v3c1019-L074",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1019",
+      "seg_line": 74,
+      "tier": "S1",
+      "options": {
+        "A": "<i>ita enim et a</i> <gr>πόθων</gr> <i>putus est; et puta,</i> <gr>πόθη</gr>, <i>mentula. Vid. Scalig.</i>",
+        "B": "<i>ita enim et a</i> <gr>πόσθων</gr> <i>putus est; et puta,</i> <gr>πόσθη</gr>, <i>mentula. Vid. Scalig.</i>"
+      },
+      "line_num": 74,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "009-image.jpg",
+      "detail": "009-detail.jpg",
+      "line": 74,
+      "targetY": [
+        1927,
+        1961
+      ],
+      "context": {
+        "image": "009-context.jpg",
+        "boundsY": [
+          1852,
+          2038
+        ]
+      }
+    },
+    {
+      "id": "sth-v3c1022-L029",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1022",
+      "seg_line": 29,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>PRAESANĀTVS</hw>, a, um. [<gr>προϊασθεὶς</gr>] Plin. 26, 14 Vul-",
+        "B": "<hw>PRAESANĀTVS</hw>, a, um. [<gr>προϊαθεὶς</gr>] Plin. 26, 14 Vul-"
+      },
+      "line_num": 29,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "010-image.jpg",
+      "detail": "010-detail.jpg",
+      "line": 29,
+      "targetY": [
+        790,
+        825
+      ],
+      "context": {
+        "image": "010-context.jpg",
+        "boundsY": [
+          715,
+          898
+        ]
+      }
+    },
+    {
+      "id": "sth-v3c1048-L034",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1048",
+      "seg_line": 34,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>PRAEVĪSVS</hw>, a, um. Partic. [<gr>προορασθεὶς</gr>] Cultros praeuisos",
+        "B": "<hw>PRAEVĪSVS</hw>, a, um. Partic. [<gr>προοραθεὶς</gr>] Cultros praeuisos"
+      },
+      "line_num": 34,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "011-image.jpg",
+      "detail": "011-detail.jpg",
+      "line": 34,
+      "targetY": [
+        904,
+        941
+      ],
+      "context": {
+        "image": "011-context.jpg",
+        "boundsY": [
+          828,
+          1018
+        ]
+      }
+    },
+    {
+      "id": "sth-v4c0311-L008",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0311",
+      "seg_line": 8,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>SAVCIVS</hw>, a, um. Adi. [<gr>τρωθεὶς, τραυματισθεὶς</gr>] <i>Quod nascitur a</i>",
+        "B": "<hw>SAVCIVS</hw>, a, um. Adi. [<gr>τρωθεὶς, τραυματιθεὶς</gr>] <i>Quod nascitur a</i>"
+      },
+      "line_num": 8,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "012-image.jpg",
+      "detail": "012-detail.jpg",
+      "line": 8,
+      "targetY": [
+        264,
+        301
+      ],
+      "context": {
+        "image": "012-context.jpg",
+        "boundsY": [
+          188,
+          377
+        ]
+      }
+    },
+    {
+      "id": "sth-v4c0494-L076",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0494",
+      "seg_line": 76,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>SOPĪTVS</hw>, a, um. Partic. [<gr>κατακοιμασθεὶς</gr>] Liu. 25, 9 Nico ex",
+        "B": "<hw>SOPĪTVS</hw>, a, um. Partic. [<gr>κατακοιμαθεὶς</gr>] Liu. 25, 9 Nico ex"
+      },
+      "line_num": 76,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "013-image.jpg",
+      "detail": "013-detail.jpg",
+      "line": 76,
+      "targetY": [
+        1963,
+        2001
+      ],
+      "context": {
+        "image": "013-context.jpg",
+        "boundsY": [
+          1887,
+          2077
+        ]
+      }
+    },
+    {
+      "id": "sth-v4c0517-L019",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0517",
+      "seg_line": 19,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>SPRĒTVS</hw>, a, um. Partic. [<gr>ἀτισθεὶς</gr>] <i>Vt</i>, Preces spretae Ouid. Met.",
+        "B": "<hw>SPRĒTVS</hw>, a, um. Partic. [<gr>ἀτιθεὶς</gr>] <i>Vt</i>, Preces spretae Ouid. Met."
+      },
+      "line_num": 19,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "014-image.jpg",
+      "detail": "014-detail.jpg",
+      "line": 19,
+      "targetY": [
+        532,
+        570
+      ],
+      "context": {
+        "image": "014-context.jpg",
+        "boundsY": [
+          457,
+          645
+        ]
+      }
+    },
+    {
+      "id": "sth-v4c0676-L024",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0676",
+      "seg_line": 24,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>SVRREPTVS</hw>, a, um. Partic. [<gr>ὑφαρπασθεὶς</gr>] <i>Vt,</i> Parma sur-",
+        "B": "<hw>SVRREPTVS</hw>, a, um. Partic. [<gr>ὑφαρπαθεὶς</gr>] <i>Vt,</i> Parma sur-"
+      },
+      "line_num": 24,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "015-image.jpg",
+      "detail": "015-detail.jpg",
+      "line": 24,
+      "targetY": [
+        657,
+        692
+      ],
+      "context": {
+        "image": "015-context.jpg",
+        "boundsY": [
+          582,
+          768
+        ]
+      }
+    },
+    {
+      "id": "sth-v4c0916-L024",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0916",
+      "seg_line": 24,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>VALĬDVS</hw>, a, um. Adi. [<gr>ῥωμαλέος, ἐυθενὴς, ἐῤῥωμένος</gr>] <i>Valens.</i>",
+        "B": "<hw>VALĬDVS</hw>, a, um. Adi. [<gr>ῥωμαλέος, ἐυσθενὴς, ἐῤῥωμένος</gr>] <i>Valens.</i>"
+      },
+      "line_num": 24,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "016-image.jpg",
+      "detail": "016-detail.jpg",
+      "line": 24,
+      "targetY": [
+        674,
+        707
+      ],
+      "context": {
+        "image": "016-context.jpg",
+        "boundsY": [
+          597,
+          781
+        ]
+      }
+    },
+    {
+      "id": "sth-v4c0753-L001",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0753",
+      "seg_line": 1,
+      "tier": "S1",
+      "options": {
+        "A": "<hw>TENTĀTVS</hw>, a, um. Partic. [<gr>πειραθεὶς</gr>] Ouid. de Arte Am. 1,",
+        "B": "<hw>TENTĀTVS</hw>, a, um. Partic. [<gr>πειρασθεὶς</gr>] Ouid. de Arte Am. 1,"
+      },
+      "line_num": 1,
+      "allowed": [
+        "A",
+        "B",
+        "neither",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "017-image.jpg",
+      "detail": "017-detail.jpg",
+      "line": 1,
+      "targetY": [
+        79,
+        118
+      ],
+      "context": {
+        "image": "017-context.jpg",
+        "boundsY": [
+          79,
+          194
+        ]
+      }
+    }
+  ],
+  "columns": {
+    "v1c0118": {
+      "image": "v1c0118.jpg",
+      "height": 2767
+    },
+    "v1c0669": {
+      "image": "v1c0669.jpg",
+      "height": 2767
+    },
+    "v2c0402": {
+      "image": "v2c0402.jpg",
+      "height": 2767
+    },
+    "v2c0966": {
+      "image": "v2c0966.jpg",
+      "height": 2767
+    },
+    "v3c0541": {
+      "image": "v3c0541.jpg",
+      "height": 2767
+    },
+    "v3c0852": {
+      "image": "v3c0852.jpg",
+      "height": 2767
+    },
+    "v3c0994": {
+      "image": "v3c0994.jpg",
+      "height": 2767
+    },
+    "v3c1019": {
+      "image": "v3c1019.jpg",
+      "height": 2767
+    },
+    "v3c1022": {
+      "image": "v3c1022.jpg",
+      "height": 2767
+    },
+    "v3c1048": {
+      "image": "v3c1048.jpg",
+      "height": 2767
+    },
+    "v4c0311": {
+      "image": "v4c0311.jpg",
+      "height": 2767
+    },
+    "v4c0494": {
+      "image": "v4c0494.jpg",
+      "height": 2767
+    },
+    "v4c0517": {
+      "image": "v4c0517.jpg",
+      "height": 2767
+    },
+    "v4c0676": {
+      "image": "v4c0676.jpg",
+      "height": 2767
+    },
+    "v4c0916": {
+      "image": "v4c0916.jpg",
+      "height": 2767
+    },
+    "v4c0753": {
+      "image": "v4c0753.jpg",
+      "height": 2767
+    }
+  }
+}

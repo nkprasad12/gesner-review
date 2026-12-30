@@ -1,0 +1,909 @@
+{
+  "id": "agreed-lines-01",
+  "storage_key": "gesner_prod_review_agreed-lines-01",
+  "attribution": "Image as digitized by the CAMENA Project, Heidelberg-Mannheim (Universitätsbibliothek Mannheim, Wk 2224) — https://mateo.uni-mannheim.de/camenaref/gesner.html",
+  "cards": [
+    {
+      "id": "ag-v1c0640-L059",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c0640",
+      "seg_line": 59,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Georg. 1, 3. Custos boum Ouid. Epist. 1, 103. Virgil. Georg.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 59,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "001-image.jpg",
+      "line": 59,
+      "targetY": [
+        1553,
+        1600
+      ],
+      "context": {
+        "image": "001-context.jpg",
+        "boundsY": [
+          1476,
+          1669
+        ]
+      }
+    },
+    {
+      "id": "ag-v1c0990-L053",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c0990",
+      "seg_line": 53,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "gitatio Id. de Orat. 3, 17. Fortuita Quinct. 10, 3, 29. Impoten-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 53,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "002-image.jpg",
+      "line": 53,
+      "targetY": [
+        1400,
+        1437
+      ],
+      "context": {
+        "image": "002-context.jpg",
+        "boundsY": [
+          1324,
+          1512
+        ]
+      }
+    },
+    {
+      "id": "ag-v1c1149-L043",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c1149",
+      "seg_line": 43,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Qui Latinorum pugnae superfuerant multis itineribus dissipati, quum",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 43,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "003-image.jpg",
+      "line": 43,
+      "targetY": [
+        1153,
+        1187
+      ],
+      "context": {
+        "image": "003-context.jpg",
+        "boundsY": [
+          1076,
+          1263
+        ]
+      }
+    },
+    {
+      "id": "ag-v1c1163-L058",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c1163",
+      "seg_line": 58,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "per quas fines Aegyptii, regnumque pertinet, legatos, conquisito-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 58,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "004-image.jpg",
+      "line": 58,
+      "targetY": [
+        1509,
+        1547
+      ],
+      "context": {
+        "image": "004-context.jpg",
+        "boundsY": [
+          1430,
+          1623
+        ]
+      }
+    },
+    {
+      "id": "ag-v2c0003-L043",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0003",
+      "seg_line": 43,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Concharum e genere sunt dactyli, ab humanorum vnguium similitu-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 43,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "005-image.jpg",
+      "line": 43,
+      "targetY": [
+        1142,
+        1176
+      ],
+      "context": {
+        "image": "005-context.jpg",
+        "boundsY": [
+          1066,
+          1253
+        ]
+      }
+    },
+    {
+      "id": "ag-v2c0144-L043",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0144",
+      "seg_line": 43,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "ti <i>caelati, et tornatiles, quae</i> Toreumata <i>verbo Graeco dicuntur. Tri-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 43,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "006-image.jpg",
+      "line": 43,
+      "targetY": [
+        1138,
+        1172
+      ],
+      "context": {
+        "image": "006-context.jpg",
+        "boundsY": [
+          1063,
+          1246
+        ]
+      }
+    },
+    {
+      "id": "ag-v2c0645-L059",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0645",
+      "seg_line": 59,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "<i>lae, vel Ferulae similis.</i> Plin. 15, 7 Et in Hispania prouenit repente",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 59,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "007-image.jpg",
+      "line": 59,
+      "targetY": [
+        1543,
+        1583
+      ],
+      "context": {
+        "image": "007-context.jpg",
+        "boundsY": [
+          1468,
+          1658
+        ]
+      }
+    },
+    {
+      "id": "ag-v2c0758-L060",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0758",
+      "seg_line": 62,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "pellendus. <i>Al.</i> fulmentum. <i>Vid. Scal. ad</i> Manil. 2, 877: <i>cuius ta-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 60,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "008-image.jpg",
+      "line": 62,
+      "targetY": [
+        1613,
+        1647
+      ],
+      "context": {
+        "image": "008-context.jpg",
+        "boundsY": [
+          1537,
+          1723
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0107-L088",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0107",
+      "seg_line": 88,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Orat. 169. Eruditus literis Quinctil. 1, 10. Valer. Max. 3, 4 <i>in</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 88,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "009-image.jpg",
+      "line": 88,
+      "targetY": [
+        2271,
+        2307
+      ],
+      "context": {
+        "image": "009-context.jpg",
+        "boundsY": [
+          2196,
+          2379
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0109-L003",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0109",
+      "seg_line": 3,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Romulus literaturae nomen adscripsit. <i>Verba sunt Grammaticae. Paul-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 3,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "010-image.jpg",
+      "line": 3,
+      "targetY": [
+        155,
+        193
+      ],
+      "context": {
+        "image": "010-context.jpg",
+        "boundsY": [
+          100,
+          269
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0613-L087",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0613",
+      "seg_line": 87,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "116. Luridus Hor. Carm. 3, 4, 74. Niger Idem ib. 4, 2, 23.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 87,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "011-image.jpg",
+      "line": 87,
+      "targetY": [
+        2248,
+        2285
+      ],
+      "context": {
+        "image": "011-context.jpg",
+        "boundsY": [
+          2173,
+          2358
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0645-L101",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0645",
+      "seg_line": 103,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Oualis corona myrtea est. Ea vtebantur Imperatores, qui ouantes",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 101,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "012-image.jpg",
+      "line": 103,
+      "targetY": [
+        2652,
+        2686
+      ],
+      "context": {
+        "image": "012-context.jpg",
+        "boundsY": [
+          2575,
+          2744
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0687-L007",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0687",
+      "seg_line": 7,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "scribere, sperare melius. <gr>Πειράζεσθαι παραλύσει</gr> <i>tentari neruorum re-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 7,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "013-image.jpg",
+      "line": 7,
+      "targetY": [
+        239,
+        273
+      ],
+      "context": {
+        "image": "013-context.jpg",
+        "boundsY": [
+          163,
+          347
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0701-L029",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0701",
+      "seg_line": 29,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Amor paratur saepe ludendo Ouid. de Arte Am. 3, 368. Ancillas ve-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 29,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "014-image.jpg",
+      "line": 29,
+      "targetY": [
+        796,
+        835
+      ],
+      "context": {
+        "image": "014-context.jpg",
+        "boundsY": [
+          717,
+          911
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0745-L075",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0745",
+      "seg_line": 75,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "sub pectore Pers. 5, 144. <i>Sed hoc etiam proprie potest intelligi.</i> Labi",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 75,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "015-image.jpg",
+      "line": 75,
+      "targetY": [
+        1941,
+        1978
+      ],
+      "context": {
+        "image": "015-context.jpg",
+        "boundsY": [
+          1865,
+          2054
+        ]
+      }
+    },
+    {
+      "id": "ag-v3c0934-L034",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0934",
+      "seg_line": 34,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Idem Att. 13, 27 Erat, si meministi, in Consulatus petitione per te",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 34,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "016-image.jpg",
+      "line": 34,
+      "targetY": [
+        920,
+        965
+      ],
+      "context": {
+        "image": "016-context.jpg",
+        "boundsY": [
+          845,
+          1037
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c0214-L044",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0214",
+      "seg_line": 44,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Cic. Fam. 7, 25 Videris enim mihi vereri, ne si istum habuerimus, ri-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 44,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "017-image.jpg",
+      "line": 44,
+      "targetY": [
+        1165,
+        1200
+      ],
+      "context": {
+        "image": "017-context.jpg",
+        "boundsY": [
+          1093,
+          1276
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c0298-L023",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0298",
+      "seg_line": 23,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "(<i>Alexandro M.</i>) non sufficit orbis — Cum tamen a figulis muni-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 23,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "018-image.jpg",
+      "line": 23,
+      "targetY": [
+        639,
+        676
+      ],
+      "context": {
+        "image": "018-context.jpg",
+        "boundsY": [
+          564,
+          748
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c0396-L068",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0396",
+      "seg_line": 68,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Cic. Philipp. 9, 17 Vtique locum sepulcro in campo Esquilino C. Pan-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 68,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "019-image.jpg",
+      "line": 68,
+      "targetY": [
+        1769,
+        1804
+      ],
+      "context": {
+        "image": "019-context.jpg",
+        "boundsY": [
+          1695,
+          1881
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c0539-L005",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0539",
+      "seg_line": 5,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Halieut. v. 123.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 5,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "020-image.jpg",
+      "line": 5,
+      "targetY": [
+        195,
+        230
+      ],
+      "context": {
+        "image": "020-context.jpg",
+        "boundsY": [
+          117,
+          305
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c0783-L012",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0783",
+      "seg_line": 12,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "26 Licet Themista sapientior, si os tuum ferreum Senatus conuicio",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 12,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "021-image.jpg",
+      "line": 12,
+      "targetY": [
+        343,
+        386
+      ],
+      "context": {
+        "image": "021-context.jpg",
+        "boundsY": [
+          270,
+          461
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c0795-L022",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0795",
+      "seg_line": 22,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Fast. 5, 635 Thybri doce verum. <i>Et</i> 637 Thybris arundiferum medio",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 22,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "022-image.jpg",
+      "line": 22,
+      "targetY": [
+        623,
+        661
+      ],
+      "context": {
+        "image": "022-context.jpg",
+        "boundsY": [
+          551,
+          736
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c0852-L001",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0852",
+      "seg_line": 1,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Piso, P. Claudius Pulcher, C. Terentius Ister. <i>Sic legit Bembus et</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 1,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "023-image.jpg",
+      "line": 1,
+      "targetY": [
+        85,
+        127
+      ],
+      "context": {
+        "image": "023-context.jpg",
+        "boundsY": [
+          85,
+          204
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c1073-L016",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c1073",
+      "seg_line": 16,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Plin. 4, 21. <i>Sed meliores</i> Olisiponense.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 16,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "024-image.jpg",
+      "line": 16,
+      "targetY": [
+        453,
+        490
+      ],
+      "context": {
+        "image": "024-context.jpg",
+        "boundsY": [
+          379,
+          576
+        ]
+      }
+    },
+    {
+      "id": "ag-v4c1109-L099",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c1109",
+      "seg_line": 99,
+      "tier": "agreed",
+      "options": {
+        "agreed_ok": "Vexari vrbane Cic. ad Qu. Fratr. 2, 1. <i>Compar.</i> Elabi vrbanius",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 99,
+      "allowed": [
+        "agreed_ok",
+        "agreed_error",
+        "cant_tell"
+      ],
+      "caption": "",
+      "image": "025-image.jpg",
+      "line": 99,
+      "targetY": [
+        2541,
+        2573
+      ],
+      "context": {
+        "image": "025-context.jpg",
+        "boundsY": [
+          2463,
+          2650
+        ]
+      }
+    }
+  ],
+  "columns": {
+    "v1c0640": {
+      "image": "v1c0640.jpg",
+      "height": 2767
+    },
+    "v1c0990": {
+      "image": "v1c0990.jpg",
+      "height": 2767
+    },
+    "v1c1149": {
+      "image": "v1c1149.jpg",
+      "height": 2767
+    },
+    "v1c1163": {
+      "image": "v1c1163.jpg",
+      "height": 2767
+    },
+    "v2c0003": {
+      "image": "v2c0003.jpg",
+      "height": 2767
+    },
+    "v2c0144": {
+      "image": "v2c0144.jpg",
+      "height": 2767
+    },
+    "v2c0645": {
+      "image": "v2c0645.jpg",
+      "height": 2767
+    },
+    "v2c0758": {
+      "image": "v2c0758.jpg",
+      "height": 2767
+    },
+    "v3c0107": {
+      "image": "v3c0107.jpg",
+      "height": 2767
+    },
+    "v3c0109": {
+      "image": "v3c0109.jpg",
+      "height": 2767
+    },
+    "v3c0613": {
+      "image": "v3c0613.jpg",
+      "height": 2767
+    },
+    "v3c0645": {
+      "image": "v3c0645.jpg",
+      "height": 2767
+    },
+    "v3c0687": {
+      "image": "v3c0687.jpg",
+      "height": 2767
+    },
+    "v3c0701": {
+      "image": "v3c0701.jpg",
+      "height": 2767
+    },
+    "v3c0745": {
+      "image": "v3c0745.jpg",
+      "height": 2767
+    },
+    "v3c0934": {
+      "image": "v3c0934.jpg",
+      "height": 2767
+    },
+    "v4c0214": {
+      "image": "v4c0214.jpg",
+      "height": 2767
+    },
+    "v4c0298": {
+      "image": "v4c0298.jpg",
+      "height": 2767
+    },
+    "v4c0396": {
+      "image": "v4c0396.jpg",
+      "height": 2767
+    },
+    "v4c0539": {
+      "image": "v4c0539.jpg",
+      "height": 2767
+    },
+    "v4c0783": {
+      "image": "v4c0783.jpg",
+      "height": 2767
+    },
+    "v4c0795": {
+      "image": "v4c0795.jpg",
+      "height": 2767
+    },
+    "v4c0852": {
+      "image": "v4c0852.jpg",
+      "height": 2767
+    },
+    "v4c1073": {
+      "image": "v4c1073.jpg",
+      "height": 2767
+    },
+    "v4c1109": {
+      "image": "v4c1109.jpg",
+      "height": 2767
+    }
+  }
+}
