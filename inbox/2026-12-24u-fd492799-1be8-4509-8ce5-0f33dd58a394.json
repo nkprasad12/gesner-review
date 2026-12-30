@@ -1,0 +1,249 @@
+{
+  "packet": "2026-12-24u",
+  "submission": "fd492799-1be8-4509-8ce5-0f33dd58a394",
+  "exported_at": "2026-12-30T18:21:08.589Z",
+  "answered_count": 14,
+  "answered_cards": 14,
+  "total_cards": 14,
+  "total_items": 14,
+  "answers": [
+    {
+      "id": "word-v1c0771-L001",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v1c0771",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "dum, id est, sanciendum fit foedus, multisque id verbis, quae longo",
+        "B": "dum, id est, sanciendum sit foedus, multisque id verbis, quae longo"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v1c1073-L010",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v1c1073",
+      "seg_line": 10,
+      "tier": "S1",
+      "choice": "cant_tell",
+      "chosen_text": null,
+      "note": null,
+      "options": {
+        "A": "tur; id quod medium est tum primum sit tum postremum; postrema",
+        "B": "tur; id quod medium est tum primum fit tum postremum; postrema"
+      },
+      "line_num": 10,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v4c1029-L014",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v4c1029",
+      "seg_line": 14,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "Ego omnes meas vindemiolas eo reseruo, vt illud subsidium senectuti",
+      "note": null,
+      "options": {
+        "A": "Ego omnes meas vindemiolas eo reseruo, vt illud subsidium senectuti",
+        "B": "Ego omnes meas vindemiolas eo referuo, vt illud subsidium senectuti"
+      },
+      "line_num": 14,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v1c0105-L047",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v1c0105",
+      "seg_line": 47,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>ADACTVS</hw>. Partic. [<gr>ἐμπηχθεὶς, βιασθεὶς</gr>] <i>Vi impulsus.</i> Plin. 17, 27",
+      "note": null,
+      "options": {
+        "A": "<hw>ADACTVS</hw>. Partic. [<gr>ἐμπηχθεὶς, βιαθεὶς</gr>] <i>Vi impulsus.</i> Plin. 17, 27",
+        "B": "<hw>ADACTVS</hw>. Partic. [<gr>ἐμπηχθεὶς, βιασθεὶς</gr>] <i>Vi impulsus.</i> Plin. 17, 27"
+      },
+      "line_num": 47,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v1c1227-L061",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v1c1227",
+      "seg_line": 61,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>CONVVLSVS</hw>, a, um. Partic. [<gr>σπασθεὶς, ἐκσπασθεὶς</gr>] <i>Vt,</i> Plin.",
+      "note": null,
+      "options": {
+        "A": "<hw>CONVVLSVS</hw>, a, um. Partic. [<gr>σπασθεὶς, ἐκσπασθεὶς</gr>] <i>Vt,</i> Plin.",
+        "B": "<hw>CONVVLSVS</hw>, a, um. Partic. [<gr>σπαθεὶς, ἐκσπαθεὶς</gr>] <i>Vt,</i> Plin."
+      },
+      "line_num": 61,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v2c1218-L090",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v2c1218",
+      "seg_line": 90,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>INVOLV̄TVS</hw>, a, um. Partic. [<gr>ἐλυσθεὶς</gr>] <i>Vt</i>, Inuolutum ca-",
+      "note": null,
+      "options": {
+        "A": "<hw>INVOLV̄TVS</hw>, a, um. Partic. [<gr>ἐλυθεὶς</gr>] <i>Vt</i>, Inuolutum ca-",
+        "B": "<hw>INVOLV̄TVS</hw>, a, um. Partic. [<gr>ἐλυσθεὶς</gr>] <i>Vt</i>, Inuolutum ca-"
+      },
+      "line_num": 90,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v1c0197-L088",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v1c0197",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>AFFV̄SVS</hw>, Partic. [<gr>προσχυθεὶς</gr>] Auctor ad Liuiam 422 Aridaque",
+      "note": null,
+      "options": {
+        "A": "<hw>AFFV̄SVS</hw>, Partic. [<gr>προσχυθεὶς</gr>] Auctor ad Liuiam 422 Aridaque",
+        "B": "<hw>AFFV̄SVS</hw>, Partic. [<gr>προχυθεὶς</gr>] Auctor ad Liuiam 422 Aridaque"
+      },
+      "line_num": 88,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v3c0112-L049",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v3c0112",
+      "seg_line": 49,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>LIXVS</hw>. [<gr>λιξὸς</gr>] Colonia a Claudio Caesare facta in Mauritania,",
+      "note": null,
+      "options": {
+        "A": "<hw>LIXVS</hw>. [<gr>λίξος</gr>] Colonia a Claudio Caesare facta in Mauritania,",
+        "B": "<hw>LIXVS</hw>. [<gr>λιξὸς</gr>] Colonia a Claudio Caesare facta in Mauritania,"
+      },
+      "line_num": 49,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v3c0289-L001",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v3c0289",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>MINISTRO</hw>, āre. [<gr>διακονέω, λειτουργέω, ὑπηρετέω, ὑπουργέω</gr>] <i>A</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>MINISTRO</hw>, āre. [<gr>διακονέω, λειτουργέω, ὑπηρετέω, ὑπουργέω</gr>] <i>A</i>",
+        "B": "<hw>MINISTRO</hw>, āre. [<gr>διακονέω, λητουργέω, ὑπηρετέω, ὑπουργέω</gr>] <i>A</i>"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v3c0289-L043",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v3c0289",
+      "seg_line": 43,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>MINISTER</hw>, tri. m. <i>et</i> <hw type=\"alt\">MINISTRA</hw>, ae. f. [<gr>διάκονος, λειτουργὸς,</gr>",
+      "note": null,
+      "options": {
+        "A": "<hw>MINISTER</hw>, tri. m. <i>et</i> <hw type=\"alt\">MINISTRA</hw>, ae. f. [<gr>διάκονος, λειτουργὸς,</gr>",
+        "B": "<hw>MINISTER</hw>, tri. m. <i>et</i> <hw type=\"alt\">MINISTRA</hw>, ae. f. [<gr>διάκονος, λητουργὸς,</gr>"
+      },
+      "line_num": 43,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v3c0289-L073",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v3c0289",
+      "seg_line": 73,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>MINISTERIVM</hw>, i. n. [<gr>διακονία, λειτουργία, ὑπουργία</gr>] <i>Ministri</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>MINISTERIVM</hw>, i. n. [<gr>διακονία, λητουργία, ὑπουργία</gr>] <i>Ministri</i>",
+        "B": "<hw>MINISTERIVM</hw>, i. n. [<gr>διακονία, λειτουργία, ὑπουργία</gr>] <i>Ministri</i>"
+      },
+      "line_num": 73,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v3c0635-L088",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v3c0635",
+      "seg_line": 88,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OSSEVS</hw>, a, um. Adi. [<gr>ὀστινὸς, ὀστεινὸς</gr>] <i>Quod est ex osse.</i> Colum.",
+      "note": null,
+      "options": {
+        "A": "<hw>OSSEVS</hw>, a, um. Adi. [<gr>ὀστινὸς, ὀστεινὸς</gr>] <i>Quod est ex osse.</i> Colum.",
+        "B": "<hw>OSSEVS</hw>, a, um. Adi. [<gr>ὀστινὸς, ὀστηνὸς</gr>] <i>Quod est ex osse.</i> Colum."
+      },
+      "line_num": 88,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v3c0654-L064",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v3c0654",
+      "seg_line": 64,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PAESTVM</hw>, i. n. [<gr>Παίστον</gr>] <i>Oppidum Lucaniae, rosarum abun-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PAESTVM</hw>, i. n. [<gr>Παῖστον</gr>] <i>Oppidum Lucaniae, rosarum abun-</i>",
+        "B": "<hw>PAESTVM</hw>, i. n. [<gr>Παίστον</gr>] <i>Oppidum Lucaniae, rosarum abun-</i>"
+      },
+      "line_num": 64,
+      "corrected_text": null
+    },
+    {
+      "id": "word-v4c0228-L103",
+      "kind": "dispute",
+      "group": "word",
+      "column": "v4c0228",
+      "seg_line": 103,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<i>tractum ex Graecorum</i> <gr>ῥόϊς, ῥοῦς</gr>, <i>quam vocant</i> Rhus <i>vel</i> Rhois <i>etiam Lati-</i>",
+      "note": null,
+      "options": {
+        "A": "<i>tractum ex Graecorum</i> <gr>ῥόϊς, ῥοῦς</gr>, <i>quam vocant</i> Rhus <i>vel</i> Rhois <i>etiam Lati-</i>",
+        "B": "<i>tractum ex Graecorum</i> <gr>ῥόις, ῥοῦς</gr>, <i>quam vocant</i> Rhus <i>vel</i> Rhois <i>etiam Lati-</i>"
+      },
+      "line_num": 103,
+      "corrected_text": null
+    }
+  ]
+}
