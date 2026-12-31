@@ -1,0 +1,300 @@
+{
+  "packet": "greek-sigma-theta",
+  "submission": "a031ea35-6034-4dec-8a7f-de3f8f01f8ac",
+  "exported_at": "2026-12-31T05:37:45.038Z",
+  "answered_count": 17,
+  "answered_cards": 17,
+  "total_cards": 17,
+  "total_items": 17,
+  "answers": [
+    {
+      "id": "sth-v1c0118-L103",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v1c0118",
+      "seg_line": 103,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>ADMŌTVS</hw>, ûs. [<gr>πρόσθεσις</gr>] Plin. 24, 11 Ciet menstrua ad-",
+      "note": null,
+      "options": {
+        "A": "<hw>ADMŌTVS</hw>, ûs. [<gr>πρόθεσις</gr>] Plin. 24, 11 Ciet menstrua ad-",
+        "B": "<hw>ADMŌTVS</hw>, ûs. [<gr>πρόσθεσις</gr>] Plin. 24, 11 Ciet menstrua ad-"
+      },
+      "line_num": 103,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v1c0669-L018",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v1c0669",
+      "seg_line": 18,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>CACVMINĀTVS</hw>, a, um. Adi. [<gr>αἰπισθεὶς</gr>] Plin. 10, 52 Aquati-",
+      "note": null,
+      "options": {
+        "A": "<hw>CACVMINĀTVS</hw>, a, um. Adi. [<gr>αἰπιθεὶς</gr>] Plin. 10, 52 Aquati-",
+        "B": "<hw>CACVMINĀTVS</hw>, a, um. Adi. [<gr>αἰπισθεὶς</gr>] Plin. 10, 52 Aquati-"
+      },
+      "line_num": 18,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v2c0402-L072",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v2c0402",
+      "seg_line": 72,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>EREPTVS</hw>, a, um. Partic. [<gr>ἐξαρπασθεὶς</gr>] Cic. pro Rosc. Amer.",
+      "note": null,
+      "options": {
+        "A": "<hw>EREPTVS</hw>, a, um. Partic. [<gr>ἐξαρπαθεὶς</gr>] Cic. pro Rosc. Amer.",
+        "B": "<hw>EREPTVS</hw>, a, um. Partic. [<gr>ἐξαρπασθεὶς</gr>] Cic. pro Rosc. Amer."
+      },
+      "line_num": 72,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v2c0966-L072",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v2c0966",
+      "seg_line": 72,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>IGNOMINIĀTVS</hw>, a, um. Adi. [<gr>ἀτιμασθεὶς</gr>] <i>Pro Ignominia</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>IGNOMINIĀTVS</hw>, a, um. Adi. [<gr>ἀτιμασθεὶς</gr>] <i>Pro Ignominia</i>",
+        "B": "<hw>IGNOMINIĀTVS</hw>, a, um. Adi. [<gr>ἀτιμαθεὶς</gr>] <i>Pro Ignominia</i>"
+      },
+      "line_num": 72,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v3c0541-L011",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c0541",
+      "seg_line": 11,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>OBVRO</hw>, <i>vnde</i> <hw type=\"alt\">OBVSTVS</hw>, a, um. [<gr>περικαυσθεὶς</gr>] <i>Circumu-</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>OBVRO</hw>, <i>vnde</i> <hw type=\"alt\">OBVSTVS</hw>, a, um. [<gr>περικαυσθεὶς</gr>] <i>Circumu-</i>",
+        "B": "<hw>OBVRO</hw>, <i>vnde</i> <hw type=\"alt\">OBVSTVS</hw>, a, um. [<gr>περικαυθεὶς</gr>] <i>Circumu-</i>"
+      },
+      "line_num": 11,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v3c0852-L070",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c0852",
+      "seg_line": 70,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>vellere, naturalibus mulierum apponuntur, Graece</i> <gr>πρόσθετα</gr> <i>dicuntur.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>vellere, naturalibus mulierum apponuntur, Graece</i> <gr>πρόθετα</gr> <i>dicuntur.</i>",
+        "B": "<i>vellere, naturalibus mulierum apponuntur, Graece</i> <gr>πρόσθετα</gr> <i>dicuntur.</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v3c0994-L053",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c0994",
+      "seg_line": 53,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>PRAECLV̄SVS</hw>, a, um. Partic. [<gr>διακλεισθεὶς</gr>] Fores praeclusae",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAECLV̄SVS</hw>, a, um. Partic. [<gr>διακλειθεὶς</gr>] Fores praeclusae",
+        "B": "<hw>PRAECLV̄SVS</hw>, a, um. Partic. [<gr>διακλεισθεὶς</gr>] Fores praeclusae"
+      },
+      "line_num": 53,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v3c1019-L070",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1019",
+      "seg_line": 70,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PRAEPVTIVM</hw>, i. n. [<gr>ἀκροβυστία, πόσθη</gr>] <i>Pellis, quae glandem,</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAEPVTIVM</hw>, i. n. [<gr>ἀκροβυστία, πόσθη</gr>] <i>Pellis, quae glandem,</i>",
+        "B": "<hw>PRAEPVTIVM</hw>, i. n. [<gr>ἀκροβυστία, πόθη</gr>] <i>Pellis, quae glandem,</i>"
+      },
+      "line_num": 70,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v3c1019-L074",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1019",
+      "seg_line": 74,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<i>ita enim et a</i> <gr>πόσθων</gr> <i>putus est; et puta,</i> <gr>πόσθη</gr>, <i>mentula. Vid. Scalig.</i>",
+      "note": null,
+      "options": {
+        "A": "<i>ita enim et a</i> <gr>πόθων</gr> <i>putus est; et puta,</i> <gr>πόθη</gr>, <i>mentula. Vid. Scalig.</i>",
+        "B": "<i>ita enim et a</i> <gr>πόσθων</gr> <i>putus est; et puta,</i> <gr>πόσθη</gr>, <i>mentula. Vid. Scalig.</i>"
+      },
+      "line_num": 74,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v3c1022-L029",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1022",
+      "seg_line": 29,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PRAESANĀTVS</hw>, a, um. [<gr>προϊασθεὶς</gr>] Plin. 26, 14 Vul-",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAESANĀTVS</hw>, a, um. [<gr>προϊασθεὶς</gr>] Plin. 26, 14 Vul-",
+        "B": "<hw>PRAESANĀTVS</hw>, a, um. [<gr>προϊαθεὶς</gr>] Plin. 26, 14 Vul-"
+      },
+      "line_num": 29,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v3c1048-L034",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v3c1048",
+      "seg_line": 34,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>PRAEVĪSVS</hw>, a, um. Partic. [<gr>προορασθεὶς</gr>] Cultros praeuisos",
+      "note": null,
+      "options": {
+        "A": "<hw>PRAEVĪSVS</hw>, a, um. Partic. [<gr>προορασθεὶς</gr>] Cultros praeuisos",
+        "B": "<hw>PRAEVĪSVS</hw>, a, um. Partic. [<gr>προοραθεὶς</gr>] Cultros praeuisos"
+      },
+      "line_num": 34,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v4c0311-L008",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0311",
+      "seg_line": 8,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SAVCIVS</hw>, a, um. Adi. [<gr>τρωθεὶς, τραυματισθεὶς</gr>] <i>Quod nascitur a</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>SAVCIVS</hw>, a, um. Adi. [<gr>τρωθεὶς, τραυματισθεὶς</gr>] <i>Quod nascitur a</i>",
+        "B": "<hw>SAVCIVS</hw>, a, um. Adi. [<gr>τρωθεὶς, τραυματιθεὶς</gr>] <i>Quod nascitur a</i>"
+      },
+      "line_num": 8,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v4c0494-L076",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0494",
+      "seg_line": 76,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SOPĪTVS</hw>, a, um. Partic. [<gr>κατακοιμασθεὶς</gr>] Liu. 25, 9 Nico ex",
+      "note": null,
+      "options": {
+        "A": "<hw>SOPĪTVS</hw>, a, um. Partic. [<gr>κατακοιμασθεὶς</gr>] Liu. 25, 9 Nico ex",
+        "B": "<hw>SOPĪTVS</hw>, a, um. Partic. [<gr>κατακοιμαθεὶς</gr>] Liu. 25, 9 Nico ex"
+      },
+      "line_num": 76,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v4c0517-L019",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0517",
+      "seg_line": 19,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SPRĒTVS</hw>, a, um. Partic. [<gr>ἀτισθεὶς</gr>] <i>Vt</i>, Preces spretae Ouid. Met.",
+      "note": null,
+      "options": {
+        "A": "<hw>SPRĒTVS</hw>, a, um. Partic. [<gr>ἀτισθεὶς</gr>] <i>Vt</i>, Preces spretae Ouid. Met.",
+        "B": "<hw>SPRĒTVS</hw>, a, um. Partic. [<gr>ἀτιθεὶς</gr>] <i>Vt</i>, Preces spretae Ouid. Met."
+      },
+      "line_num": 19,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v4c0676-L024",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0676",
+      "seg_line": 24,
+      "tier": "S1",
+      "choice": "A",
+      "chosen_text": "<hw>SVRREPTVS</hw>, a, um. Partic. [<gr>ὑφαρπασθεὶς</gr>] <i>Vt,</i> Parma sur-",
+      "note": null,
+      "options": {
+        "A": "<hw>SVRREPTVS</hw>, a, um. Partic. [<gr>ὑφαρπασθεὶς</gr>] <i>Vt,</i> Parma sur-",
+        "B": "<hw>SVRREPTVS</hw>, a, um. Partic. [<gr>ὑφαρπαθεὶς</gr>] <i>Vt,</i> Parma sur-"
+      },
+      "line_num": 24,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v4c0916-L024",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0916",
+      "seg_line": 24,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>VALĬDVS</hw>, a, um. Adi. [<gr>ῥωμαλέος, ἐυσθενὴς, ἐῤῥωμένος</gr>] <i>Valens.</i>",
+      "note": null,
+      "options": {
+        "A": "<hw>VALĬDVS</hw>, a, um. Adi. [<gr>ῥωμαλέος, ἐυθενὴς, ἐῤῥωμένος</gr>] <i>Valens.</i>",
+        "B": "<hw>VALĬDVS</hw>, a, um. Adi. [<gr>ῥωμαλέος, ἐυσθενὴς, ἐῤῥωμένος</gr>] <i>Valens.</i>"
+      },
+      "line_num": 24,
+      "corrected_text": null
+    },
+    {
+      "id": "sth-v4c0753-L001",
+      "kind": "dispute",
+      "group": "sth",
+      "column": "v4c0753",
+      "seg_line": 1,
+      "tier": "S1",
+      "choice": "B",
+      "chosen_text": "<hw>TENTĀTVS</hw>, a, um. Partic. [<gr>πειρασθεὶς</gr>] Ouid. de Arte Am. 1,",
+      "note": null,
+      "options": {
+        "A": "<hw>TENTĀTVS</hw>, a, um. Partic. [<gr>πειραθεὶς</gr>] Ouid. de Arte Am. 1,",
+        "B": "<hw>TENTĀTVS</hw>, a, um. Partic. [<gr>πειρασθεὶς</gr>] Ouid. de Arte Am. 1,"
+      },
+      "line_num": 1,
+      "corrected_text": null
+    }
+  ]
+}
