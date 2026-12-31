@@ -1,0 +1,411 @@
+{
+  "packet": "agreed-lines-01",
+  "submission": "1d2eaeb9-1aae-4259-b22c-d9c6fc8006fa",
+  "exported_at": "2026-12-31T05:35:07.994Z",
+  "answered_count": 25,
+  "answered_cards": 25,
+  "total_cards": 25,
+  "total_items": 25,
+  "answers": [
+    {
+      "id": "ag-v1c0640-L059",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c0640",
+      "seg_line": 59,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Georg. 1, 3. Custos boum Ouid. Epist. 1, 103. Virgil. Georg.",
+      "note": null,
+      "options": {
+        "agreed_ok": "Georg. 1, 3. Custos boum Ouid. Epist. 1, 103. Virgil. Georg.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 59
+    },
+    {
+      "id": "ag-v1c0990-L053",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c0990",
+      "seg_line": 53,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "gitatio Id. de Orat. 3, 17. Fortuita Quinct. 10, 3, 29. Impoten-",
+      "note": null,
+      "options": {
+        "agreed_ok": "gitatio Id. de Orat. 3, 17. Fortuita Quinct. 10, 3, 29. Impoten-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 53
+    },
+    {
+      "id": "ag-v1c1149-L043",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c1149",
+      "seg_line": 43,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Qui Latinorum pugnae superfuerant multis itineribus dissipati, quum",
+      "note": null,
+      "options": {
+        "agreed_ok": "Qui Latinorum pugnae superfuerant multis itineribus dissipati, quum",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 43
+    },
+    {
+      "id": "ag-v1c1163-L058",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v1c1163",
+      "seg_line": 58,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "per quas fines Aegyptii, regnumque pertinet, legatos, conquisito-",
+      "note": null,
+      "options": {
+        "agreed_ok": "per quas fines Aegyptii, regnumque pertinet, legatos, conquisito-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 58
+    },
+    {
+      "id": "ag-v2c0003-L043",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0003",
+      "seg_line": 43,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Concharum e genere sunt dactyli, ab humanorum vnguium similitu-",
+      "note": null,
+      "options": {
+        "agreed_ok": "Concharum e genere sunt dactyli, ab humanorum vnguium similitu-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 43
+    },
+    {
+      "id": "ag-v2c0144-L043",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0144",
+      "seg_line": 43,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "ti <i>caelati, et tornatiles, quae</i> Toreumata <i>verbo Graeco dicuntur. Tri-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "ti <i>caelati, et tornatiles, quae</i> Toreumata <i>verbo Graeco dicuntur. Tri-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 43
+    },
+    {
+      "id": "ag-v2c0645-L059",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0645",
+      "seg_line": 59,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "<i>lae, vel Ferulae similis.</i> Plin. 15, 7 Et in Hispania prouenit repente",
+      "note": null,
+      "options": {
+        "agreed_ok": "<i>lae, vel Ferulae similis.</i> Plin. 15, 7 Et in Hispania prouenit repente",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 59
+    },
+    {
+      "id": "ag-v2c0758-L060",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v2c0758",
+      "seg_line": 62,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "pellendus. <i>Al.</i> fulmentum. <i>Vid. Scal. ad</i> Manil. 2, 877: <i>cuius ta-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "pellendus. <i>Al.</i> fulmentum. <i>Vid. Scal. ad</i> Manil. 2, 877: <i>cuius ta-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 60
+    },
+    {
+      "id": "ag-v3c0107-L088",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0107",
+      "seg_line": 88,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Orat. 169. Eruditus literis Quinctil. 1, 10. Valer. Max. 3, 4 <i>in</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "Orat. 169. Eruditus literis Quinctil. 1, 10. Valer. Max. 3, 4 <i>in</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 88
+    },
+    {
+      "id": "ag-v3c0109-L003",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0109",
+      "seg_line": 3,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Romulus literaturae nomen adscripsit. <i>Verba sunt Grammaticae. Paul-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "Romulus literaturae nomen adscripsit. <i>Verba sunt Grammaticae. Paul-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 3
+    },
+    {
+      "id": "ag-v3c0613-L087",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0613",
+      "seg_line": 87,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "116. Luridus Hor. Carm. 3, 4, 74. Niger Idem ib. 4, 2, 23.",
+      "note": null,
+      "options": {
+        "agreed_ok": "116. Luridus Hor. Carm. 3, 4, 74. Niger Idem ib. 4, 2, 23.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 87
+    },
+    {
+      "id": "ag-v3c0645-L101",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0645",
+      "seg_line": 103,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Oualis corona myrtea est. Ea vtebantur Imperatores, qui ouantes",
+      "note": null,
+      "options": {
+        "agreed_ok": "Oualis corona myrtea est. Ea vtebantur Imperatores, qui ouantes",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 101
+    },
+    {
+      "id": "ag-v3c0687-L007",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0687",
+      "seg_line": 7,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "scribere, sperare melius. <gr>Πειράζεσθαι παραλύσει</gr> <i>tentari neruorum re-</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "scribere, sperare melius. <gr>Πειράζεσθαι παραλύσει</gr> <i>tentari neruorum re-</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 7
+    },
+    {
+      "id": "ag-v3c0701-L029",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0701",
+      "seg_line": 29,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Amor paratur saepe ludendo Ouid. de Arte Am. 3, 368. Ancillas ve-",
+      "note": null,
+      "options": {
+        "agreed_ok": "Amor paratur saepe ludendo Ouid. de Arte Am. 3, 368. Ancillas ve-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 29
+    },
+    {
+      "id": "ag-v3c0745-L075",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0745",
+      "seg_line": 75,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "sub pectore Pers. 5, 144. <i>Sed hoc etiam proprie potest intelligi.</i> Labi",
+      "note": null,
+      "options": {
+        "agreed_ok": "sub pectore Pers. 5, 144. <i>Sed hoc etiam proprie potest intelligi.</i> Labi",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 75
+    },
+    {
+      "id": "ag-v3c0934-L034",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v3c0934",
+      "seg_line": 34,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Idem Att. 13, 27 Erat, si meministi, in Consulatus petitione per te",
+      "note": null,
+      "options": {
+        "agreed_ok": "Idem Att. 13, 27 Erat, si meministi, in Consulatus petitione per te",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 34
+    },
+    {
+      "id": "ag-v4c0214-L044",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0214",
+      "seg_line": 44,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Cic. Fam. 7, 25 Videris enim mihi vereri, ne si istum habuerimus, ri-",
+      "note": null,
+      "options": {
+        "agreed_ok": "Cic. Fam. 7, 25 Videris enim mihi vereri, ne si istum habuerimus, ri-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 44
+    },
+    {
+      "id": "ag-v4c0298-L023",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0298",
+      "seg_line": 23,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "(<i>Alexandro M.</i>) non sufficit orbis — Cum tamen a figulis muni-",
+      "note": null,
+      "options": {
+        "agreed_ok": "(<i>Alexandro M.</i>) non sufficit orbis — Cum tamen a figulis muni-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 23
+    },
+    {
+      "id": "ag-v4c0396-L068",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0396",
+      "seg_line": 68,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Cic. Philipp. 9, 17 Vtique locum sepulcro in campo Esquilino C. Pan-",
+      "note": null,
+      "options": {
+        "agreed_ok": "Cic. Philipp. 9, 17 Vtique locum sepulcro in campo Esquilino C. Pan-",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 68
+    },
+    {
+      "id": "ag-v4c0539-L005",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0539",
+      "seg_line": 5,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Halieut. v. 123.",
+      "note": null,
+      "options": {
+        "agreed_ok": "Halieut. v. 123.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 5
+    },
+    {
+      "id": "ag-v4c0783-L012",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0783",
+      "seg_line": 12,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "26 Licet Themista sapientior, si os tuum ferreum Senatus conuicio",
+      "note": null,
+      "options": {
+        "agreed_ok": "26 Licet Themista sapientior, si os tuum ferreum Senatus conuicio",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 12
+    },
+    {
+      "id": "ag-v4c0795-L022",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0795",
+      "seg_line": 22,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Fast. 5, 635 Thybri doce verum. <i>Et</i> 637 Thybris arundiferum medio",
+      "note": null,
+      "options": {
+        "agreed_ok": "Fast. 5, 635 Thybri doce verum. <i>Et</i> 637 Thybris arundiferum medio",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 22
+    },
+    {
+      "id": "ag-v4c0852-L001",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c0852",
+      "seg_line": 1,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Piso, P. Claudius Pulcher, C. Terentius Ister. <i>Sic legit Bembus et</i>",
+      "note": null,
+      "options": {
+        "agreed_ok": "Piso, P. Claudius Pulcher, C. Terentius Ister. <i>Sic legit Bembus et</i>",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 1
+    },
+    {
+      "id": "ag-v4c1073-L016",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c1073",
+      "seg_line": 16,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Plin. 4, 21. <i>Sed meliores</i> Olisiponense.",
+      "note": null,
+      "options": {
+        "agreed_ok": "Plin. 4, 21. <i>Sed meliores</i> Olisiponense.",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 16
+    },
+    {
+      "id": "ag-v4c1109-L099",
+      "kind": "agreed",
+      "group": "agreed_300",
+      "column": "v4c1109",
+      "seg_line": 99,
+      "tier": "agreed",
+      "choice": "agreed_ok",
+      "chosen_text": "Vexari vrbane Cic. ad Qu. Fratr. 2, 1. <i>Compar.</i> Elabi vrbanius",
+      "note": null,
+      "options": {
+        "agreed_ok": "Vexari vrbane Cic. ad Qu. Fratr. 2, 1. <i>Compar.</i> Elabi vrbanius",
+        "agreed_error": "Shared error"
+      },
+      "line_num": 99
+    }
+  ]
+}
